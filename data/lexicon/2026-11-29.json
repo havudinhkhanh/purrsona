@@ -1,0 +1,356 @@
+{
+ "d": "2026-11-29",
+ "note": "Bơm N1, N3, Flyers, A1 đang mỏng nhất lộ trình, cùng IELTS (16 chữ, mỏng nhất trong chủ đề) và Mua sắm (18 chữ) cho cả 3 thứ tiếng.",
+ "add": [
+  {
+   "pack": "ja-core",
+   "level": "N1",
+   "rows": [
+    [
+     "滞る",
+     "とどこおる · todokooru",
+     "động từ",
+     "bị ứ đọng, đình trệ",
+     "宿題が滞ると、週末がなくなるよ。",
+     "Shukudai ga todokooru to, shūmatsu ga nakunaru yo.",
+     "Bài tập mà dồn ứ là mất luôn cuối tuần đó."
+    ],
+    [
+     "渋る",
+     "しぶる · shiburu",
+     "động từ",
+     "lần lữa, ngần ngại không muốn làm",
+     "朝の勉強を渋る癖、そろそろ直そう。",
+     "Asa no benkyō o shiburu kuse, sorosoro naosō.",
+     "Cái tật lần lữa học buổi sáng, sửa dần đi."
+    ],
+    [
+     "紛らわす",
+     "まぎらわす · magirawasu",
+     "động từ",
+     "làm khuây khoả, đánh lạc (cảm giác)",
+     "音楽を聴いて眠気を紛らわす。",
+     "Ongaku o kiite nemuke o magirawasu.",
+     "Nghe nhạc cho đỡ buồn ngủ."
+    ],
+    [
+     "投げやり",
+     "なげやり · nageyari",
+     "tính từ đuôi na",
+     "buông xuôi, làm cho có",
+     "投げやりな返事はやめてよ。",
+     "Nageyari na henji wa yamete yo.",
+     "Đừng trả lời kiểu cho có nữa mà."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-core",
+   "level": "N3",
+   "rows": [
+    [
+     "機嫌",
+     "きげん · kigen",
+     "danh từ",
+     "tâm trạng, tính khí",
+     "猫の機嫌が悪い日は、静かにしよう。",
+     "Neko no kigen ga warui hi wa, shizuka ni shiyō.",
+     "Bữa nào mèo cáu thì mình im im thôi."
+    ],
+    [
+     "目指す",
+     "めざす · mezasu",
+     "động từ",
+     "nhắm tới, đặt mục tiêu",
+     "来年はN2合格を目指す。",
+     "Rainen wa enu-ni gōkaku o mezasu.",
+     "Năm sau tui nhắm đậu N2."
+    ],
+    [
+     "済ませる",
+     "すませる · sumaseru",
+     "động từ",
+     "làm cho xong, giải quyết xong",
+     "宿題を先に済ませてから遊ぼう。",
+     "Shukudai o saki ni sumasete kara asobō.",
+     "Làm xong bài tập trước rồi hẵng chơi."
+    ],
+    [
+     "繰り返す",
+     "くりかえす · kurikaesu",
+     "động từ",
+     "lặp lại",
+     "新しい単語は何回も繰り返そう。",
+     "Atarashii tango wa nankai mo kurikaesō.",
+     "Chữ mới thì lặp đi lặp lại nhiều lần nha."
+    ]
+   ]
+  },
+  {
+   "pack": "en-yle",
+   "level": "FLYERS",
+   "rows": [
+    [
+     "astronaut",
+     "/ˈæstrənɔːt/",
+     "n",
+     "phi hành gia",
+     "My cat sits in a big box and thinks she is an astronaut.",
+     "Con mèo ngồi trong cái thùng to, tưởng mình là phi hành gia."
+    ],
+    [
+     "chess",
+     "/tʃes/",
+     "n",
+     "cờ vua",
+     "Grandpa and I play chess every Sunday.",
+     "Chủ nhật nào ông với tui cũng đánh cờ vua."
+    ],
+    [
+     "fog",
+     "/fɒɡ/",
+     "n",
+     "sương mù",
+     "We can't see the bridge because of the fog.",
+     "Sương mù dày quá, hổng thấy cây cầu luôn."
+    ],
+    [
+     "violin",
+     "/ˌvaɪəˈlɪn/",
+     "n",
+     "đàn vi-ô-lông",
+     "My sister practises the violin after school.",
+     "Chị tui tập đàn vi-ô-lông sau giờ học."
+    ]
+   ]
+  },
+  {
+   "pack": "en-exam",
+   "level": "A1",
+   "rows": [
+    [
+     "birthday",
+     "/ˈbɜːθdeɪ/",
+     "n",
+     "sinh nhật",
+     "Today is my cat's birthday, so she gets fish.",
+     "Hôm nay sinh nhật con mèo, nên nó được ăn cá."
+    ],
+    [
+     "ticket",
+     "/ˈtɪkɪt/",
+     "n",
+     "vé",
+     "I have two tickets for the film tonight.",
+     "Tui có hai vé xem phim tối nay nè."
+    ],
+    [
+     "hotel",
+     "/həʊˈtel/",
+     "n",
+     "khách sạn",
+     "Our hotel is near the beach.",
+     "Khách sạn tụi mình ở gần biển."
+    ],
+    [
+     "bike",
+     "/baɪk/",
+     "n",
+     "xe đạp",
+     "I go to school by bike.",
+     "Tui đạp xe đi học."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "IELTS",
+   "rows": [
+    [
+     "plummet",
+     "/ˈplʌmɪt/",
+     "v",
+     "lao dốc, giảm mạnh",
+     "Sales plummeted after the price went up.",
+     "Giá vừa tăng là doanh số tụt thê thảm."
+    ],
+    [
+     "peak",
+     "/piːk/",
+     "n, v",
+     "đỉnh; đạt đỉnh",
+     "Visitor numbers peaked in July at five million.",
+     "Lượng khách lên đỉnh vào tháng Bảy, năm triệu người."
+    ],
+    [
+     "steadily",
+     "/ˈstedɪli/",
+     "adv",
+     "đều đặn, ổn định",
+     "The number of online learners rose steadily over the decade.",
+     "Số người học online tăng đều đều suốt mười năm."
+    ],
+    [
+     "detrimental",
+     "/ˌdetrɪˈmentl/",
+     "adj",
+     "có hại",
+     "Too much screen time is detrimental to children's sleep.",
+     "Ngó màn hình nhiều quá là hại giấc ngủ của con nít."
+    ],
+    [
+     "deteriorate",
+     "/dɪˈtɪəriəreɪt/",
+     "v",
+     "xấu đi, suy giảm",
+     "Air quality in many cities has deteriorated in recent years.",
+     "Mấy năm gần đây chất lượng không khí ở nhiều thành phố tệ dần."
+    ],
+    [
+     "majority",
+     "/məˈdʒɒrəti/",
+     "n",
+     "phần lớn, đa số",
+     "The majority of students prefer studying at night.",
+     "Phần lớn sinh viên thích học ban đêm."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "SHOP",
+   "rows": [
+    [
+     "fitting room",
+     "/ˈfɪtɪŋ ruːm/",
+     "n",
+     "phòng thử đồ",
+     "The queue for the fitting room is so long.",
+     "Hàng chờ phòng thử đồ dài thòng."
+    ],
+    [
+     "price tag",
+     "/ˈpraɪs tæɡ/",
+     "n",
+     "nhãn giá",
+     "Check the price tag before you go to the till.",
+     "Coi nhãn giá trước khi ra quầy tính tiền nha."
+    ],
+    [
+     "exchange",
+     "/ɪksˈtʃeɪndʒ/",
+     "v, n",
+     "đổi (hàng)",
+     "Can I exchange this shirt for a bigger size?",
+     "Cho em đổi cái áo này lấy size lớn hơn được hông?"
+    ],
+    [
+     "second-hand",
+     "/ˌsekəndˈhænd/",
+     "adj",
+     "đồ cũ, đã qua sử dụng",
+     "I bought a second-hand camera for half the price.",
+     "Tui mua cái máy ảnh cũ, rẻ có nửa giá."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "SHOP",
+   "rows": [
+    [
+     "试衣间",
+     "shìyījiān",
+     "danh từ",
+     "phòng thử đồ",
+     "试衣间门口排了好长的队。",
+     "Shìyījiān ménkǒu pái le hǎo cháng de duì.",
+     "Trước phòng thử đồ xếp hàng dài thòng."
+    ],
+    [
+     "价签",
+     "jiàqiān",
+     "danh từ",
+     "nhãn giá",
+     "先看看价签，再决定买不买。",
+     "Xiān kànkan jiàqiān, zài juédìng mǎi bu mǎi.",
+     "Coi nhãn giá trước rồi tính mua hay không."
+    ],
+    [
+     "换货",
+     "huàn huò",
+     "động từ",
+     "đổi hàng",
+     "这件太小了，可以换货吗？",
+     "Zhè jiàn tài xiǎo le, kěyǐ huàn huò ma?",
+     "Cái này nhỏ quá, đổi được hông?"
+    ],
+    [
+     "二手",
+     "èrshǒu",
+     "tính từ",
+     "đồ cũ, hàng đã qua sử dụng",
+     "我在网上买了一个二手相机。",
+     "Wǒ zài wǎngshàng mǎi le yí ge èrshǒu xiàngjī.",
+     "Tui mua cái máy ảnh cũ trên mạng."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "SHOP",
+   "rows": [
+    [
+     "値札",
+     "ねふだ · nefuda",
+     "danh từ",
+     "nhãn giá",
+     "値札を見てびっくりした。",
+     "Nefuda o mite bikkuri shita.",
+     "Nhìn nhãn giá mà hết hồn."
+    ],
+    [
+     "交換",
+     "こうかん · kōkan",
+     "danh từ / động từ (する)",
+     "đổi (hàng)",
+     "サイズが合わないので、交換してもらえますか。",
+     "Saizu ga awanai node, kōkan shite moraemasu ka.",
+     "Size hổng vừa, cho em đổi được hông ạ?"
+    ],
+    [
+     "中古",
+     "ちゅうこ · chūko",
+     "danh từ",
+     "đồ cũ, hàng đã qua sử dụng",
+     "中古の自転車を安く買った。",
+     "Chūko no jitensha o yasuku katta.",
+     "Mua được chiếc xe đạp cũ giá rẻ."
+    ],
+    [
+     "税込み",
+     "ぜいこみ · zeikomi",
+     "danh từ",
+     "đã gồm thuế",
+     "この値段は税込みですか。",
+     "Kono nedan wa zeikomi desu ka.",
+     "Giá này đã gồm thuế chưa vậy?"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "nag_new": [
+   "Chữ mới nằm chờ cả buổi rồi. {sen} định để nó mốc hả?"
+  ],
+  "idle_tap": [
+   "Gõ tui hoài. Sao hông gõ vô bài học?"
+  ],
+  "life_phone": [
+   "Lướt tiếp đi. Tui ngồi đếm giùm số phút lười."
+  ],
+  "done": [
+   "Xong. Mai đừng có trốn."
+  ]
+ }
+}
