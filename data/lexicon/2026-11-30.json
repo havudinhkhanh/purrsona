@@ -1,0 +1,427 @@
+{
+  "d": "2026-11-30",
+  "note": "Thứ hai: bơm Chữ sâu · 2 (12 chữ, mỏng hơn DEEP1) và Đời thường cho cả 3 thứ tiếng, thêm C1 (22, mỏng nhất lộ trình tiếng Anh) và xoay vòng sang chủ đề Trường học (18 chữ, lâu nhất chưa bơm).",
+  "add": [
+    {
+      "pack": "en-exam",
+      "level": "C1",
+      "rows": [
+        [
+          "credible",
+          "/ˈkredəbl/",
+          "adj",
+          "đáng tin, thuyết phục",
+          "We need a more credible source than a random video.",
+          "Mình cần tài liệu nào đáng tin hơn một cái clip vớ vẩn."
+        ],
+        [
+          "drastic",
+          "/ˈdræstɪk/",
+          "adj",
+          "quyết liệt, mạnh tay",
+          "You don't need drastic changes; just study ten minutes a day.",
+          "Đâu cần thay đổi gì ghê gớm, mỗi ngày học mười phút là được."
+        ],
+        [
+          "reluctance",
+          "/rɪˈlʌktəns/",
+          "n",
+          "sự miễn cưỡng, ngần ngại",
+          "He opened the textbook with obvious reluctance.",
+          "Ảnh mở sách ra mà mặt miễn cưỡng thấy rõ."
+        ],
+        [
+          "inevitably",
+          "/ɪˈnevɪtəbli/",
+          "adv",
+          "không tránh khỏi, thế nào rồi cũng",
+          "If you skip your reviews, you will inevitably forget the words.",
+          "Bỏ ôn bài là thế nào cũng quên chữ, khỏi bàn."
+        ]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "SCHOOL",
+      "rows": [
+        [
+          "lecture",
+          "/ˈlektʃə(r)/",
+          "n",
+          "bài giảng (ở đại học)",
+          "I fell asleep in the morning lecture again.",
+          "Mình lại ngủ gục trong tiết giảng buổi sáng nữa rồi."
+        ],
+        [
+          "essay",
+          "/ˈeseɪ/",
+          "n",
+          "bài luận",
+          "My essay is due tomorrow and I've only written the title.",
+          "Mai nộp bài luận mà mình mới viết được cái tựa."
+        ],
+        [
+          "attendance",
+          "/əˈtendəns/",
+          "n",
+          "sự đi học đầy đủ, chuyên cần",
+          "Attendance counts for ten percent of the final grade.",
+          "Điểm chuyên cần chiếm mười phần trăm điểm tổng kết."
+        ],
+        [
+          "cheat",
+          "/tʃiːt/",
+          "v",
+          "gian lận, quay cóp",
+          "Don't cheat in the exam; the teacher sees everything.",
+          "Đừng có quay cóp, cô thấy hết trơn đó."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "SCHOOL",
+      "rows": [
+        [
+          "学期",
+          "xuéqī",
+          "danh từ",
+          "học kỳ",
+          "这个学期我选了五门课。",
+          "Zhège xuéqī wǒ xuǎn le wǔ mén kè.",
+          "Học kỳ này mình đăng ký năm môn."
+        ],
+        [
+          "宿舍",
+          "sùshè",
+          "danh từ",
+          "ký túc xá",
+          "我们宿舍不能养猫。",
+          "Wǒmen sùshè bù néng yǎng māo.",
+          "Ký túc xá tụi mình không cho nuôi mèo."
+        ],
+        [
+          "论文",
+          "lùnwén",
+          "danh từ",
+          "luận văn, bài báo khoa học",
+          "论文下个月就要交了。",
+          "Lùnwén xià ge yuè jiù yào jiāo le.",
+          "Tháng sau là phải nộp luận văn rồi."
+        ],
+        [
+          "及格",
+          "jígé",
+          "động từ",
+          "đạt, qua môn (đủ điểm đậu)",
+          "这次考试我总算及格了。",
+          "Zhè cì kǎoshì wǒ zǒngsuàn jígé le.",
+          "Lần thi này cuối cùng mình cũng qua môn."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "SCHOOL",
+      "rows": [
+        [
+          "講義",
+          "こうぎ · kōgi",
+          "danh từ",
+          "bài giảng (ở đại học)",
+          "朝の講義でまた寝てしまった。",
+          "Asa no kōgi de mata nete shimatta.",
+          "Lại ngủ gục trong tiết giảng buổi sáng."
+        ],
+        [
+          "合格",
+          "ごうかく · gōkaku",
+          "danh từ",
+          "thi đậu, đỗ",
+          "試験に合格して、猫と一緒に喜んだ。",
+          "Shiken ni gōkaku shite, neko to issho ni yorokonda.",
+          "Thi đậu rồi, mừng chung với con mèo."
+        ],
+        [
+          "欠席",
+          "けっせき · kesseki",
+          "danh từ",
+          "vắng mặt (nghỉ học, nghỉ họp)",
+          "風邪で今日の授業を欠席した。",
+          "Kaze de kyō no jugyō o kesseki shita.",
+          "Bị cảm nên hôm nay nghỉ học."
+        ],
+        [
+          "寮",
+          "りょう · ryō",
+          "danh từ",
+          "ký túc xá",
+          "寮の部屋は狭いけど、楽しい。",
+          "Ryō no heya wa semai kedo, tanoshii.",
+          "Phòng ký túc xá chật mà vui."
+        ]
+      ]
+    },
+    {
+      "pack": "en-deep",
+      "level": "DEEP2",
+      "rows": [
+        [
+          "melancholy",
+          "/ˈmelənkəli/",
+          "n",
+          "nỗi buồn man mác",
+          "Rainy Sunday evenings always bring a little melancholy.",
+          "Chiều chủ nhật mưa lúc nào cũng buồn buồn man mác."
+        ],
+        [
+          "contentment",
+          "/kənˈtentmənt/",
+          "n",
+          "sự bằng lòng, thấy đủ đầy",
+          "The cat purred in pure contentment on the warm windowsill.",
+          "Con mèo nằm trên bậu cửa ấm, rừ rừ sướng rơn."
+        ],
+        [
+          "sanctuary",
+          "/ˈsæŋktʃuəri/",
+          "n",
+          "chốn bình yên, nơi trú ẩn",
+          "This little garden is my sanctuary after work.",
+          "Khu vườn nhỏ này là chỗ mình trốn về sau giờ làm."
+        ],
+        [
+          "linger",
+          "/ˈlɪŋɡə(r)/",
+          "v",
+          "nán lại, còn vương lại",
+          "The smell of rain lingered long after the storm.",
+          "Mưa tạnh lâu rồi mà mùi mưa vẫn còn vương."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-deep",
+      "level": "DEEP2",
+      "rows": [
+        [
+          "念念不忘",
+          "niàn niàn bú wàng",
+          "thành ngữ",
+          "nhớ mãi không quên",
+          "那家小店的面，我到现在还念念不忘。",
+          "Nà jiā xiǎo diàn de miàn, wǒ dào xiànzài hái niàn niàn bú wàng.",
+          "Tô mì ở quán nhỏ đó, tới giờ mình vẫn nhớ hoài."
+        ],
+        [
+          "陪伴",
+          "péibàn",
+          "danh từ",
+          "sự ở bên, đồng hành",
+          "谢谢你这些年的陪伴。",
+          "Xièxie nǐ zhèxiē nián de péibàn.",
+          "Cảm ơn bạn đã ở bên mình mấy năm nay."
+        ],
+        [
+          "时光",
+          "shíguāng",
+          "danh từ",
+          "quãng thời gian, năm tháng",
+          "大学的时光过得真快。",
+          "Dàxué de shíguāng guò de zhēn kuài.",
+          "Thời đại học trôi qua nhanh thiệt."
+        ],
+        [
+          "久别重逢",
+          "jiǔ bié chóng féng",
+          "thành ngữ",
+          "gặp lại sau bao năm xa cách",
+          "久别重逢，两个人都说不出话来。",
+          "Jiǔ bié chóng féng, liǎng ge rén dōu shuō bu chū huà lái.",
+          "Gặp lại nhau sau bao năm, hai người nghẹn lời luôn."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-deep",
+      "level": "DEEP2",
+      "rows": [
+        [
+          "郷愁",
+          "きょうしゅう · kyōshū",
+          "danh từ",
+          "nỗi nhớ quê, hoài niệm",
+          "古い写真を見ると、郷愁を覚える。",
+          "Furui shashin o miru to, kyōshū o oboeru.",
+          "Coi lại hình cũ là thấy nhớ quê da diết."
+        ],
+        [
+          "黄昏",
+          "たそがれ · tasogare",
+          "danh từ",
+          "lúc chạng vạng, hoàng hôn",
+          "黄昏の空を猫と一緒に眺めた。",
+          "Tasogare no sora o neko to issho ni nagameta.",
+          "Ngồi ngắm trời chạng vạng cùng con mèo."
+        ],
+        [
+          "しみじみ",
+          "しみじみ · shimijimi",
+          "trạng từ",
+          "thấm thía, sâu lắng",
+          "久しぶりに母の料理をしみじみ味わった。",
+          "Hisashiburi ni haha no ryōri o shimijimi ajiwatta.",
+          "Lâu lắm mới được ăn cơm mẹ nấu, ăn mà thấm từng miếng."
+        ],
+        [
+          "小春日和",
+          "こはるびより · koharubiyori",
+          "danh từ",
+          "ngày ấm nắng giữa cuối thu đầu đông",
+          "小春日和で、猫が縁側で寝ている。",
+          "Koharubiyori de, neko ga engawa de nete iru.",
+          "Trời cuối thu ấm áp, con mèo nằm ngủ ngoài hiên."
+        ]
+      ]
+    },
+    {
+      "pack": "en-life",
+      "level": "LIFE",
+      "rows": [
+        [
+          "fridge",
+          "/frɪdʒ/",
+          "n",
+          "tủ lạnh",
+          "The cat runs to the kitchen every time I open the fridge.",
+          "Hễ mình mở tủ lạnh là con mèo chạy vô bếp liền."
+        ],
+        [
+          "light bulb",
+          "/ˈlaɪt bʌlb/",
+          "n",
+          "bóng đèn",
+          "The light bulb in the bathroom just went out.",
+          "Bóng đèn nhà tắm mới cháy rồi."
+        ],
+        [
+          "do the dishes",
+          "/duː ðə ˈdɪʃɪz/",
+          "phrase",
+          "rửa chén",
+          "It's your turn to do the dishes tonight.",
+          "Tối nay tới lượt bạn rửa chén đó."
+        ],
+        [
+          "doorbell",
+          "/ˈdɔːbel/",
+          "n",
+          "chuông cửa",
+          "When the doorbell rings, the cat hides under the bed.",
+          "Chuông cửa reo là con mèo chui xuống gầm giường."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-life",
+      "level": "LIFE",
+      "rows": [
+        [
+          "冰箱",
+          "bīngxiāng",
+          "danh từ",
+          "tủ lạnh",
+          "一打开冰箱，猫就跑过来了。",
+          "Yì dǎkāi bīngxiāng, māo jiù pǎo guòlai le.",
+          "Vừa mở tủ lạnh là con mèo chạy tới liền."
+        ],
+        [
+          "灯泡",
+          "dēngpào",
+          "danh từ",
+          "bóng đèn",
+          "厕所的灯泡坏了。",
+          "Cèsuǒ de dēngpào huài le.",
+          "Bóng đèn nhà vệ sinh hư rồi."
+        ],
+        [
+          "洗碗",
+          "xǐ wǎn",
+          "động từ",
+          "rửa chén",
+          "今天晚上轮到你洗碗。",
+          "Jīntiān wǎnshang lúndào nǐ xǐ wǎn.",
+          "Tối nay tới lượt bạn rửa chén."
+        ],
+        [
+          "门铃",
+          "ménlíng",
+          "danh từ",
+          "chuông cửa",
+          "门铃一响，猫就躲到床底下。",
+          "Ménlíng yì xiǎng, māo jiù duǒ dào chuáng dǐxia.",
+          "Chuông cửa vừa reo là con mèo trốn xuống gầm giường."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-life",
+      "level": "LIFE",
+      "rows": [
+        [
+          "冷蔵庫",
+          "れいぞうこ · reizōko",
+          "danh từ",
+          "tủ lạnh",
+          "冷蔵庫を開けると、猫が走ってくる。",
+          "Reizōko o akeru to, neko ga hashitte kuru.",
+          "Hễ mở tủ lạnh là con mèo chạy tới."
+        ],
+        [
+          "電球",
+          "でんきゅう · denkyū",
+          "danh từ",
+          "bóng đèn",
+          "トイレの電球が切れた。",
+          "Toire no denkyū ga kireta.",
+          "Bóng đèn nhà vệ sinh cháy rồi."
+        ],
+        [
+          "皿洗い",
+          "さらあらい · saraarai",
+          "danh từ",
+          "việc rửa chén",
+          "今夜の皿洗いは君の番だよ。",
+          "Kon'ya no saraarai wa kimi no ban da yo.",
+          "Tối nay tới lượt bạn rửa chén đó."
+        ],
+        [
+          "インターホン",
+          "intāhon",
+          "danh từ",
+          "chuông cửa (có loa nói chuyện)",
+          "インターホンが鳴ると、猫はベッドの下に隠れる。",
+          "Intāhon ga naru to, neko wa beddo no shita ni kakureru.",
+          "Chuông cửa reo là con mèo chui xuống gầm giường."
+        ]
+      ]
+    }
+  ],
+  "lines": {
+    "nag_new": [
+      "Chữ mới tới rồi. {sen} tính giả bộ không thấy tới chừng nào?"
+    ],
+    "life_phone": [
+      "Màn hình đó có chữ nào hông? Hông. Vậy cất đi."
+    ],
+    "idle_tap": [
+      "Gõ tui hoài. Tui đâu phải cái nút. Đi học chữ đi."
+    ],
+    "forgot": [
+      "Lại quên. Ôn có năm phút mà {sen} cũng né."
+    ],
+    "done": [
+      "Xong rồi đó. Mai nhớ quay lại, đừng để tui đi kiếm."
+    ]
+  }
+}
