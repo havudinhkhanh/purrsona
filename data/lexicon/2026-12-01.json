@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-01",
+  "note": "Bơm N2, N1 (22 chữ, mỏng nhất lộ trình) và HSK4, HSK5 (24, lâu chưa bơm), xoay sang Du lịch và Công sở (18 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng.",
+  "add": [
+    { "pack": "ja-core", "level": "N2", "rows": [
+      ["余裕", "よゆう · yoyū", "danh từ", "sự dư dả, thong thả (thời gian, sức)", "締め切りまでまだ余裕があると思って、猫と昼寝した。", "Shimekiri made mada yoyū ga aru to omotte, neko to hirune shita.", "Tưởng còn dư thời gian tới hạn chót, nên đi ngủ trưa với con mèo."],
+      ["慎重", "しんちょう · shinchō", "tính từ đuôi na", "thận trọng, cẩn thận", "猫は新しい箱に慎重に近づいた。", "Neko wa atarashii hako ni shinchō ni chikazuita.", "Con mèo rón rén lại gần cái thùng mới, cẩn thận dữ lắm."],
+      ["張り切る", "はりきる · harikiru", "động từ", "hăng hái, hừng hực khí thế", "月曜日だけ張り切って勉強する。", "Getsuyōbi dake harikitte benkyō suru.", "Chỉ có thứ Hai là hăng hái ngồi học thôi."],
+      ["物足りない", "ものたりない · monotarinai", "tính từ", "thấy thiếu thiếu, chưa đã", "一日に単語五つだけじゃ物足りない。", "Ichinichi ni tango itsutsu dake ja monotarinai.", "Một ngày có năm chữ thì thấy chưa đã."]
+    ] },
+    { "pack": "ja-core", "level": "N1", "rows": [
+      ["手際", "てぎわ · tegiwa", "danh từ", "sự khéo léo, cách xử lý nhanh gọn", "彼女は手際よく夕飯を作った。", "Kanojo wa tegiwa yoku yūhan o tsukutta.", "Cổ nấu cơm chiều nhanh gọn, khéo ghê."],
+      ["気兼ね", "きがね · kigane", "danh từ / động từ", "ngại ngùng, sợ làm phiền người khác", "うちでは気兼ねなく、くつろいでね。", "Uchi de wa kigane naku, kutsuroide ne.", "Ở nhà tui thì cứ tự nhiên, đừng ngại gì hết nha."],
+      ["生半可", "なまはんか · namahanka", "tính từ đuôi na", "nửa vời, hời hợt", "生半可な気持ちでは続かない。", "Namahanka na kimochi de wa tsuzukanai.", "Làm với tâm thế nửa vời thì không theo nổi đâu."],
+      ["根回し", "ねまわし · nemawashi", "danh từ", "dàn xếp trước, rỉ tai trước khi quyết", "会議の前に部長に根回しをしておいた。", "Kaigi no mae ni buchō ni nemawashi o shite oita.", "Trước cuộc họp đã đi rỉ tai trưởng phòng trước rồi."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK4", "rows": [
+      ["积累", "jīlěi", "động từ", "tích luỹ, tích góp", "每天学五个词，慢慢积累。", "Měitiān xué wǔ gè cí, mànmàn jīlěi.", "Mỗi ngày học năm chữ, từ từ góp gió thành bão."],
+      ["提前", "tíqián", "động từ", "làm trước, sớm hơn dự định", "我们提前十分钟到了机场。", "Wǒmen tíqián shí fēnzhōng dào le jīchǎng.", "Tụi mình tới sân bay sớm mười phút."],
+      ["懒", "lǎn", "tính từ", "lười", "这只猫太懒了，一整天都在睡觉。", "Zhè zhī māo tài lǎn le, yì zhěng tiān dōu zài shuìjiào.", "Con mèo này lười quá trời, ngủ suốt cả ngày."],
+      ["放弃", "fàngqì", "động từ", "bỏ cuộc, từ bỏ", "别这么快就放弃。", "Bié zhème kuài jiù fàngqì.", "Đừng có bỏ cuộc sớm vậy chớ."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK5", "rows": [
+      ["主动", "zhǔdòng", "tính từ", "chủ động", "他主动帮我搬家。", "Tā zhǔdòng bāng wǒ bānjiā.", "Ảnh tự xung phong phụ tui dọn nhà."],
+      ["难免", "nánmiǎn", "tính từ", "khó tránh khỏi", "刚开始学，犯错是难免的。", "Gāng kāishǐ xué, fàn cuò shì nánmiǎn de.", "Mới học thì sai là chuyện khó tránh."],
+      ["不见得", "bújiànde", "phó từ", "chưa chắc, không hẳn là", "贵的东西不见得好用。", "Guì de dōngxi bújiànde hǎoyòng.", "Đồ mắc tiền chưa chắc đã xài ngon."],
+      ["何必", "hébì", "phó từ", "cần gì phải, hà tất", "一点小事，何必生气呢？", "Yìdiǎn xiǎo shì, hébì shēngqì ne?", "Chuyện nhỏ xíu, cần gì phải giận dữ vậy?"]
+    ] },
+    { "pack": "en-topic", "level": "TRAVEL", "rows": [
+      ["departure", "/dɪˈpɑːtʃə(r)/", "n", "sự khởi hành, giờ đi", "Our departure was delayed by two hours.", "Chuyến đi của tụi mình bị trễ hai tiếng."],
+      ["check out", "/ˌtʃek ˈaʊt/", "phr v", "trả phòng", "We have to check out of the hotel before noon.", "Tụi mình phải trả phòng khách sạn trước 12 giờ trưa."],
+      ["excursion", "/ɪkˈskɜːʃn/", "n", "chuyến tham quan ngắn", "We booked a day excursion to the islands.", "Tụi mình đặt tour đi đảo trong ngày."],
+      ["peak season", "/ˈpiːk ˌsiːzn/", "n", "mùa cao điểm", "Flights cost twice as much in peak season.", "Mùa cao điểm vé máy bay mắc gấp đôi."]
+    ] },
+    { "pack": "zh-topic", "level": "TRAVEL", "rows": [
+      ["出发", "chūfā", "động từ", "khởi hành, xuất phát", "我们明天早上六点出发。", "Wǒmen míngtiān zǎoshang liù diǎn chūfā.", "Sáu giờ sáng mai tụi mình xuất phát."],
+      ["退房", "tuìfáng", "động từ", "trả phòng", "中午十二点以前要退房。", "Zhōngwǔ shí'èr diǎn yǐqián yào tuìfáng.", "Phải trả phòng trước 12 giờ trưa."],
+      ["背包", "bēibāo", "danh từ", "ba lô", "他背着一个大背包去旅行。", "Tā bēizhe yí gè dà bēibāo qù lǚxíng.", "Ảnh đeo cái ba lô bự đi du lịch."],
+      ["旺季", "wàngjì", "danh từ", "mùa cao điểm (du lịch)", "旺季的机票特别贵。", "Wàngjì de jīpiào tèbié guì.", "Vé máy bay mùa cao điểm mắc dữ lắm."]
+    ] },
+    { "pack": "ja-topic", "level": "TRAVEL", "rows": [
+      ["出発", "しゅっぱつ · shuppatsu", "danh từ / động từ", "khởi hành", "明日の朝七時に出発します。", "Ashita no asa shichiji ni shuppatsu shimasu.", "Bảy giờ sáng mai mình khởi hành."],
+      ["チェックアウト", "chekkuauto", "danh từ / động từ", "trả phòng", "チェックアウトは十一時までです。", "Chekkuauto wa jūichiji made desu.", "Trả phòng trước 11 giờ nha."],
+      ["乗り継ぎ", "のりつぎ · noritsugi", "danh từ", "nối chuyến, đổi chuyến", "乗り継ぎの時間が三十分しかない。", "Noritsugi no jikan ga sanjuppun shika nai.", "Thời gian nối chuyến chỉ có ba mươi phút."],
+      ["民宿", "みんしゅく · minshuku", "danh từ", "nhà nghỉ kiểu gia đình", "海の近くの民宿に泊まった。", "Umi no chikaku no minshuku ni tomatta.", "Tụi mình ở một nhà nghỉ gia đình gần biển."]
+    ] },
+    { "pack": "en-topic", "level": "WORK", "rows": [
+      ["feedback", "/ˈfiːdbæk/", "n", "góp ý, phản hồi", "My manager gave me useful feedback on the report.", "Sếp góp ý cho tui mấy chỗ đáng giá trong bản báo cáo."],
+      ["teamwork", "/ˈtiːmwɜːk/", "n", "tinh thần làm việc nhóm", "Good teamwork helped us finish the project early.", "Nhờ làm việc nhóm ăn ý nên tụi mình xong dự án sớm."],
+      ["minutes", "/ˈmɪnɪts/", "n", "biên bản cuộc họp", "Can you take the minutes at today's meeting?", "Bữa nay bạn ghi biên bản cuộc họp giùm được hông?"],
+      ["shift", "/ʃɪft/", "n", "ca làm", "She works the night shift at the hospital.", "Cổ làm ca đêm ở bệnh viện."]
+    ] },
+    { "pack": "zh-topic", "level": "WORK", "rows": [
+      ["反馈", "fǎnkuì", "động từ / danh từ", "phản hồi, góp ý", "客户的反馈都不错。", "Kèhù de fǎnkuì dōu búcuò.", "Phản hồi của khách đều ổn hết."],
+      ["交接", "jiāojiē", "động từ", "bàn giao (công việc)", "休假前要把工作交接清楚。", "Xiūjià qián yào bǎ gōngzuò jiāojiē qīngchu.", "Trước khi nghỉ phép phải bàn giao việc cho rõ ràng."],
+      ["会议纪要", "huìyì jìyào", "danh từ", "biên bản cuộc họp", "开完会请把会议纪要发给大家。", "Kāi wán huì qǐng bǎ huìyì jìyào fā gěi dàjiā.", "Họp xong nhớ gửi biên bản cho mọi người nha."],
+      ["值班", "zhíbān", "động từ", "trực ca", "这个周末轮到我值班。", "Zhège zhōumò lún dào wǒ zhíbān.", "Cuối tuần này tới phiên tui trực."]
+    ] },
+    { "pack": "ja-topic", "level": "WORK", "rows": [
+      ["議事録", "ぎじろく · gijiroku", "danh từ", "biên bản cuộc họp", "会議の議事録を今日中に送ってください。", "Kaigi no gijiroku o kyōjū ni okutte kudasai.", "Gửi biên bản cuộc họp trong hôm nay giùm nha."],
+      ["引き継ぎ", "ひきつぎ · hikitsugi", "danh từ", "bàn giao công việc", "休む前に引き継ぎをしっかりしておこう。", "Yasumu mae ni hikitsugi o shikkari shite okō.", "Trước khi nghỉ phép thì bàn giao cho đàng hoàng nha."],
+      ["定時", "ていじ · teiji", "danh từ", "giờ tan làm theo quy định", "今日は定時で帰ります。", "Kyō wa teiji de kaerimasu.", "Bữa nay tui về đúng giờ."],
+      ["早退", "そうたい · sōtai", "danh từ / động từ", "về sớm (xin về trước giờ)", "熱があるので早退します。", "Netsu ga aru node sōtai shimasu.", "Bị sốt nên tui xin về sớm."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó cả buổi rồi. {sen} tính để nó mốc hả?"],
+    "idle_tap": ["Gõ tui hoài. Gõ bài đi."],
+    "done": ["Xong rồi đó. Hiếm à nha."],
+    "forgot": ["Mới học hôm qua mà quên. Tối qua lướt điện thoại tới mấy giờ?"]
+  }
+}
