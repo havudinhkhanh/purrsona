@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-02",
+  "note": "Bơm N3 và HSK6 (24 chữ, mỏng nhất lộ trình), Starters và Movers (26, lâu chưa bơm), xoay sang Công nghệ (18, mỏng nhất chủ đề) và Ăn uống (19) cho cả 3 thứ tiếng.",
+  "add": [
+    { "pack": "ja-core", "level": "N3", "rows": [
+      ["苦労", "くろう · kurō", "danh từ / động từ (する)", "sự vất vả, cực khổ", "猫は苦労を知らない顔で、一日中寝ている。", "Neko wa kurō o shiranai kao de, ichinichijū nete iru.", "Con mèo ngủ cả ngày, mặt tỉnh bơ như chưa từng biết cực là gì."],
+      ["溜まる", "たまる · tamaru", "động từ", "dồn lại, ứ đọng", "一週間サボったら、復習が山ほど溜まった。", "Isshūkan sabottara, fukushū ga yama hodo tamatta.", "Lười một tuần, bài ôn dồn lại cả núi."],
+      ["努力", "どりょく · doryoku", "danh từ / động từ (する)", "sự nỗ lực, cố gắng", "毎日少しずつ努力すれば、ちゃんと覚えられる。", "Mainichi sukoshi zutsu doryoku sureba, chanto oboerareru.", "Mỗi ngày cố một chút thì kiểu gì cũng nhớ được."],
+      ["期待", "きたい · kitai", "danh từ / động từ (する)", "sự mong đợi, kỳ vọng", "猫はおやつを期待して、じっとこっちを見ている。", "Neko wa oyatsu o kitai shite, jitto kotchi o mite iru.", "Con mèo ngồi nhìn chằm chằm, chờ được cho ăn vặt."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK6", "rows": [
+      ["挫折", "cuòzhé", "danh từ", "sự vấp ngã, thất bại", "遇到一点挫折就放弃，太可惜了。", "Yùdào yìdiǎn cuòzhé jiù fàngqì, tài kěxī le.", "Mới vấp chút xíu đã bỏ, uổng quá trời."],
+      ["埋怨", "mányuàn", "động từ", "trách móc, đổ thừa", "别埋怨天气了，快去背单词。", "Bié mányuàn tiānqì le, kuài qù bèi dāncí.", "Thôi đừng đổ thừa thời tiết nữa, đi học chữ lẹ đi."],
+      ["急于求成", "jíyú qiúchéng", "thành ngữ", "nóng vội muốn thành công ngay", "学语言不能急于求成，一天几个词就够了。", "Xué yǔyán bù néng jíyú qiúchéng, yì tiān jǐ ge cí jiù gòu le.", "Học ngoại ngữ đừng có nóng vội, mỗi ngày vài chữ là đủ rồi."],
+      ["津津有味", "jīnjīn yǒuwèi", "thành ngữ", "ngon lành; say sưa thích thú", "小猫津津有味地吃着鱼。", "Xiǎomāo jīnjīn yǒuwèi de chīzhe yú.", "Con mèo nhỏ đang ăn cá ngon lành."]
+    ] },
+    { "pack": "en-yle", "level": "STARTERS", "rows": [
+      ["hippo", "/ˈhɪpəʊ/", "n", "con hà mã", "The hippo is sleeping in the water.", "Con hà mã đang ngủ dưới nước."],
+      ["lizard", "/ˈlɪzəd/", "n", "con thằn lằn", "My cat is looking at a lizard on the wall.", "Con mèo nhà mình đang ngó con thằn lằn trên tường."],
+      ["tomato", "/təˈmɑːtəʊ/", "n", "quả cà chua", "I don't like tomatoes in my sandwich.", "Mình không thích có cà chua trong bánh mì kẹp."],
+      ["robot", "/ˈrəʊbɒt/", "n", "người máy", "This robot can sing and dance.", "Con người máy này biết hát với nhảy luôn."]
+    ] },
+    { "pack": "en-yle", "level": "MOVERS", "rows": [
+      ["bat", "/bæt/", "n", "con dơi", "A bat sleeps upside down all day.", "Con dơi ngủ treo ngược cả ngày."],
+      ["whale", "/weɪl/", "n", "con cá voi", "A whale is bigger than a bus.", "Cá voi còn bự hơn xe buýt."],
+      ["panda", "/ˈpændə/", "n", "con gấu trúc", "The panda is eating leaves in the tree.", "Con gấu trúc đang ngồi trên cây ăn lá."],
+      ["shampoo", "/ʃæmˈpuː/", "n", "dầu gội đầu", "My cat hates the smell of my shampoo.", "Con mèo nhà mình ghét mùi dầu gội của mình."]
+    ] },
+    { "pack": "en-topic", "level": "TECH", "rows": [
+      ["log in", "/ˌlɒɡ ˈɪn/", "phr v", "đăng nhập", "I can't log in because I forgot my password.", "Mình không đăng nhập được vì quên mật khẩu."],
+      ["delete", "/dɪˈliːt/", "v", "xoá", "Don't delete that photo of the cat!", "Đừng xoá tấm hình con mèo đó nha!"],
+      ["install", "/ɪnˈstɔːl/", "v", "cài đặt", "You need to install the app before you sign up.", "Phải cài app trước rồi mới đăng ký được."],
+      ["attachment", "/əˈtætʃmənt/", "n", "tệp đính kèm", "I forgot to add the attachment to my email.", "Mình quên gắn file đính kèm vô email."]
+    ] },
+    { "pack": "zh-topic", "level": "TECH", "rows": [
+      ["登录", "dēnglù", "động từ", "đăng nhập", "忘了密码，登录不了。", "Wàngle mìmǎ, dēnglù bù liǎo.", "Quên mật khẩu nên không đăng nhập được."],
+      ["删除", "shānchú", "động từ", "xoá", "别删除那张猫的照片！", "Bié shānchú nà zhāng māo de zhàopiàn!", "Đừng xoá tấm hình con mèo đó nha!"],
+      ["安装", "ānzhuāng", "động từ", "cài đặt", "先安装这个应用，再注册账号。", "Xiān ānzhuāng zhège yìngyòng, zài zhùcè zhànghào.", "Cài app này trước, rồi mới đăng ký tài khoản."],
+      ["附件", "fùjiàn", "danh từ", "tệp đính kèm", "邮件里的附件打不开。", "Yóujiàn lǐ de fùjiàn dǎ bu kāi.", "File đính kèm trong email mở không được."]
+    ] },
+    { "pack": "ja-topic", "level": "TECH", "rows": [
+      ["ログイン", "roguin", "danh từ / động từ (する)", "đăng nhập", "パスワードを忘れて、ログインできない。", "Pasuwādo o wasurete, roguin dekinai.", "Quên mật khẩu nên không đăng nhập được."],
+      ["削除", "さくじょ · sakujo", "danh từ / động từ (する)", "xoá", "猫の写真は絶対に削除しないで。", "Neko no shashin wa zettai ni sakujo shinaide.", "Hình con mèo thì tuyệt đối đừng có xoá nha."],
+      ["インストール", "insutōru", "danh từ / động từ (する)", "cài đặt (phần mềm)", "まずアプリをインストールしてください。", "Mazu apuri o insutōru shite kudasai.", "Cài app trước đã nha."],
+      ["添付", "てんぷ · tenpu", "danh từ / động từ (する)", "đính kèm (file)", "資料をメールに添付しました。", "Shiryō o mēru ni tenpu shimashita.", "Mình đã gắn tài liệu vô email rồi đó."]
+    ] },
+    { "pack": "en-topic", "level": "FOOD", "rows": [
+      ["raw", "/rɔː/", "adj", "sống, chưa nấu", "Some people love raw fish, but I don't.", "Có người mê cá sống, mà mình thì không."],
+      ["grill", "/ɡrɪl/", "v", "nướng (trên vỉ)", "Let's grill some chicken this weekend.", "Cuối tuần nướng gà ăn đi."],
+      ["bland", "/blænd/", "adj", "nhạt, vô vị", "The soup is a bit bland. Can I have some salt?", "Canh hơi nhạt. Cho mình xin chút muối nha."],
+      ["side dish", "/ˈsaɪd dɪʃ/", "n", "món ăn kèm", "Would you like a salad as a side dish?", "Bạn có muốn gọi salad ăn kèm không?"]
+    ] },
+    { "pack": "zh-topic", "level": "FOOD", "rows": [
+      ["烤", "kǎo", "động từ", "nướng", "周末我们去烤肉吧。", "Zhōumò wǒmen qù kǎoròu ba.", "Cuối tuần tụi mình đi ăn đồ nướng đi."],
+      ["炒", "chǎo", "động từ", "xào", "妈妈炒的青菜特别好吃。", "Māma chǎo de qīngcài tèbié hǎochī.", "Rau mẹ xào ngon dữ lắm."],
+      ["套餐", "tàocān", "danh từ", "suất combo, set ăn", "我要一个汉堡套餐，饮料换成可乐。", "Wǒ yào yí ge hànbǎo tàocān, yǐnliào huànchéng kělè.", "Cho mình một phần combo hamburger, nước đổi qua Coca nha."],
+      ["口味", "kǒuwèi", "danh từ", "khẩu vị; vị (của món)", "这家店的奶茶有很多种口味。", "Zhè jiā diàn de nǎichá yǒu hěn duō zhǒng kǒuwèi.", "Trà sữa quán này có nhiều vị lắm."]
+    ] },
+    { "pack": "ja-topic", "level": "FOOD", "rows": [
+      ["焼く", "やく · yaku", "động từ", "nướng", "魚を焼くと、猫がすぐ台所に来る。", "Sakana o yaku to, neko ga sugu daidokoro ni kuru.", "Hễ nướng cá là con mèo chạy vô bếp liền."],
+      ["炒める", "いためる · itameru", "động từ", "xào", "野菜を強火でさっと炒めます。", "Yasai o tsuyobi de satto itamemasu.", "Xào rau thật nhanh trên lửa lớn."],
+      ["生", "なま · nama", "danh từ", "sống, tươi (chưa nấu)", "生の魚はちょっと苦手です。", "Nama no sakana wa chotto nigate desu.", "Cá sống thì mình hơi ngán."],
+      ["大盛り", "おおもり · ōmori", "danh từ", "phần lớn (thêm cơm, mì)", "ラーメン、大盛りでお願いします。", "Rāmen, ōmori de onegai shimasu.", "Cho mình tô ramen phần lớn nha."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới xếp hàng chờ nãy giờ. {sen} lướt xong chưa?"],
+    "ambush_fail": ["Chữ hôm qua mà cũng ú ớ. Tối qua lướt tới khuya chứ gì."],
+    "done": ["Xong. Tui đi ngủ tiếp, đừng có gọi."],
+    "idle_tap": ["Chạm tui làm chi. Bài nằm bên kia kìa."]
+  }
+}
