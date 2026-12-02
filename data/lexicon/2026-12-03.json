@@ -1,0 +1,423 @@
+{
+ "d": "2026-12-03",
+ "note": "Bơm Flyers, A1, C1 và N2 (26 chữ, mỏng nhất lộ trình, C1 lâu chưa bơm nhất), xoay sang Gia đình và Sức khoẻ (19 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng.",
+ "add": [
+  {
+   "pack": "en-yle",
+   "level": "FLYERS",
+   "rows": [
+    [
+     "tent",
+     "/tent/",
+     "n",
+     "cái lều",
+     "We put up our tent next to the lake, and the cat went straight inside.",
+     "Tụi mình dựng lều cạnh hồ, con mèo chui vô đầu tiên."
+    ],
+    [
+     "storm",
+     "/stɔːm/",
+     "n",
+     "cơn giông, cơn bão",
+     "There was a big storm last night, so the cat slept under my bed.",
+     "Tối qua giông lớn, nên con mèo chui xuống gầm giường ngủ."
+    ],
+    [
+     "scissors",
+     "/ˈsɪzəz/",
+     "n",
+     "cái kéo",
+     "Can I borrow your scissors? I need to cut this paper.",
+     "Cho mượn cây kéo chút được hông? Tui cần cắt tờ giấy này."
+    ],
+    [
+     "engine",
+     "/ˈendʒɪn/",
+     "n",
+     "động cơ, máy (xe, tàu)",
+     "The car engine is very loud this morning.",
+     "Sáng nay máy xe kêu to dễ sợ."
+    ]
+   ]
+  },
+  {
+   "pack": "en-exam",
+   "level": "A1",
+   "rows": [
+    [
+     "bedroom",
+     "/ˈbedruːm/",
+     "n",
+     "phòng ngủ",
+     "The cat sleeps in my bedroom every night.",
+     "Đêm nào con mèo cũng ngủ trong phòng tui."
+    ],
+    [
+     "holiday",
+     "/ˈhɒlədeɪ/",
+     "n",
+     "kỳ nghỉ",
+     "We go to the beach every summer holiday.",
+     "Hè nào được nghỉ là nhà mình cũng đi biển."
+    ],
+    [
+     "month",
+     "/mʌnθ/",
+     "n",
+     "tháng",
+     "My birthday is next month.",
+     "Tháng sau là sinh nhật tui."
+    ],
+    [
+     "apartment",
+     "/əˈpɑːtmənt/",
+     "n",
+     "căn hộ",
+     "My apartment is small, but the cat loves the big window.",
+     "Căn hộ tui nhỏ xíu, mà con mèo khoái cái cửa sổ bự lắm."
+    ]
+   ]
+  },
+  {
+   "pack": "en-exam",
+   "level": "C1",
+   "rows": [
+    [
+     "concede",
+     "/kənˈsiːd/",
+     "v",
+     "thừa nhận (miễn cưỡng)",
+     "He finally conceded that he hadn't opened the app for a week.",
+     "Cuối cùng ảnh cũng chịu nhận là cả tuần chưa mở app."
+    ],
+    [
+     "tentative",
+     "/ˈtentətɪv/",
+     "adj",
+     "tạm thời, chưa chắc chắn",
+     "We made a tentative plan to meet on Friday.",
+     "Tụi mình hẹn tạm thứ Sáu gặp, chưa chốt."
+    ],
+    [
+     "incentive",
+     "/ɪnˈsentɪv/",
+     "n",
+     "động lực, sự khuyến khích",
+     "A small reward can be a good incentive to keep studying.",
+     "Thưởng nhỏ nhỏ cũng là động lực tốt để học tiếp."
+    ],
+    [
+     "ambiguity",
+     "/ˌæmbɪˈɡjuːəti/",
+     "n",
+     "sự mơ hồ, nước đôi",
+     "Please rewrite this clause to remove any ambiguity.",
+     "Viết lại điều khoản này cho hết mơ hồ giùm nha."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-core",
+   "level": "N2",
+   "rows": [
+    [
+     "後回し",
+     "あとまわし · atomawashi",
+     "danh từ",
+     "để sau, gác lại",
+     "面倒な仕事をいつも後回しにしてしまう。",
+     "Mendō na shigoto o itsumo atomawashi ni shite shimau.",
+     "Việc gì phiền là tui toàn gác lại để sau."
+    ],
+    [
+     "手抜き",
+     "てぬき · tenuki",
+     "danh từ",
+     "làm qua loa, làm ẩu",
+     "この料理、ちょっと手抜きだね。",
+     "Kono ryōri, chotto tenuki da ne.",
+     "Món này nấu hơi qua loa ha."
+    ],
+    [
+     "勘違い",
+     "かんちがい · kanchigai",
+     "danh từ / động từ (する)",
+     "hiểu lầm, tưởng nhầm",
+     "会議は明日だと勘違いしていた。",
+     "Kaigi wa ashita da to kanchigai shite ita.",
+     "Tui cứ tưởng nhầm là mai mới họp."
+    ],
+    [
+     "物忘れ",
+     "ものわすれ · monowasure",
+     "danh từ",
+     "sự hay quên",
+     "最近、物忘れがひどくて、鍵をよくなくす。",
+     "Saikin, monowasure ga hidokute, kagi o yoku nakusu.",
+     "Dạo này quên trước quên sau, mất chìa khoá hoài."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "FAMILY",
+   "rows": [
+    [
+     "nephew",
+     "/ˈnefjuː/",
+     "n",
+     "cháu trai (con của anh chị em)",
+     "My nephew comes over every Sunday to play with the cat.",
+     "Thằng cháu tui Chủ nhật nào cũng qua chơi với con mèo."
+    ],
+    [
+     "niece",
+     "/niːs/",
+     "n",
+     "cháu gái (con của anh chị em)",
+     "My niece has just started primary school.",
+     "Con cháu gái tui mới vô lớp một."
+    ],
+    [
+     "generation",
+     "/ˌdʒenəˈreɪʃn/",
+     "n",
+     "thế hệ",
+     "Three generations live together in this house.",
+     "Nhà này ba thế hệ ở chung."
+    ],
+    [
+     "resemble",
+     "/rɪˈzembl/",
+     "v",
+     "giống (ai đó)",
+     "You really resemble your dad when you laugh.",
+     "Cười lên nhìn giống ba ghê."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "FAMILY",
+   "rows": [
+    [
+     "侄子",
+     "zhízi",
+     "danh từ",
+     "cháu trai (con của anh em trai)",
+     "我侄子每个周末都来我家玩猫。",
+     "Wǒ zhízi měi gè zhōumò dōu lái wǒ jiā wán māo.",
+     "Thằng cháu tui cuối tuần nào cũng qua nhà chơi với mèo."
+    ],
+    [
+     "团圆",
+     "tuányuán",
+     "động từ",
+     "đoàn tụ, sum họp",
+     "春节的时候，全家人都要回来团圆。",
+     "Chūnjié de shíhou, quán jiā rén dōu yào huílai tuányuán.",
+     "Tết đến là cả nhà phải về sum họp."
+    ],
+    [
+     "代沟",
+     "dàigōu",
+     "danh từ",
+     "khoảng cách thế hệ",
+     "我和爸爸之间有点儿代沟。",
+     "Wǒ hé bàba zhījiān yǒudiǎnr dàigōu.",
+     "Tui với ba hơi bị khác thế hệ, nói chuyện hổng hợp."
+    ],
+    [
+     "婆婆",
+     "pópo",
+     "danh từ",
+     "mẹ chồng",
+     "我婆婆包的饺子特别好吃。",
+     "Wǒ pópo bāo de jiǎozi tèbié hǎochī.",
+     "Sủi cảo mẹ chồng tui gói ngon dữ lắm."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "FAMILY",
+   "rows": [
+    [
+     "甥",
+     "おい · oi",
+     "danh từ",
+     "cháu trai (con của anh chị em)",
+     "甥が遊びに来ると、猫はすぐ隠れる。",
+     "Oi ga asobi ni kuru to, neko wa sugu kakureru.",
+     "Thằng cháu qua chơi là con mèo trốn liền."
+    ],
+    [
+     "姪",
+     "めい · mei",
+     "danh từ",
+     "cháu gái (con của anh chị em)",
+     "姪の誕生日にぬいぐるみを買った。",
+     "Mei no tanjōbi ni nuigurumi o katta.",
+     "Tui mua con thú bông tặng sinh nhật cháu gái."
+    ],
+    [
+     "世代",
+     "せだい · sedai",
+     "danh từ",
+     "thế hệ",
+     "祖父母とは世代が違うから、話が合わないこともある。",
+     "Sofubo to wa sedai ga chigau kara, hanashi ga awanai koto mo aru.",
+     "Khác thế hệ với ông bà nên có lúc nói chuyện hổng hợp."
+    ],
+    [
+     "似る",
+     "にる · niru",
+     "động từ",
+     "giống (ai đó)",
+     "猫は飼い主に似るって本当？",
+     "Neko wa kainushi ni niru tte hontō?",
+     "Nghe nói mèo nuôi lâu sẽ giống chủ, thiệt hông?"
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "HEALTH",
+   "rows": [
+    [
+     "injury",
+     "/ˈɪndʒəri/",
+     "n",
+     "chấn thương",
+     "He can't play football this week because of a knee injury.",
+     "Tuần này ảnh hổng đá banh được vì chấn thương đầu gối."
+    ],
+    [
+     "bandage",
+     "/ˈbændɪdʒ/",
+     "n",
+     "băng gạc, băng quấn",
+     "Put a bandage on that cut before the cat licks it.",
+     "Quấn băng vô vết cắt đi, không thôi mèo nó liếm."
+    ],
+    [
+     "painkiller",
+     "/ˈpeɪnkɪlə/",
+     "n",
+     "thuốc giảm đau",
+     "Take a painkiller and lie down for a while.",
+     "Uống viên giảm đau rồi nằm nghỉ chút đi."
+    ],
+    [
+     "blood pressure",
+     "/ˈblʌd ˌpreʃə/",
+     "n",
+     "huyết áp",
+     "The nurse checked my blood pressure before the check-up.",
+     "Y tá đo huyết áp cho tui trước khi khám."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "HEALTH",
+   "rows": [
+    [
+     "受伤",
+     "shòushāng",
+     "động từ",
+     "bị thương",
+     "他踢球的时候腿受伤了。",
+     "Tā tī qiú de shíhou tuǐ shòushāng le.",
+     "Ảnh đá banh bị thương ở chân."
+    ],
+    [
+     "血压",
+     "xuèyā",
+     "danh từ",
+     "huyết áp",
+     "医生说我的血压有点儿高。",
+     "Yīshēng shuō wǒ de xuèyā yǒudiǎnr gāo.",
+     "Bác sĩ nói huyết áp tui hơi cao."
+    ],
+    [
+     "止痛药",
+     "zhǐtòngyào",
+     "danh từ",
+     "thuốc giảm đau",
+     "牙疼得厉害，我吃了一片止痛药。",
+     "Yá téng de lìhai, wǒ chīle yí piàn zhǐtòngyào.",
+     "Nhức răng quá, tui uống một viên giảm đau."
+    ],
+    [
+     "住院",
+     "zhùyuàn",
+     "động từ",
+     "nằm viện, nhập viện",
+     "奶奶住院了，我们明天去看她。",
+     "Nǎinai zhùyuàn le, wǒmen míngtiān qù kàn tā.",
+     "Bà nội nằm viện rồi, mai tụi mình đi thăm bà."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "HEALTH",
+   "rows": [
+    [
+     "怪我",
+     "けが · kega",
+     "danh từ / động từ (する)",
+     "vết thương, bị thương",
+     "階段で転んで足を怪我した。",
+     "Kaidan de koronde ashi o kega shita.",
+     "Té cầu thang bị thương ở chân."
+    ],
+    [
+     "血圧",
+     "けつあつ · ketsuatsu",
+     "danh từ",
+     "huyết áp",
+     "毎朝、血圧を測っている。",
+     "Maiasa, ketsuatsu o hakatte iru.",
+     "Sáng nào tui cũng đo huyết áp."
+    ],
+    [
+     "痛み止め",
+     "いたみどめ · itamidome",
+     "danh từ",
+     "thuốc giảm đau",
+     "歯が痛くて、痛み止めを飲んだ。",
+     "Ha ga itakute, itamidome o nonda.",
+     "Đau răng quá nên tui uống thuốc giảm đau."
+    ],
+    [
+     "入院",
+     "にゅういん · nyūin",
+     "danh từ / động từ (する)",
+     "nằm viện, nhập viện",
+     "祖母が入院したので、週末にお見舞いに行く。",
+     "Sobo ga nyūin shita node, shūmatsu ni omimai ni iku.",
+     "Bà nhập viện nên cuối tuần tui đi thăm."
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "nag_new": [
+   "Chữ mới nằm đó chờ {sen} nãy giờ. Tui thì không chờ đâu."
+  ],
+  "forgot": [
+   "Mới học hôm qua mà quên. Lại lướt điện thoại tới khuya chứ gì."
+  ],
+  "idle_tap": [
+   "Chọc tui hoài. Chọc vô bài học kìa."
+  ],
+  "done": [
+   "Xong rồi đó. Đừng tưởng tui khen."
+  ],
+  "ambush_fail": [
+   "Né bài kiểu đó tui thấy hết nha {sen}."
+  ]
+ }
+}
