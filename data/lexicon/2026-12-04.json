@@ -1,0 +1,73 @@
+{
+  "d": "2026-12-04",
+  "note": "Bơm N1 (26 chữ, mỏng nhất lộ trình), N3, HSK4 và HSK5 (28), xoay sang Giao thông và Cảm xúc (19 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng.",
+  "add": [
+    { "pack": "ja-core", "level": "N1", "rows": [
+      ["漫然", "まんぜん · manzen", "trạng từ / tính từ な", "lơ mơ, không mục đích", "漫然とスマホを見ていたら、もう夜中だった。", "Manzen to sumaho o mite itara, mō yonaka datta.", "Lướt điện thoại lơ mơ một hồi, ngó lại đã nửa đêm."],
+      ["疎い", "うとい · utoi", "tính từ い", "mù tịt, không rành", "祖父は最新の機械に疎い。", "Sofu wa saishin no kikai ni utoi.", "Ông nội mù tịt mấy món máy móc đời mới."],
+      ["窮屈", "きゅうくつ · kyūkutsu", "tính từ な", "chật chội, gò bó", "猫は窮屈な箱にわざわざ入る。", "Neko wa kyūkutsu na hako ni wazawaza hairu.", "Mèo cứ cố chui vô cái hộp chật ních."],
+      ["無頓着", "むとんちゃく · mutonchaku", "tính từ な", "chẳng để tâm, xuề xoà", "時間に無頓着だと、後で困るよ。", "Jikan ni mutonchaku da to, ato de komaru yo.", "Không để tâm giờ giấc thì lát nữa khổ đó."]
+    ] },
+    { "pack": "ja-core", "level": "N3", "rows": [
+      ["ぼんやり", "bon'yari", "trạng từ / động từ する", "lơ đãng, thẫn thờ", "授業中、ぼんやり窓の外を見ていた。", "Jugyōchū, bon'yari mado no soto o mite ita.", "Trong giờ học cứ thẫn thờ ngó ra cửa sổ."],
+      ["集中", "しゅうちゅう · shūchū", "danh từ / động từ する", "tập trung", "スマホを置いたら、やっと集中できた。", "Sumaho o oitara, yatto shūchū dekita.", "Bỏ điện thoại xuống cái là tập trung được liền."],
+      ["暗記", "あんき · anki", "danh từ / động từ する", "học thuộc lòng", "毎日十個ずつ単語を暗記している。", "Mainichi jukko zutsu tango o anki shite iru.", "Ngày nào cũng học thuộc mười từ."],
+      ["退屈", "たいくつ · taikutsu", "tính từ な", "chán, buồn tẻ", "雨の日は猫も退屈そうだ。", "Ame no hi wa neko mo taikutsu sō da.", "Ngày mưa con mèo cũng coi bộ chán đời."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK4", "rows": [
+      ["按时", "ànshí", "trạng từ", "đúng giờ, đúng hạn", "你要按时吃饭，别只顾着玩手机。", "Nǐ yào ànshí chī fàn, bié zhǐ gùzhe wán shǒujī.", "Ăn cơm cho đúng giờ, đừng có cắm mặt vô điện thoại hoài."],
+      ["熟悉", "shúxī", "tính từ / động từ", "quen thuộc, rành", "我对这条路很熟悉。", "Wǒ duì zhè tiáo lù hěn shúxī.", "Con đường này tui rành lắm."],
+      ["打扰", "dǎrǎo", "động từ", "làm phiền", "猫在睡觉，别打扰它。", "Māo zài shuìjiào, bié dǎrǎo tā.", "Mèo đang ngủ, đừng có làm phiền nó."],
+      ["仔细", "zǐxì", "tính từ", "kỹ lưỡng, cẩn thận", "请仔细检查一遍再交。", "Qǐng zǐxì jiǎnchá yí biàn zài jiāo.", "Kiểm lại kỹ một lượt rồi hẵng nộp nha."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK5", "rows": [
+      ["把握", "bǎwò", "danh từ / động từ", "sự chắc chắn; nắm bắt", "这次考试你有把握吗？", "Zhè cì kǎoshì nǐ yǒu bǎwò ma?", "Kỳ thi này bạn có chắc ăn không?"],
+      ["规律", "guīlǜ", "danh từ / tính từ", "quy luật; nề nếp", "他的作息很有规律。", "Tā de zuòxī hěn yǒu guīlǜ.", "Giờ giấc ăn ngủ của ảnh rất nề nếp."],
+      ["消极", "xiāojí", "tính từ", "tiêu cực", "别这么消极，再试一次吧。", "Bié zhème xiāojí, zài shì yí cì ba.", "Đừng tiêu cực vậy, thử lại lần nữa coi."],
+      ["恢复", "huīfù", "động từ", "hồi phục, khôi phục", "睡了一觉，精神恢复了。", "Shuìle yí jiào, jīngshen huīfù le.", "Ngủ một giấc là tỉnh táo lại liền."]
+    ] },
+    { "pack": "en-topic", "level": "TRANSPORT", "rows": [
+      ["pedestrian", "/pəˈdestriən/", "n", "người đi bộ", "Drivers must stop for pedestrians at the crossing.", "Tài xế phải dừng cho người đi bộ qua đường."],
+      ["overtake", "/ˌəʊvəˈteɪk/", "v", "vượt (xe)", "Never overtake on a sharp bend.", "Đừng bao giờ vượt xe ở khúc cua gắt."],
+      ["toll", "/təʊl/", "n", "phí cầu đường", "We paid a small toll to cross the bridge.", "Tụi mình trả chút phí để qua cầu."],
+      ["roundabout", "/ˈraʊndəbaʊt/", "n", "vòng xoay, bùng binh", "Take the second exit at the roundabout.", "Tới bùng binh thì quẹo lối ra thứ hai."]
+    ] },
+    { "pack": "zh-topic", "level": "TRANSPORT", "rows": [
+      ["行人", "xíngrén", "danh từ", "người đi đường", "司机要让行人先过。", "Sījī yào ràng xíngrén xiān guò.", "Tài xế phải nhường người đi bộ qua trước."],
+      ["超车", "chāochē", "động từ", "vượt xe", "下雨天别随便超车。", "Xià yǔ tiān bié suíbiàn chāochē.", "Trời mưa đừng có vượt xe ẩu."],
+      ["收费站", "shōufèizhàn", "danh từ", "trạm thu phí", "前面就是收费站，准备好零钱。", "Qiánmiàn jiù shì shōufèizhàn, zhǔnbèi hǎo língqián.", "Phía trước là trạm thu phí, chuẩn bị tiền lẻ đi."],
+      ["环岛", "huándǎo", "danh từ", "vòng xoay, bùng binh", "过了环岛再右转。", "Guòle huándǎo zài yòu zhuǎn.", "Qua bùng binh rồi quẹo phải."]
+    ] },
+    { "pack": "ja-topic", "level": "TRANSPORT", "rows": [
+      ["歩行者", "ほこうしゃ · hokōsha", "danh từ", "người đi bộ", "ここは歩行者優先です。", "Koko wa hokōsha yūsen desu.", "Chỗ này ưu tiên người đi bộ."],
+      ["追い越す", "おいこす · oikosu", "động từ", "vượt, qua mặt", "急なカーブで追い越すのは危ない。", "Kyū na kābu de oikosu no wa abunai.", "Vượt xe ở khúc cua gắt là dễ tai nạn lắm."],
+      ["料金所", "りょうきんじょ · ryōkinjo", "danh từ", "trạm thu phí", "高速の料金所で少し渋滞した。", "Kōsoku no ryōkinjo de sukoshi jūtai shita.", "Kẹt xe chút xíu ở trạm thu phí cao tốc."],
+      ["終電", "しゅうでん · shūden", "danh từ", "chuyến tàu cuối", "飲み会が長引いて、終電を逃した。", "Nomikai ga nagabiite, shūden o nogashita.", "Nhậu kéo dài quá, lỡ mất chuyến tàu cuối."]
+    ] },
+    { "pack": "en-topic", "level": "FEEL", "rows": [
+      ["upset", "/ʌpˈset/", "adj", "buồn bực, phiền lòng", "She was upset because nobody called her.", "Nhỏ buồn vì chẳng ai gọi cho nhỏ."],
+      ["thrilled", "/θrɪld/", "adj", "mừng rơn, phấn khích", "I was thrilled to pass the test.", "Đậu bài kiểm tra cái mừng rơn."],
+      ["ashamed", "/əˈʃeɪmd/", "adj", "xấu hổ (vì việc mình làm)", "He felt ashamed of skipping his lessons again.", "Ảnh thấy xấu hổ vì lại trốn học nữa."],
+      ["moody", "/ˈmuːdi/", "adj", "tính khí thất thường", "My cat gets moody right before dinner.", "Trước giờ ăn là con mèo nhà tui sáng nắng chiều mưa."]
+    ] },
+    { "pack": "zh-topic", "level": "FEEL", "rows": [
+      ["郁闷", "yùmèn", "tính từ", "bực bội, buồn bực", "下了一整天雨，真郁闷。", "Xiàle yì zhěng tiān yǔ, zhēn yùmèn.", "Mưa cả ngày, bực bội ghê."],
+      ["惊讶", "jīngyà", "tính từ", "ngạc nhiên", "他居然早起了，我很惊讶。", "Tā jūrán zǎo qǐ le, wǒ hěn jīngyà.", "Ảnh vậy mà dậy sớm, tui ngạc nhiên thiệt."],
+      ["害羞", "hàixiū", "tính từ", "mắc cỡ", "她一被夸就害羞。", "Tā yí bèi kuā jiù hàixiū.", "Nhỏ hễ được khen là mắc cỡ."],
+      ["满足", "mǎnzú", "tính từ / động từ", "thoả mãn, hài lòng", "猫吃饱了，一脸满足。", "Māo chībǎo le, yì liǎn mǎnzú.", "Mèo ăn no rồi, mặt hả hê ghê."]
+    ] },
+    { "pack": "ja-topic", "level": "FEEL", "rows": [
+      ["落ち込む", "おちこむ · ochikomu", "động từ", "suy sụp, buồn xo", "テストに落ちて、少し落ち込んだ。", "Tesuto ni ochite, sukoshi ochikonda.", "Rớt bài kiểm tra nên hơi buồn xo."],
+      ["照れる", "てれる · tereru", "động từ", "ngượng, mắc cỡ", "褒められると、つい照れてしまう。", "Homerareru to, tsui terete shimau.", "Được khen là tự nhiên thấy ngượng."],
+      ["驚く", "おどろく · odoroku", "động từ", "ngạc nhiên, giật mình", "猫が驚くほど高く跳んだ。", "Neko ga odoroku hodo takaku tonda.", "Con mèo nhảy cao tới bất ngờ."],
+      ["憂鬱", "ゆううつ · yūutsu", "tính từ な", "u uất, uể oải trong lòng", "月曜の朝はちょっと憂鬱だ。", "Getsuyō no asa wa chotto yūutsu da.", "Sáng thứ Hai là thấy hơi oải."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó chờ nãy giờ. {sen} lướt xong chưa?"],
+    "idle_tap": ["Chọc tui hoài. Học xong rồi hẵng chọc."],
+    "forgot": ["Mới học hôm qua mà quên. Tui nhớ dùm à?"],
+    "life_phone": ["Lại cầm điện thoại. Mở app học thì tui còn nể."],
+    "done": ["Xong rồi đó. Mai đừng có trốn."]
+  }
+}
