@@ -1,0 +1,427 @@
+{
+  "d": "2026-12-05",
+  "note": "Bơm HSK6 (28 chữ, mỏng nhất lộ trình), N2, Starters và Movers (30), xoay sang Xin việc và Bán hàng (20 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng.",
+  "add": [
+    {
+      "pack": "zh-hsk",
+      "level": "HSK6",
+      "rows": [
+        [
+          "漫不经心",
+          "mànbùjīngxīn",
+          "thành ngữ",
+          "lơ là, chẳng để tâm",
+          "他漫不经心地翻着书，眼睛却一直盯着手机。",
+          "Tā mànbùjīngxīn de fānzhe shū, yǎnjing què yìzhí dīngzhe shǒujī.",
+          "Ảnh lật sách lơ là, mắt thì dán vô điện thoại."
+        ],
+        [
+          "纳闷",
+          "nàmèn",
+          "động từ / tính từ",
+          "thắc mắc, lấy làm lạ",
+          "我很纳闷，猫为什么总睡在键盘上。",
+          "Wǒ hěn nàmèn, māo wèishénme zǒng shuì zài jiànpán shang.",
+          "Tui thắc mắc hoài, sao con mèo cứ nằm ngủ trên bàn phím."
+        ],
+        [
+          "斟酌",
+          "zhēnzhuó",
+          "động từ",
+          "cân nhắc kỹ",
+          "这个决定你再斟酌一下。",
+          "Zhège juédìng nǐ zài zhēnzhuó yíxià.",
+          "Quyết định này bạn cân nhắc thêm chút nữa đi."
+        ],
+        [
+          "全力以赴",
+          "quánlìyǐfù",
+          "thành ngữ",
+          "dốc toàn lực",
+          "离考试只有一个月了，我要全力以赴。",
+          "Lí kǎoshì zhǐyǒu yí ge yuè le, wǒ yào quánlìyǐfù.",
+          "Còn đúng một tháng là thi, tui phải dốc hết sức."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-core",
+      "level": "N2",
+      "rows": [
+        [
+          "見直す",
+          "みなおす · minaosu",
+          "động từ",
+          "xem lại, rà lại",
+          "提出する前に、答えをもう一度見直そう。",
+          "Teishutsu suru mae ni, kotae o mō ichido minaosō.",
+          "Trước khi nộp, rà lại đáp án thêm lần nữa đi."
+        ],
+        [
+          "抱える",
+          "かかえる · kakaeru",
+          "động từ",
+          "ôm; gánh (việc, chuyện)",
+          "仕事をたくさん抱えていて、休む暇がない。",
+          "Shigoto o takusan kakaete ite, yasumu hima ga nai.",
+          "Ôm cả đống việc, chẳng có lúc nào nghỉ."
+        ],
+        [
+          "心掛ける",
+          "こころがける · kokorogakeru",
+          "động từ",
+          "lưu tâm, cố giữ (thói quen)",
+          "毎日少しずつ単語を覚えるように心掛けている。",
+          "Mainichi sukoshi zutsu tango o oboeru yō ni kokorogakete iru.",
+          "Tui cố giữ thói quen mỗi ngày nhớ vài chữ."
+        ],
+        [
+          "継続",
+          "けいぞく · keizoku",
+          "danh từ / động từ する",
+          "sự duy trì, tiếp tục",
+          "勉強は継続することが一番大事だ。",
+          "Benkyō wa keizoku suru koto ga ichiban daiji da.",
+          "Học thì quan trọng nhất là đều đặn bền bỉ."
+        ]
+      ]
+    },
+    {
+      "pack": "en-yle",
+      "level": "STARTERS",
+      "rows": [
+        [
+          "monkey",
+          "/ˈmʌŋki/",
+          "n",
+          "con khỉ",
+          "The monkey is eating a banana.",
+          "Con khỉ đang ăn chuối."
+        ],
+        [
+          "tiger",
+          "/ˈtaɪɡə/",
+          "n",
+          "con hổ",
+          "The tiger is big and orange.",
+          "Con hổ to và màu cam."
+        ],
+        [
+          "watermelon",
+          "/ˈwɔːtəmelən/",
+          "n",
+          "dưa hấu",
+          "I like watermelon in summer.",
+          "Mùa hè tui khoái ăn dưa hấu."
+        ],
+        [
+          "zoo",
+          "/zuː/",
+          "n",
+          "sở thú",
+          "We go to the zoo on Sunday.",
+          "Chủ nhật tụi mình đi sở thú."
+        ]
+      ]
+    },
+    {
+      "pack": "en-yle",
+      "level": "MOVERS",
+      "rows": [
+        [
+          "lion",
+          "/ˈlaɪən/",
+          "n",
+          "sư tử",
+          "The lion is sleeping under a tree.",
+          "Con sư tử đang ngủ dưới gốc cây."
+        ],
+        [
+          "rabbit",
+          "/ˈræbɪt/",
+          "n",
+          "con thỏ",
+          "The rabbit has long ears.",
+          "Con thỏ có đôi tai dài."
+        ],
+        [
+          "soup",
+          "/suːp/",
+          "n",
+          "món súp, canh",
+          "Mum makes hot soup when it's cold.",
+          "Trời lạnh là mẹ nấu canh nóng."
+        ],
+        [
+          "cheese",
+          "/tʃiːz/",
+          "n",
+          "phô mai",
+          "Do you like cheese sandwiches?",
+          "Bạn thích bánh mì kẹp phô mai không?"
+        ]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "vacancy",
+          "/ˈveɪkənsi/",
+          "n",
+          "vị trí đang tuyển",
+          "The company has a vacancy for a sales assistant.",
+          "Công ty đang tuyển một chỗ trợ lý bán hàng."
+        ],
+        [
+          "applicant",
+          "/ˈæplɪkənt/",
+          "n",
+          "người nộp đơn, ứng viên",
+          "Over two hundred applicants sent their CVs.",
+          "Có hơn hai trăm người gửi CV ứng tuyển."
+        ],
+        [
+          "internship",
+          "/ˈɪntɜːnʃɪp/",
+          "n",
+          "kỳ thực tập",
+          "She did a three-month internship at a bank.",
+          "Nhỏ thực tập ba tháng ở ngân hàng."
+        ],
+        [
+          "career",
+          "/kəˈrɪə/",
+          "n",
+          "sự nghiệp, nghề nghiệp",
+          "He wants a career in marketing.",
+          "Ảnh muốn theo nghề marketing."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "岗位",
+          "gǎngwèi",
+          "danh từ",
+          "vị trí công việc",
+          "这个岗位要求会说英语。",
+          "Zhège gǎngwèi yāoqiú huì shuō Yīngyǔ.",
+          "Vị trí này yêu cầu biết nói tiếng Anh."
+        ],
+        [
+          "求职信",
+          "qiúzhíxìn",
+          "danh từ",
+          "thư xin việc",
+          "投简历的时候最好附上一封求职信。",
+          "Tóu jiǎnlì de shíhou zuìhǎo fùshang yì fēng qiúzhíxìn.",
+          "Lúc nộp CV nhớ kèm theo thư xin việc nha."
+        ],
+        [
+          "应届生",
+          "yìngjièshēng",
+          "danh từ",
+          "sinh viên mới ra trường",
+          "很多公司都在招应届生。",
+          "Hěn duō gōngsī dōu zài zhāo yìngjièshēng.",
+          "Nhiều công ty đang tuyển sinh viên mới ra trường."
+        ],
+        [
+          "入职",
+          "rùzhí",
+          "động từ",
+          "vào làm, nhận việc",
+          "我下个月一号正式入职。",
+          "Wǒ xià ge yuè yī hào zhèngshì rùzhí.",
+          "Mùng một tháng sau tui chính thức đi làm."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "就活",
+          "しゅうかつ · shūkatsu",
+          "danh từ",
+          "săn việc (của sinh viên)",
+          "大学三年生から就活を始める人が多い。",
+          "Daigaku sannensei kara shūkatsu o hajimeru hito ga ōi.",
+          "Nhiều người bắt đầu săn việc từ năm ba đại học."
+        ],
+        [
+          "募集",
+          "ぼしゅう · boshū",
+          "danh từ / động từ する",
+          "tuyển, chiêu mộ",
+          "駅前のカフェでアルバイトを募集している。",
+          "Ekimae no kafe de arubaito o boshū shite iru.",
+          "Quán cà phê trước ga đang tuyển người làm thêm."
+        ],
+        [
+          "入社",
+          "にゅうしゃ · nyūsha",
+          "danh từ / động từ する",
+          "vào làm công ty",
+          "四月に新しい会社に入社します。",
+          "Shigatsu ni atarashii kaisha ni nyūsha shimasu.",
+          "Tháng tư tui vào làm công ty mới."
+        ],
+        [
+          "エントリーシート",
+          "entorī shīto",
+          "danh từ",
+          "phiếu đăng ký ứng tuyển (ES)",
+          "エントリーシートの締め切りは明日だ。",
+          "Entorī shīto no shimekiri wa ashita da.",
+          "Hạn nộp phiếu ứng tuyển là ngày mai rồi."
+        ]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "SALES",
+      "rows": [
+        [
+          "sales rep",
+          "/ˈseɪlz rep/",
+          "n",
+          "nhân viên kinh doanh",
+          "A sales rep called me three times today.",
+          "Hôm nay có ông nhân viên sale gọi tui ba lần."
+        ],
+        [
+          "customer service",
+          "/ˌkʌstəmə ˈsɜːvɪs/",
+          "n",
+          "dịch vụ chăm sóc khách hàng",
+          "Their customer service is fast and friendly.",
+          "Bên đó chăm sóc khách vừa nhanh vừa dễ chịu."
+        ],
+        [
+          "word of mouth",
+          "/ˌwɜːd əv ˈmaʊθ/",
+          "n",
+          "truyền miệng",
+          "Most of our new customers come by word of mouth.",
+          "Phần lớn khách mới tới là nhờ người ta truyền miệng."
+        ],
+        [
+          "hotline",
+          "/ˈhɒtlaɪn/",
+          "n",
+          "đường dây nóng",
+          "Call our hotline if your order is late.",
+          "Đơn tới trễ thì gọi đường dây nóng nha."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "SALES",
+      "rows": [
+        [
+          "客服",
+          "kèfù",
+          "danh từ",
+          "chăm sóc khách hàng",
+          "有问题可以随时联系客服。",
+          "Yǒu wèntí kěyǐ suíshí liánxì kèfù.",
+          "Có gì cứ liên hệ chăm sóc khách hàng bất cứ lúc nào."
+        ],
+        [
+          "下单",
+          "xiàdān",
+          "động từ",
+          "đặt hàng (chốt đơn)",
+          "今天下单，明天就能到。",
+          "Jīntiān xiàdān, míngtiān jiù néng dào.",
+          "Đặt hôm nay là mai tới liền."
+        ],
+        [
+          "好评",
+          "hǎopíng",
+          "danh từ",
+          "đánh giá tốt, lời khen",
+          "收到货以后，麻烦给个好评。",
+          "Shōudào huò yǐhòu, máfan gěi ge hǎopíng.",
+          "Nhận hàng rồi nhờ bạn đánh giá tốt cho shop nha."
+        ],
+        [
+          "包邮",
+          "bāoyóu",
+          "động từ",
+          "miễn phí vận chuyển",
+          "满一百元包邮。",
+          "Mǎn yìbǎi yuán bāoyóu.",
+          "Đơn từ một trăm tệ là được miễn phí ship."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "SALES",
+      "rows": [
+        [
+          "顧客",
+          "こきゃく · kokyaku",
+          "danh từ",
+          "khách hàng",
+          "顧客の声を大切にしています。",
+          "Kokyaku no koe o taisetsu ni shite imasu.",
+          "Tụi tui luôn coi trọng ý kiến khách hàng."
+        ],
+        [
+          "販売",
+          "はんばい · hanbai",
+          "danh từ / động từ する",
+          "bán, phân phối",
+          "この店では手作りのパンを販売しています。",
+          "Kono mise de wa tezukuri no pan o hanbai shite imasu.",
+          "Tiệm này có bán bánh mì làm tay."
+        ],
+        [
+          "問い合わせ",
+          "といあわせ · toiawase",
+          "danh từ",
+          "sự liên hệ hỏi, thắc mắc",
+          "お問い合わせはこちらの番号までどうぞ。",
+          "O-toiawase wa kochira no bangō made dōzo.",
+          "Cần hỏi gì xin gọi vào số này."
+        ],
+        [
+          "新規",
+          "しんき · shinki",
+          "danh từ",
+          "mới (khách mới, đơn mới)",
+          "新規のお客様には割引があります。",
+          "Shinki no okyakusama ni wa waribiki ga arimasu.",
+          "Khách mới thì được giảm giá."
+        ]
+      ]
+    }
+  ],
+  "lines": {
+    "life_towel": [
+      "Khăn tắm này giờ là giường tui. {sen} đi lấy cái khác đi."
+    ],
+    "nag_new": [
+      "Chữ mới tới rồi đó. {sen} định để nó mốc meo hả?"
+    ],
+    "ambush_fail": [
+      "Chữ này học rồi mà. Bữa đó {sen} lướt điện thoại chứ học gì."
+    ],
+    "idle_tap": [
+      "Gõ tui hoài. Gõ vô nút học kìa."
+    ],
+    "done": [
+      "Rồi, xong. Mai mà trốn là tui biết liền."
+    ]
+  }
+}
