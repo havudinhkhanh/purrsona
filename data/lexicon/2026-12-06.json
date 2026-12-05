@@ -1,0 +1,73 @@
+{
+  "d": "2026-12-06",
+  "note": "Bơm Flyers, A1, C1 và N1 (30 chữ, mỏng nhất lộ trình), xoay sang Thương mại và Tài chính (20–21 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-yle", "level": "FLYERS", "rows": [
+      ["suitcase", "/ˈsuːtkeɪs/", "n", "va li", "The cat is sleeping in my suitcase again.", "Con mèo lại chui vô va li của tui ngủ nữa rồi."],
+      ["torch", "/tɔːtʃ/", "n", "đèn pin", "Take a torch, it's dark in the garden.", "Cầm theo cây đèn pin đi, ngoài vườn tối thui."],
+      ["factory", "/ˈfæktəri/", "n", "nhà máy", "My uncle works in a toy factory.", "Chú tui làm ở nhà máy đồ chơi."],
+      ["picnic", "/ˈpɪknɪk/", "n", "buổi dã ngoại", "We had a picnic by the river on Sunday.", "Chủ nhật cả nhà đi dã ngoại bên bờ sông."]
+    ] },
+    { "pack": "en-exam", "level": "A1", "rows": [
+      ["postcard", "/ˈpəʊstkɑːd/", "n", "bưu thiếp", "I sent a postcard to my friend from Da Lat.", "Tui gửi tấm bưu thiếp từ Đà Lạt cho bạn."],
+      ["village", "/ˈvɪlɪdʒ/", "n", "làng", "My grandma lives in a small village.", "Bà ngoại tui sống ở một cái làng nhỏ."],
+      ["camera", "/ˈkæmərə/", "n", "máy ảnh", "Don't put the camera near the cat.", "Đừng để máy ảnh gần con mèo."],
+      ["sandwich", "/ˈsænwɪtʃ/", "n", "bánh mì kẹp", "I eat a sandwich for lunch.", "Trưa tui ăn bánh mì kẹp."]
+    ] },
+    { "pack": "en-exam", "level": "C1", "rows": [
+      ["complacent", "/kəmˈpleɪsnt/", "adj", "tự mãn, chủ quan", "Don't get complacent after one good test.", "Mới làm tốt có một bài kiểm tra thì đừng chủ quan."],
+      ["attain", "/əˈteɪn/", "v", "đạt được (sau nỗ lực)", "Few learners attain fluency without daily practice.", "Ít ai nói trôi chảy được mà không luyện mỗi ngày."],
+      ["inclination", "/ˌɪŋklɪˈneɪʃn/", "n", "ý muốn, xu hướng", "I have no inclination to study after dinner.", "Ăn tối xong là tui hết muốn học luôn."],
+      ["lapse", "/læps/", "n", "phút lơ đễnh, sơ suất", "A brief lapse in concentration cost me the point.", "Lơ đễnh có chút xíu mà mất điểm."]
+    ] },
+    { "pack": "ja-core", "level": "N1", "rows": [
+      ["怠慢", "たいまん · taiman", "danh từ / tính từ đuôi na", "chểnh mảng, lơ là", "復習をサボるのは怠慢だよ。", "Fukushū o saboru no wa taiman da yo.", "Bỏ ôn bài là chểnh mảng đó nha."],
+      ["惰性", "だせい · dasei", "danh từ", "quán tính, theo thói quen", "惰性でスマホを見続けてしまった。", "Dasei de sumaho o mitsuzukete shimatta.", "Theo quán tính mà ngồi lướt điện thoại hoài luôn."],
+      ["手抜かり", "てぬかり · tenukari", "danh từ", "sơ suất, sót", "準備に手抜かりがないか確認した。", "Junbi ni tenukari ga nai ka kakunin shita.", "Đã kiểm lại coi khâu chuẩn bị có sót gì không."],
+      ["打ち込む", "うちこむ · uchikomu", "động từ", "dốc sức, miệt mài", "猫は毎日昼寝に打ち込んでいる。", "Neko wa mainichi hirune ni uchikonde iru.", "Con mèo ngày nào cũng miệt mài ngủ trưa."]
+    ] },
+    { "pack": "en-topic", "level": "FIN", "rows": [
+      ["accounts receivable", "/əˈkaʊnts rɪˈsiːvəbl/", "n", "khoản phải thu", "Accounts receivable rose because customers paid late.", "Khoản phải thu tăng vì khách trả tiền trễ."],
+      ["deferred revenue", "/dɪˈfɜːd ˈrevənjuː/", "n", "doanh thu chưa thực hiện", "Annual fees paid in advance are recorded as deferred revenue.", "Phí cả năm khách trả trước được ghi vào doanh thu chưa thực hiện."],
+      ["accrued expense", "/əˈkruːd ɪkˈspens/", "n", "chi phí phải trả (trích trước)", "December's electricity bill is booked as an accrued expense.", "Tiền điện tháng 12 được ghi nhận vô chi phí phải trả."],
+      ["provision", "/prəˈvɪʒn/", "n", "khoản dự phòng", "The company made a provision for doubtful debts.", "Công ty trích lập dự phòng nợ phải thu khó đòi."]
+    ] },
+    { "pack": "zh-topic", "level": "FIN", "rows": [
+      ["利润表", "lìrùnbiǎo", "danh từ", "báo cáo kết quả kinh doanh", "这个月的利润表还没做完。", "Zhège yuè de lìrùnbiǎo hái méi zuò wán.", "Báo cáo kết quả kinh doanh tháng này còn chưa làm xong."],
+      ["负债", "fùzhài", "danh từ", "nợ phải trả", "公司的负债比去年少了。", "Gōngsī de fùzhài bǐ qùnián shǎo le.", "Nợ phải trả của công ty ít hơn năm ngoái."],
+      ["所有者权益", "suǒyǒuzhě quányì", "danh từ", "vốn chủ sở hữu", "资产减去负债就是所有者权益。", "Zīchǎn jiǎnqù fùzhài jiù shì suǒyǒuzhě quányì.", "Tài sản trừ nợ phải trả chính là vốn chủ sở hữu."],
+      ["计提", "jìtí", "động từ", "trích lập (dự phòng, khấu hao)", "年底要计提坏账准备。", "Niándǐ yào jìtí huàizhàng zhǔnbèi.", "Cuối năm phải trích lập dự phòng nợ khó đòi."]
+    ] },
+    { "pack": "ja-topic", "level": "FIN", "rows": [
+      ["損益計算書", "そんえきけいさんしょ · son'eki keisansho", "danh từ", "báo cáo kết quả kinh doanh (P/L)", "今月の損益計算書をまだ見ていない。", "Kongetsu no son'eki keisansho o mada mite inai.", "Tui chưa coi báo cáo kết quả kinh doanh tháng này."],
+      ["負債", "ふさい · fusai", "danh từ", "nợ phải trả", "会社の負債が少しずつ減っている。", "Kaisha no fusai ga sukoshi zutsu hette iru.", "Nợ phải trả của công ty đang giảm từ từ."],
+      ["引当金", "ひきあてきん · hikiatekin", "danh từ", "khoản dự phòng", "年末に貸倒引当金を計上した。", "Nenmatsu ni kashidaore hikiatekin o keijō shita.", "Cuối năm đã ghi nhận dự phòng nợ khó đòi."],
+      ["仕訳", "しわけ · shiwake", "danh từ", "bút toán, định khoản", "この取引の仕訳を確認してください。", "Kono torihiki no shiwake o kakunin shite kudasai.", "Kiểm tra giùm bút toán của giao dịch này nha."]
+    ] },
+    { "pack": "en-topic", "level": "COMM", "rows": [
+      ["consignment", "/kənˈsaɪnmənt/", "n", "lô hàng gửi đi; hàng ký gửi", "The first consignment will leave Hai Phong on Friday.", "Lô hàng đầu tiên sẽ rời Hải Phòng hôm thứ Sáu."],
+      ["letter of credit", "/ˌletər əv ˈkredɪt/", "n", "thư tín dụng (L/C)", "The buyer will pay by letter of credit.", "Bên mua sẽ thanh toán bằng thư tín dụng."],
+      ["minimum order quantity", "/ˈmɪnɪməm ˈɔːdə ˈkwɒntəti/", "n", "số lượng đặt hàng tối thiểu (MOQ)", "Their minimum order quantity is 500 units.", "Bên đó đặt tối thiểu 500 cái mới chịu."],
+      ["tender", "/ˈtendə/", "n", "gói thầu, hồ sơ dự thầu", "We submitted a tender for the school's new computers.", "Bên tui đã nộp hồ sơ dự thầu gói máy tính mới cho trường."]
+    ] },
+    { "pack": "zh-topic", "level": "COMM", "rows": [
+      ["采购", "cǎigòu", "động từ", "thu mua", "采购部下周要去工厂看货。", "Cǎigòubù xià zhōu yào qù gōngchǎng kàn huò.", "Tuần sau phòng thu mua xuống nhà máy coi hàng."],
+      ["信用证", "xìnyòngzhèng", "danh từ", "thư tín dụng (L/C)", "客户要求用信用证付款。", "Kèhù yāoqiú yòng xìnyòngzhèng fùkuǎn.", "Khách yêu cầu thanh toán bằng thư tín dụng."],
+      ["起订量", "qǐdìngliàng", "danh từ", "số lượng đặt tối thiểu (MOQ)", "这款杯子的起订量是一千个。", "Zhè kuǎn bēizi de qǐdìngliàng shì yìqiān gè.", "Mẫu ly này đặt tối thiểu một ngàn cái."],
+      ["招标", "zhāobiāo", "động từ", "mời thầu", "学校下个月招标买新电脑。", "Xuéxiào xià gè yuè zhāobiāo mǎi xīn diànnǎo.", "Tháng sau trường mở thầu mua máy tính mới."]
+    ] },
+    { "pack": "ja-topic", "level": "COMM", "rows": [
+      ["調達", "ちょうたつ · chōtatsu", "danh từ", "thu mua, cung ứng", "部品の調達が遅れている。", "Buhin no chōtatsu ga okurete iru.", "Khâu mua linh kiện đang bị trễ."],
+      ["信用状", "しんようじょう · shin'yōjō", "danh từ", "thư tín dụng (L/C)", "支払いは信用状でお願いします。", "Shiharai wa shin'yōjō de onegai shimasu.", "Thanh toán bằng thư tín dụng giùm nha."],
+      ["入札", "にゅうさつ · nyūsatsu", "danh từ", "đấu thầu", "来月の入札に参加する予定だ。", "Raigetsu no nyūsatsu ni sanka suru yotei da.", "Tháng sau bên tui định tham gia đấu thầu."],
+      ["単価", "たんか · tanka", "danh từ", "đơn giá", "単価をもう少し下げられますか。", "Tanka o mō sukoshi sageraremasu ka.", "Đơn giá bớt thêm chút được hông?"]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó cả buổi. {sen} tính để mốc hả?"],
+    "ui_skip": ["Né chữ khó. Mai nó vẫn nằm đó."],
+    "life_phone": ["Cuộn hoài không mỏi tay hả {sen}?"],
+    "jab_idle": ["Ngồi đó. Chữ không tự chui vô đâu."],
+    "done": ["Xong. Mai đừng trốn."]
+  }
+}
