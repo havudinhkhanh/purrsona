@@ -1,0 +1,73 @@
+{
+  "d": "2026-12-07",
+  "note": "Thứ hai: bơm Chữ sâu · 1 (16 chữ, lâu nhất chưa bơm) và Đời thường cho cả 3 thứ tiếng, thêm N3 (32, mỏng nhất lộ trình cùng HSK4–6) và xoay sang chủ đề Mua sắm (22 chữ, lâu nhất chưa bơm); API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "ja-core", "level": "N3", "rows": [
+      ["節約", "せつやく · setsuyaku", "danh từ / động từ する", "tiết kiệm (chi tiêu)", "今月は節約して、猫のおやつだけ買う。", "Kongetsu wa setsuyaku shite, neko no oyatsu dake kau.", "Tháng này tiết kiệm, chỉ mua đồ ăn vặt cho con mèo thôi."],
+      ["悩む", "なやむ · nayamu", "động từ", "phân vân, khổ tâm", "どのケーキにするか、いつも十分は悩む。", "Dono kēki ni suru ka, itsumo juppun wa nayamu.", "Lấy bánh nào thôi mà lần nào cũng phân vân cả mười phút."],
+      ["貯金", "ちょきん · chokin", "danh từ / động từ する", "tiền để dành; để dành tiền", "毎月少しずつ貯金して、旅行に行きたい。", "Maitsuki sukoshi zutsu chokin shite, ryokō ni ikitai.", "Mỗi tháng để dành chút chút, rồi đi du lịch."],
+      ["確認", "かくにん · kakunin", "danh từ / động từ する", "xác nhận, kiểm tra lại", "出かける前に、鍵を確認してね。", "Dekakeru mae ni, kagi o kakunin shite ne.", "Trước khi ra khỏi nhà nhớ kiểm tra lại chìa khoá nha."]
+    ]},
+    { "pack": "en-deep", "level": "DEEP1", "rows": [
+      ["hush", "/hʌʃ/", "n", "sự lặng im, yên ắng", "I love the hush of the house before everyone wakes up.", "Mình thích cái yên ắng của căn nhà lúc chưa ai thức dậy."],
+      ["savor", "/ˈseɪvə(r)/", "v", "tận hưởng, nhâm nhi từng chút", "Put your phone down and savor your coffee.", "Cất điện thoại đi, nhâm nhi ly cà phê cho đã."],
+      ["unhurried", "/ʌnˈhʌrid/", "adj", "thong thả, không vội vàng", "We had an unhurried breakfast on the balcony with the cat.", "Tụi mình ăn sáng thong thả ngoài ban công với con mèo."],
+      ["tenderness", "/ˈtendənəs/", "n", "sự dịu dàng, trìu mến", "She stroked the old cat with great tenderness.", "Cổ vuốt con mèo già hết sức dịu dàng."]
+    ]},
+    { "pack": "zh-deep", "level": "DEEP1", "rows": [
+      ["思念", "sīniàn", "động từ / danh từ", "nỗi nhớ; nhớ nhung (người, quê nhà)", "一到冬天，我就特别思念家乡的味道。", "Yí dào dōngtiān, wǒ jiù tèbié sīniàn jiāxiāng de wèidào.", "Cứ tới mùa đông là mình nhớ hương vị quê nhà da diết."],
+      ["从容", "cóngróng", "tính từ", "ung dung, bình thản", "不管多忙，她说话总是很从容。", "Bùguǎn duō máng, tā shuōhuà zǒngshì hěn cóngróng.", "Bận cỡ nào thì cổ nói chuyện vẫn ung dung."],
+      ["静谧", "jìngmì", "tính từ", "tĩnh lặng, yên ả", "清晨的小巷很静谧，只有一只猫走过。", "Qīngchén de xiǎoxiàng hěn jìngmì, zhǐyǒu yì zhī māo zǒuguò.", "Hẻm nhỏ sáng sớm yên ả, chỉ có một con mèo đi ngang."],
+      ["晚风", "wǎnfēng", "danh từ", "gió chiều, gió đêm", "坐在阳台上吹晚风，什么都不想。", "Zuò zài yángtái shang chuī wǎnfēng, shénme dōu bù xiǎng.", "Ngồi ngoài ban công hóng gió chiều, chẳng nghĩ gì hết."]
+    ]},
+    { "pack": "ja-deep", "level": "DEEP1", "rows": [
+      ["束の間", "つかのま · tsuka no ma", "danh từ", "khoảnh khắc ngắn ngủi", "雨がやんで、束の間の青空が見えた。", "Ame ga yande, tsuka no ma no aozora ga mieta.", "Mưa tạnh, thấy được chút trời xanh trong chốc lát."],
+      ["ほっこり", "hokkori", "phó từ / động từ する", "ấm lòng, dễ chịu", "寝ている猫を見ると、ほっこりする。", "Nete iru neko o miru to, hokkori suru.", "Nhìn con mèo ngủ là thấy ấm lòng."],
+      ["慈しむ", "いつくしむ · itsukushimu", "động từ", "nâng niu, thương yêu trìu mến", "祖母は庭の花を慈しむように育てていた。", "Sobo wa niwa no hana o itsukushimu yō ni sodatete ita.", "Bà chăm mấy bông hoa ngoài vườn nâng niu như con."],
+      ["心残り", "こころのこり · kokoronokori", "danh từ", "điều còn tiếc nuối, vương vấn", "最後に会いに行けなかったのが心残りだ。", "Saigo ni ai ni ikenakatta no ga kokoronokori da.", "Không kịp tới gặp lần cuối, tới giờ vẫn còn tiếc."]
+    ]},
+    { "pack": "en-life", "level": "LIFE", "rows": [
+      ["curtain", "/ˈkɜːtn/", "n", "rèm cửa", "The cat is hiding behind the curtain again.", "Con mèo lại trốn sau rèm cửa nữa rồi."],
+      ["hanger", "/ˈhæŋə(r)/", "n", "móc treo đồ", "Put your coat on a hanger, not on the chair.", "Treo áo khoác lên móc đi, đừng vắt lên ghế."],
+      ["kettle", "/ˈketl/", "n", "ấm đun nước", "Can you put the kettle on? I want some tea.", "Bật giùm cái ấm đun nước nha, mình muốn pha trà."],
+      ["fold the laundry", "/fəʊld ðə ˈlɔːndri/", "phrase", "gấp đồ (đã giặt)", "Every time I fold the laundry, the cat sleeps on it.", "Lần nào mình gấp đồ là con mèo cũng nằm ngủ lên trên."]
+    ]},
+    { "pack": "zh-life", "level": "LIFE", "rows": [
+      ["窗帘", "chuānglián", "danh từ", "rèm cửa", "猫又躲在窗帘后面了。", "Māo yòu duǒ zài chuānglián hòumiàn le.", "Con mèo lại trốn sau rèm cửa nữa rồi."],
+      ["衣架", "yījià", "danh từ", "móc treo đồ", "外套挂在衣架上，别扔在椅子上。", "Wàitào guà zài yījià shang, bié rēng zài yǐzi shang.", "Treo áo khoác lên móc đi, đừng quăng lên ghế."],
+      ["烧水壶", "shāoshuǐhú", "danh từ", "ấm đun nước", "帮我用烧水壶烧点水，我想泡茶。", "Bāng wǒ yòng shāoshuǐhú shāo diǎn shuǐ, wǒ xiǎng pào chá.", "Nấu giùm ấm nước nha, mình muốn pha trà."],
+      ["叠衣服", "dié yīfu", "cụm động từ", "gấp quần áo", "我一叠衣服，猫就睡在上面。", "Wǒ yì dié yīfu, māo jiù shuì zài shàngmiàn.", "Mình vừa gấp đồ là con mèo nằm ngủ lên trên."]
+    ]},
+    { "pack": "ja-life", "level": "LIFE", "rows": [
+      ["カーテン", "kāten", "danh từ", "rèm cửa", "猫がまたカーテンの後ろに隠れている。", "Neko ga mata kāten no ushiro ni kakurete iru.", "Con mèo lại trốn sau rèm cửa nữa rồi."],
+      ["ハンガー", "hangā", "danh từ", "móc treo đồ", "コートは椅子じゃなくて、ハンガーに掛けて。", "Kōto wa isu ja nakute, hangā ni kakete.", "Áo khoác thì treo lên móc, đừng vắt lên ghế."],
+      ["やかん", "yakan", "danh từ", "ấm đun nước", "やかんでお湯を沸かして、お茶を入れよう。", "Yakan de oyu o wakashite, ocha o ireyō.", "Nấu ấm nước rồi pha trà uống thôi."],
+      ["洗濯物をたたむ", "せんたくものをたたむ · sentakumono o tatamu", "cụm động từ", "gấp đồ (đã giặt)", "洗濯物をたたむと、猫がその上で寝る。", "Sentakumono o tatamu to, neko ga sono ue de neru.", "Mình gấp đồ là con mèo nằm ngủ lên trên."]
+    ]},
+    { "pack": "en-topic", "level": "SHOP", "rows": [
+      ["shop assistant", "/ʃɒp əˈsɪstənt/", "n", "nhân viên bán hàng", "The shop assistant helped me find a smaller size.", "Bạn nhân viên bán hàng giúp mình kiếm size nhỏ hơn."],
+      ["queue", "/kjuː/", "n, v", "hàng chờ; xếp hàng", "The queue at the checkout was so long that I gave up.", "Hàng chờ tính tiền dài quá nên mình bỏ về luôn."],
+      ["aisle", "/aɪl/", "n", "lối đi giữa các kệ hàng", "Snacks are in aisle five, next to the drinks.", "Đồ ăn vặt nằm ở dãy số năm, kế bên nước uống."],
+      ["pay by card", "/peɪ baɪ kɑːd/", "phrase", "trả bằng thẻ", "Can I pay by card, or is it cash only?", "Cho mình trả bằng thẻ được không, hay chỉ nhận tiền mặt?"]
+    ]},
+    { "pack": "zh-topic", "level": "SHOP", "rows": [
+      ["导购", "dǎogòu", "danh từ", "nhân viên tư vấn bán hàng", "导购帮我找了一件小一号的。", "Dǎogòu bāng wǒ zhǎo le yí jiàn xiǎo yí hào de.", "Nhân viên tư vấn kiếm giùm mình cái nhỏ hơn một size."],
+      ["排队", "páiduì", "động từ", "xếp hàng", "结账要排队半个小时，我不买了。", "Jiézhàng yào páiduì bàn gè xiǎoshí, wǒ bù mǎi le.", "Tính tiền phải xếp hàng nửa tiếng, thôi khỏi mua."],
+      ["刷卡", "shuākǎ", "động từ", "quẹt thẻ, trả bằng thẻ", "可以刷卡吗？还是只收现金？", "Kěyǐ shuākǎ ma? Háishi zhǐ shōu xiànjīn?", "Quẹt thẻ được không, hay chỉ nhận tiền mặt?"],
+      ["货架", "huòjià", "danh từ", "kệ hàng", "零食在最后一排货架上。", "Língshí zài zuìhòu yì pái huòjià shang.", "Đồ ăn vặt nằm trên dãy kệ cuối cùng."]
+    ]},
+    { "pack": "ja-topic", "level": "SHOP", "rows": [
+      ["店員", "てんいん · ten'in", "danh từ", "nhân viên cửa hàng", "店員さんが小さいサイズを探してくれた。", "Ten'in-san ga chiisai saizu o sagashite kureta.", "Chị nhân viên kiếm giùm mình size nhỏ hơn."],
+      ["並ぶ", "ならぶ · narabu", "động từ", "xếp hàng", "レジに三十分も並ぶなら、もう買わない。", "Reji ni sanjuppun mo narabu nara, mō kawanai.", "Phải xếp hàng tính tiền tới ba mươi phút thì thôi khỏi mua."],
+      ["カード払い", "カードばらい · kādo barai", "danh từ", "trả bằng thẻ", "カード払いはできますか？それとも現金だけですか？", "Kādo barai wa dekimasu ka? Soretomo genkin dake desu ka?", "Trả bằng thẻ được không, hay chỉ nhận tiền mặt?"],
+      ["売り場", "うりば · uriba", "danh từ", "khu / quầy bán hàng", "お菓子売り場は二階のいちばん奥です。", "Okashi uriba wa nikai no ichiban oku desu.", "Khu bánh kẹo nằm ở lầu hai, trong cùng."]
+    ]}
+  ],
+  "lines": {
+    "lex_new": ["Kho có chữ mới. Tui tha về tận nơi rồi, {sen} chỉ việc học. Vậy cũng né?"],
+    "nag_new": ["Thứ hai rồi. Chữ mới xếp hàng nãy giờ, {sen} còn ngồi đó."],
+    "life_phone": ["Lướt nữa đi. Chữ vẫn nằm đó chờ, còn tui thì hết kiên nhẫn rồi."],
+    "tidy_now": ["Gấp đồ xong thì gấp luôn mấy chữ hôm nay. Lẹ."],
+    "done": ["Được. Hôm nay khỏi bị tui ngó. Mai tính tiếp."]
+  }
+}
