@@ -1,0 +1,95 @@
+{
+  "d": "2026-12-08",
+  "note": "Bơm HSK4, HSK5, HSK6 (32 chữ, mỏng nhất lộ trình) và N2, xoay sang chủ đề Trường học (22 chữ, lâu nhất chưa bơm) cho cả 3 thứ tiếng và IELTS (22 chữ, xa mục tiêu 80 nhất); API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    {
+      "pack": "zh-hsk",
+      "level": "HSK4",
+      "rows": [
+        ["尽管", "jǐnguǎn", "liên từ", "mặc dù; cứ việc", "尽管下雨了，猫还是坐在窗边等你回家。", "Jǐnguǎn xià yǔ le, māo háishi zuò zài chuāng biān děng nǐ huí jiā.", "Dù trời mưa, con mèo vẫn ngồi bên cửa sổ chờ bạn về."],
+        ["原来", "yuánlái", "phó từ", "hoá ra; vốn dĩ", "原来是猫把我的袜子藏起来了！", "Yuánlái shì māo bǎ wǒ de wàzi cáng qǐlái le!", "Hoá ra là con mèo giấu vớ của tui!"],
+        ["至少", "zhìshǎo", "phó từ", "ít nhất", "每天至少背五个生词。", "Měitiān zhìshǎo bèi wǔ gè shēngcí.", "Mỗi ngày học thuộc ít nhất năm từ mới."],
+        ["顺便", "shùnbiàn", "phó từ", "tiện thể, nhân tiện", "你去超市的话，顺便帮我买瓶牛奶。", "Nǐ qù chāoshì dehuà, shùnbiàn bāng wǒ mǎi píng niúnǎi.", "Bạn đi siêu thị thì tiện mua giùm mình chai sữa nha."]
+      ]
+    },
+    {
+      "pack": "zh-hsk",
+      "level": "HSK5",
+      "rows": [
+        ["勉强", "miǎnqiǎng", "tính từ / động từ", "miễn cưỡng; gượng", "他勉强笑了一下，说没事。", "Tā miǎnqiǎng xiào le yíxià, shuō méishì.", "Ảnh cười gượng một cái, nói không sao."],
+        ["临时", "línshí", "tính từ / phó từ", "tạm thời; đột xuất", "会议临时改到明天下午。", "Huìyì línshí gǎi dào míngtiān xiàwǔ.", "Cuộc họp đột xuất dời sang chiều mai."],
+        ["灰心", "huīxīn", "động từ", "nản lòng", "考得不好也别灰心，下次再来。", "Kǎo de bù hǎo yě bié huīxīn, xià cì zài lái.", "Thi không tốt cũng đừng nản, lần sau làm lại."],
+        ["讲究", "jiǎngjiu", "tính từ / động từ", "cầu kỳ, kỹ tính; chú trọng", "我家的猫吃饭很讲究，只吃新鲜的鱼。", "Wǒ jiā de māo chīfàn hěn jiǎngjiu, zhǐ chī xīnxiān de yú.", "Con mèo nhà tui ăn uống cầu kỳ lắm, chỉ ăn cá tươi."]
+      ]
+    },
+    {
+      "pack": "zh-hsk",
+      "level": "HSK6",
+      "rows": [
+        ["屡次", "lǚcì", "phó từ", "nhiều lần, hết lần này tới lần khác", "他屡次迟到，老板终于生气了。", "Tā lǚcì chídào, lǎobǎn zhōngyú shēngqì le.", "Ảnh đi trễ hoài, cuối cùng sếp nổi giận."],
+        ["迄今为止", "qìjīn wéizhǐ", "thành ngữ", "cho tới nay", "迄今为止，我已经学了三百个单词。", "Qìjīn wéizhǐ, wǒ yǐjīng xué le sānbǎi gè dāncí.", "Tính tới giờ, tui đã học được ba trăm từ."],
+        ["沉着", "chénzhuó", "tính từ", "bình tĩnh, điềm tĩnh", "遇到问题要沉着，别慌。", "Yùdào wèntí yào chénzhuó, bié huāng.", "Gặp chuyện thì phải bình tĩnh, đừng cuống."],
+        ["弥补", "míbǔ", "động từ", "bù đắp", "昨天没复习，今天得多学一点来弥补。", "Zuótiān méi fùxí, jīntiān děi duō xué yìdiǎn lái míbǔ.", "Hôm qua không ôn, hôm nay phải học thêm chút để bù."]
+      ]
+    },
+    {
+      "pack": "ja-core",
+      "level": "N2",
+      "rows": [
+        ["取り組む", "とりくむ · torikumu", "động từ", "dốc sức làm, bắt tay giải quyết", "新しいプロジェクトに真剣に取り組んでいる。", "Atarashii purojekuto ni shinken ni torikunde iru.", "Tui đang dốc sức làm dự án mới một cách nghiêm túc."],
+        ["振り返る", "ふりかえる · furikaeru", "động từ", "ngoảnh lại; nhìn lại (chuyện đã qua)", "一年を振り返ると、いろいろなことがあった。", "Ichinen o furikaeru to, iroiro na koto ga atta.", "Nhìn lại một năm, đã có biết bao nhiêu chuyện."],
+        ["欠かす", "かかす · kakasu", "động từ", "bỏ sót, thiếu (hay dùng phủ định: không bỏ bữa nào)", "祖母は毎朝の散歩を欠かさない。", "Sobo wa maiasa no sanpo o kakasanai.", "Bà ngoại không bỏ buổi đi bộ sáng nào."],
+        ["身につける", "みにつける · mi ni tsukeru", "động từ", "học được, thành thạo (kỹ năng); mặc, đeo", "毎日練習して、正しい発音を身につけたい。", "Mainichi renshū shite, tadashii hatsuon o mi ni tsuketai.", "Ngày nào cũng luyện để nắm được cách phát âm chuẩn."]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "SCHOOL",
+      "rows": [
+        ["textbook", "/ˈtekstbʊk/", "n", "sách giáo khoa", "Don't leave your textbook on the floor – the cat will sleep on it.", "Đừng để sách giáo khoa dưới sàn, con mèo nằm lên ngủ liền đó."],
+        ["principal", "/ˈprɪnsəpl/", "n", "hiệu trưởng", "The principal gave a short speech on the first day of school.", "Thầy hiệu trưởng phát biểu ngắn trong ngày khai giảng."],
+        ["tutor", "/ˈtjuːtə(r)/", "n", "gia sư", "My tutor comes every Tuesday to help me with maths.", "Thứ ba nào cô gia sư cũng tới kèm tui môn toán."],
+        ["enrol", "/ɪnˈrəʊl/", "v", "ghi danh, đăng ký học", "She enrolled in an evening English class near her office.", "Chỉ đăng ký một lớp tiếng Anh buổi tối gần chỗ làm."]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "SCHOOL",
+      "rows": [
+        ["校长", "xiàozhǎng", "danh từ", "hiệu trưởng", "开学第一天，校长给大家讲话。", "Kāixué dì yī tiān, xiàozhǎng gěi dàjiā jiǎnghuà.", "Ngày đầu khai giảng, thầy hiệu trưởng phát biểu với mọi người."],
+        ["预习", "yùxí", "động từ", "xem bài trước, soạn bài", "上课前先预习一下，就不会听不懂。", "Shàngkè qián xiān yùxí yíxià, jiù bú huì tīng bù dǒng.", "Trước giờ học xem bài trước chút thì không bị nghe không hiểu."],
+        ["逃课", "táokè", "động từ", "trốn học, cúp tiết", "他逃课去网吧，被老师发现了。", "Tā táokè qù wǎngbā, bèi lǎoshī fāxiàn le.", "Nó cúp tiết đi quán net, bị cô giáo bắt gặp."],
+        ["奖学金", "jiǎngxuéjīn", "danh từ", "học bổng", "她申请到了去日本的奖学金。", "Tā shēnqǐng dào le qù Rìběn de jiǎngxuéjīn.", "Cổ xin được học bổng đi Nhật."]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "SCHOOL",
+      "rows": [
+        ["校長", "こうちょう · kōchō", "danh từ", "hiệu trưởng", "入学式で校長先生が話をした。", "Nyūgakushiki de kōchō sensei ga hanashi o shita.", "Ở lễ nhập học, thầy hiệu trưởng có phát biểu."],
+        ["時間割", "じかんわり · jikanwari", "danh từ", "thời khoá biểu", "明日の時間割を見て、カバンに教科書を入れた。", "Ashita no jikanwari o mite, kaban ni kyōkasho o ireta.", "Xem thời khoá biểu ngày mai rồi bỏ sách vô cặp."],
+        ["部活", "ぶかつ · bukatsu", "danh từ", "sinh hoạt câu lạc bộ ở trường", "放課後は毎日サッカーの部活がある。", "Hōkago wa mainichi sakkā no bukatsu ga aru.", "Tan học ngày nào cũng có sinh hoạt câu lạc bộ bóng đá."],
+        ["奨学金", "しょうがくきん · shōgakukin", "danh từ", "học bổng", "奨学金をもらって大学に通っている。", "Shōgakukin o moratte daigaku ni kayotte iru.", "Tui đi học đại học nhờ có học bổng."]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "IELTS",
+      "rows": [
+        ["surge", "/sɜːdʒ/", "n, v", "tăng vọt; sự tăng vọt", "There was a sharp surge in online shopping in 2020.", "Năm 2020 mua sắm online tăng vọt."],
+        ["account for", "/əˈkaʊnt fɔː(r)/", "phr v", "chiếm (bao nhiêu phần)", "Coffee accounts for 40% of the café's sales.", "Cà phê chiếm 40% doanh số của quán."],
+        ["marginally", "/ˈmɑːdʒɪnəli/", "adv", "nhích nhẹ, không đáng kể", "The figure rose marginally from 12% to 13%.", "Con số nhích nhẹ từ 12% lên 13%."],
+        ["outweigh", "/ˌaʊtˈweɪ/", "v", "lớn hơn, nặng ký hơn (lợi so với hại)", "In my view, the benefits of working from home outweigh the drawbacks.", "Theo tui, cái lợi của làm việc ở nhà nhiều hơn cái hại."],
+        ["plateau", "/ˈplætəʊ/", "v, n", "chững lại, đi ngang; giai đoạn đi ngang", "Sales grew quickly and then plateaued at around 500 units.", "Doanh số tăng nhanh rồi chững lại quanh mức 500 sản phẩm."],
+        ["proponent", "/prəˈpəʊnənt/", "n", "người ủng hộ (một quan điểm)", "Proponents of the policy argue that it will reduce traffic.", "Những người ủng hộ chính sách cho rằng nó sẽ giảm kẹt xe."]
+      ]
+    }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó cả buổi rồi. {sen} tính để nó mốc meo hả?"],
+    "done": ["Xong rồi đó. Tui ngủ đây, đừng gọi."],
+    "idle_tap": ["Chọt tui hoài. Chọt bài học đi {sen}."],
+    "forgot": ["Chữ này mới học hôm qua mà. Quên lẹ dữ vậy {sen}?"],
+    "jab_idle": ["Lướt điện thoại hoài không mòn tay hả {sen}? Học năm phút coi."]
+  }
+}

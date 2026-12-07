@@ -12,7 +12,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(D.d) || !file.endsWith(`${D.d}.json`)) err.push(
 const have = new Set(); for (const p of PACKS) for (const l of p.levels) for (const r of l.words) have.add(`${p.lang}:${r[0]}`);
 for (const f of readdirSync("data/lexicon").filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f !== `${D.d}.json`)) for (const it of JSON.parse(readFileSync(`data/lexicon/${f}`, "utf8")).add || []) { const p = PACKS.find((x) => x.id === it.pack); for (const r of it.rows || []) have.add(`${p?.lang}:${r[0]}`); }
 // câu mèo: chỉ kháy chuyện lười, né, quên, lướt – không chê đầu óc, ngoại hình, tiền bạc, con người
-const BAD = /(ngu|đần|dốt|óc chó|đầu rỗng|xấu xí|béo|mập|nghèo|vô dụng|đồ ăn hại|mày|câm|cút)/i;
+// so khớp nguyên từ (không bắt "ngu" trong "nguyên" hay pinyin "jǐnguǎn")
+const BAD = /(?<!\p{L})(ngu|đần|dốt|óc chó|đầu rỗng|xấu xí|béo|mập|nghèo|vô dụng|đồ ăn hại|mày|câm|cút)(?!\p{L})/iu;
 let total = 0; const seen = new Set();
 for (const it of D.add || []) {
   const p = PACKS.find((x) => x.id === it.pack), l = p?.levels.find((x) => x.id === it.level), at = `${it.pack}/${it.level}`;
@@ -29,7 +30,7 @@ for (const it of D.add || []) {
     if (p.lang === "en" && !/^\/.*\/$/.test(r[1])) err.push(`${w}: phiên âm phải dạng /…/`);
     if (p.lang === "ja" && !/[a-zāīūēō]/i.test(r[1])) err.push(`${w}: cách đọc tiếng Nhật cần có romaji`);
     if (p.lang === "zh" && !/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(r[1] + r[5])) warn.push(`${w}: pinyin không có dấu thanh?`);
-    if (BAD.test(r[3] + r[5] + r[6])) err.push(`${w}: có từ xúc phạm`);
+    if (BAD.test(p.lang === "en" ? `${r[3]} ${r[5]}` : `${r[3]} ${r[6]}`)) err.push(`${w}: có từ xúc phạm`);
   }
 }
 let nl = 0;
