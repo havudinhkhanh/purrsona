@@ -1,0 +1,67 @@
+{
+  "d": "2026-12-09",
+  "note": "Bơm Starters, Movers và N1 (34 chữ, mỏng nhất lộ trình, chưa bơm 3 ngày gần đây), xoay sang chủ đề Du lịch và Công nghệ (22 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-yle", "level": "STARTERS", "rows": [
+      ["crocodile", "/ˈkrɒkədaɪl/", "n", "con cá sấu", "The crocodile opened its big mouth and the cat ran away.", "Con cá sấu há cái miệng bự, con mèo chạy mất dép."],
+      ["sheep", "/ʃiːp/", "n", "con cừu", "There are five sheep on the hill.", "Trên đồi có năm con cừu."],
+      ["goat", "/ɡəʊt/", "n", "con dê", "Look! The goat is eating my hat!", "Coi kìa! Con dê đang ăn cái nón của tui!"],
+      ["clap", "/klæp/", "v", "vỗ tay", "Clap your hands and sing with me.", "Vỗ tay rồi hát với tui nè."]
+    ]},
+    { "pack": "en-yle", "level": "MOVERS", "rows": [
+      ["shelf", "/ʃelf/", "n", "cái kệ", "The cat is sleeping on the top shelf again.", "Con mèo lại nằm ngủ trên kệ trên cùng nữa rồi."],
+      ["toothache", "/ˈtuːθeɪk/", "n", "đau răng", "I ate too many sweets and now I've got a toothache.", "Ăn kẹo nhiều quá, giờ bị đau răng rồi."],
+      ["jungle", "/ˈdʒʌŋɡl/", "n", "rừng rậm", "Monkeys and parrots live in the jungle.", "Khỉ với vẹt sống trong rừng rậm."],
+      ["leaf", "/liːf/", "n", "chiếc lá (số nhiều: leaves)", "A yellow leaf fell on the cat's head.", "Một chiếc lá vàng rớt trúng đầu con mèo."]
+    ]},
+    { "pack": "ja-core", "level": "N1", "rows": [
+      ["物憂い", "ものうい · monoui", "tính từ", "uể oải, chán chường, biếng nhác", "雨の日の朝は、何をするのも物憂い。", "Ame no hi no asa wa, nani o suru no mo monoui.", "Sáng ngày mưa làm gì cũng thấy uể oải."],
+      ["着手", "ちゃくしゅ · chakushu", "danh từ / động từ (する)", "bắt tay vào làm", "来月から新しい研究に着手する予定だ。", "Raigetsu kara atarashii kenkyū ni chakushu suru yotei da.", "Từ tháng sau dự định bắt tay vào nghiên cứu mới."],
+      ["弛む", "たるむ · tarumu", "động từ", "chùng; (tinh thần) lơi lỏng", "気持ちが弛むと、ミスが増える。", "Kimochi ga tarumu to, misu ga fueru.", "Hễ tinh thần lơi lỏng là lỗi tăng lên."],
+      ["ぼやく", "ぼやく · boyaku", "động từ", "càu nhàu, than thở", "父はいつも仕事が多いとぼやいている。", "Chichi wa itsumo shigoto ga ōi to boyaite iru.", "Ba tui lúc nào cũng càu nhàu là việc nhiều quá."]
+    ]},
+    { "pack": "en-topic", "level": "TRAVEL", "rows": [
+      ["visa", "/ˈviːzə/", "n", "thị thực, visa", "Do I need a visa to visit Japan?", "Đi Nhật có cần xin visa không ta?"],
+      ["hostel", "/ˈhɒstl/", "n", "nhà nghỉ tập thể (hostel)", "We stayed in a cheap hostel near the station.", "Tụi tui ở một cái hostel rẻ gần ga."],
+      ["customs", "/ˈkʌstəmz/", "n", "hải quan", "It took an hour to get through customs.", "Qua hải quan mất cả tiếng đồng hồ."],
+      ["backpack", "/ˈbækpæk/", "n", "ba lô", "The cat climbed into my backpack before the trip.", "Trước chuyến đi, con mèo chui vô ba lô tui nằm."]
+    ]},
+    { "pack": "zh-topic", "level": "TRAVEL", "rows": [
+      ["海关", "hǎiguān", "danh từ", "hải quan", "过海关的时候要排很长的队。", "Guò hǎiguān de shíhou yào pái hěn cháng de duì.", "Lúc qua hải quan phải xếp hàng dài thòng."],
+      ["门票", "ménpiào", "danh từ", "vé vào cửa", "这个博物馆的门票是五十块。", "Zhège bówùguǎn de ménpiào shì wǔshí kuài.", "Vé vào cửa bảo tàng này năm chục tệ."],
+      ["自由行", "zìyóuxíng", "danh từ", "du lịch tự túc", "我们不跟团，打算自由行。", "Wǒmen bù gēn tuán, dǎsuàn zìyóuxíng.", "Tụi mình không đi tour, tính đi tự túc."],
+      ["青年旅舍", "qīngnián lǚshè", "danh từ", "nhà nghỉ thanh niên (hostel)", "青年旅舍很便宜，还能认识新朋友。", "Qīngnián lǚshè hěn piányi, hái néng rènshi xīn péngyou.", "Hostel rẻ lắm, còn quen được bạn mới nữa."]
+    ]},
+    { "pack": "ja-topic", "level": "TRAVEL", "rows": [
+      ["税関", "ぜいかん · zeikan", "danh từ", "hải quan", "税関で荷物を開けるように言われた。", "Zeikan de nimotsu o akeru yō ni iwareta.", "Ở hải quan bị kêu mở hành lý ra."],
+      ["ビザ", "biza", "danh từ", "thị thực, visa", "ビザの申請に一週間かかった。", "Biza no shinsei ni isshūkan kakatta.", "Xin visa mất một tuần."],
+      ["入場料", "にゅうじょうりょう · nyūjōryō", "danh từ", "phí vào cửa", "この庭園の入場料は五百円です。", "Kono teien no nyūjōryō wa gohyaku en desu.", "Phí vào cửa khu vườn này là năm trăm yên."],
+      ["リュック", "ryukku", "danh từ", "ba lô", "猫が私のリュックの中で寝ている。", "Neko ga watashi no ryukku no naka de nete iru.", "Con mèo đang ngủ trong ba lô của tui."]
+    ]},
+    { "pack": "en-topic", "level": "TECH", "rows": [
+      ["restart", "/ˌriːˈstɑːt/", "v", "khởi động lại", "Try to restart your phone if the app freezes.", "Nếu app bị đơ thì thử khởi động lại điện thoại coi."],
+      ["backup", "/ˈbækʌp/", "n", "bản sao lưu", "Always keep a backup of your photos.", "Lúc nào cũng nên giữ một bản sao lưu hình."],
+      ["settings", "/ˈsetɪŋz/", "n", "phần cài đặt", "You can turn off notifications in Settings.", "Tắt thông báo trong phần Cài đặt là được."],
+      ["crash", "/kræʃ/", "v", "(máy, app) bị sập, treo", "My laptop crashed and I lost my homework.", "Laptop tui bị sập, mất luôn bài tập."]
+    ]},
+    { "pack": "zh-topic", "level": "TECH", "rows": [
+      ["重启", "chóngqǐ", "động từ", "khởi động lại", "电脑太慢了，你重启一下试试。", "Diànnǎo tài màn le, nǐ chóngqǐ yíxià shìshi.", "Máy tính chậm quá, bạn khởi động lại thử coi."],
+      ["备份", "bèifèn", "động từ / danh từ", "sao lưu; bản sao lưu", "重要的文件一定要备份。", "Zhòngyào de wénjiàn yídìng yào bèifèn.", "File quan trọng nhất định phải sao lưu."],
+      ["设置", "shèzhì", "danh từ / động từ", "cài đặt", "你可以在设置里改密码。", "Nǐ kěyǐ zài shèzhì lǐ gǎi mìmǎ.", "Bạn vô phần cài đặt đổi mật khẩu được."],
+      ["死机", "sǐjī", "động từ", "(máy) bị treo, đơ", "手机又死机了，猫还在屏幕上踩来踩去。", "Shǒujī yòu sǐjī le, māo hái zài píngmù shang cǎi lái cǎi qù.", "Điện thoại lại đơ nữa rồi, con mèo còn đạp tới đạp lui trên màn hình."]
+    ]},
+    { "pack": "ja-topic", "level": "TECH", "rows": [
+      ["再起動", "さいきどう · saikidō", "danh từ / động từ (する)", "khởi động lại", "アプリが動かないなら、再起動してみて。", "Apuri ga ugokanai nara, saikidō shite mite.", "App không chạy thì khởi động lại thử coi."],
+      ["バックアップ", "bakkuappu", "danh từ", "bản sao lưu", "写真のバックアップを取っておいた。", "Shashin no bakkuappu o totte oita.", "Tui sao lưu hình sẵn rồi."],
+      ["設定", "せってい · settei", "danh từ", "cài đặt", "通知は設定から消せるよ。", "Tsūchi wa settei kara keseru yo.", "Thông báo thì tắt trong cài đặt là được."],
+      ["フリーズ", "furīzu", "danh từ / động từ (する)", "(máy) bị đơ, treo", "パソコンがフリーズして、全部消えた。", "Pasokon ga furīzu shite, zenbu kieta.", "Máy tính bị đơ, mất sạch hết trơn."]
+    ]}
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới chất đống kìa. {sen} tính để dành tới Tết hả?"],
+    "idle_tap": ["Gõ tui hoài. Gõ vô bài học dùm cái, {sen}."],
+    "life_phone": ["Màn hình sáng cả buổi mà chữ mới chưa mở. Lạ ghê."],
+    "ambush_fail": ["Né tui được chứ né bài không được đâu {sen}."],
+    "done": ["Ừ, được. Mai nhớ quay lại, đừng có trốn."]
+  }
+}
