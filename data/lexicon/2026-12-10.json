@@ -1,0 +1,74 @@
+{
+  "d": "2026-12-10",
+  "note": "Bơm Flyers, A1, C1 (34 chữ, mỏng nhất lộ trình, chưa bơm 3 ngày gần đây) và N3, xoay sang chủ đề Công sở (22 chữ, mỏng nhất) và Sức khoẻ (23 chữ) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-yle", "level": "FLYERS", "rows": [
+      ["mechanic", "/məˈkænɪk/", "n", "thợ máy, thợ sửa xe", "The mechanic fixed our car, and the cat slept on his toolbox.", "Chú thợ sửa xe cho nhà mình, còn con mèo thì nằm ngủ trên thùng đồ nghề của chú."],
+      ["journalist", "/ˈdʒɜːnəlɪst/", "n", "nhà báo", "My aunt is a journalist and she writes about animals.", "Dì tui làm nhà báo, chuyên viết về động vật."],
+      ["wing", "/wɪŋ/", "n", "cánh (chim, máy bay)", "The little bird hurt its wing, so it can't fly today.", "Con chim nhỏ bị đau cánh nên nay bay hổng được."],
+      ["insect", "/ˈɪnsekt/", "n", "côn trùng", "The cat watched a tiny insect on the window all afternoon.", "Con mèo ngồi canh con côn trùng tí xíu trên cửa sổ cả buổi chiều."]
+    ] },
+    { "pack": "en-exam", "level": "A1", "rows": [
+      ["aunt", "/ɑːnt/", "n", "cô, dì, thím, mợ", "My aunt has a big orange cat.", "Dì tui có con mèo cam bự chảng."],
+      ["shirt", "/ʃɜːt/", "n", "áo sơ mi", "I wear a white shirt to school.", "Tui mặc áo sơ mi trắng đi học."],
+      ["uncle", "/ˈʌŋkl/", "n", "chú, bác, cậu", "My uncle lives in Da Nang.", "Cậu tui ở Đà Nẵng."],
+      ["jacket", "/ˈdʒækɪt/", "n", "áo khoác", "It's cold, so take your jacket.", "Trời lạnh đó, mang áo khoác theo nha."]
+    ] },
+    { "pack": "en-exam", "level": "C1", "rows": [
+      ["robust", "/rəʊˈbʌst/", "adj", "vững chắc, chắc chắn", "We need a more robust plan before we launch.", "Mình cần một kế hoạch chắc ăn hơn trước khi tung ra."],
+      ["intricate", "/ˈɪntrɪkət/", "adj", "phức tạp, rắc rối, tinh xảo", "The rug has an intricate pattern, and the cat loves scratching it.", "Tấm thảm có hoa văn cầu kỳ lắm, mà con mèo khoái cào nó ghê."],
+      ["unprecedented", "/ʌnˈpresɪdentɪd/", "adj", "chưa từng có, chưa có tiền lệ", "The city saw unprecedented rainfall this month.", "Tháng này thành phố mưa nhiều chưa từng thấy."],
+      ["discern", "/dɪˈsɜːn/", "v", "nhận ra, phân biệt được", "It's hard to discern the cat's mood from its face.", "Nhìn mặt con mèo khó mà đoán được nó đang vui hay quạu."]
+    ] },
+    { "pack": "ja-core", "level": "N3", "rows": [
+      ["なるべく", "なるべく · narubeku", "phó từ", "cố gắng hết mức có thể", "なるべく毎日単語を復習してね。", "Narubeku mainichi tango o fukushū shite ne.", "Ráng ngày nào cũng ôn chữ nha."],
+      ["地味", "じみ · jimi", "tính từ đuôi na", "giản dị, không nổi, mộc", "地味な服だけど、着心地はいい。", "Jimi na fuku da kedo, kigokochi wa ii.", "Đồ thì mộc mạc thôi, mà mặc sướng lắm."],
+      ["解決", "かいけつ · kaiketsu", "danh từ / động từ", "giải quyết", "この問題は話し合いで解決しよう。", "Kono mondai wa hanashiai de kaiketsu shiyō.", "Chuyện này mình ngồi nói chuyện giải quyết đi."],
+      ["必死", "ひっし · hisshi", "tính từ đuôi na", "dốc hết sức, liều mạng", "猫は必死にネズミを追いかけた。", "Neko wa hisshi ni nezumi o oikaketa.", "Con mèo rượt con chuột muốn bể phổi."]
+    ] },
+    { "pack": "en-topic", "level": "WORK", "rows": [
+      ["department", "/dɪˈpɑːtmənt/", "n", "phòng, ban (trong công ty)", "She works in the marketing department.", "Chỉ làm ở phòng marketing."],
+      ["intern", "/ˈɪntɜːn/", "n", "thực tập sinh", "The new intern brought coffee for the whole team.", "Bạn thực tập mới mua cà phê cho cả phòng."],
+      ["headquarters", "/ˌhedˈkwɔːtəz/", "n", "trụ sở chính", "Our headquarters is in District 1.", "Trụ sở chính công ty nằm ở Quận 1."],
+      ["commute", "/kəˈmjuːt/", "v", "đi làm (đi về hằng ngày)", "I commute by motorbike for forty minutes every day.", "Ngày nào tui cũng chạy xe máy bốn chục phút đi làm."]
+    ] },
+    { "pack": "zh-topic", "level": "WORK", "rows": [
+      ["部门", "bùmén", "danh từ", "phòng, ban", "她在财务部门工作。", "Tā zài cáiwù bùmén gōngzuò.", "Chỉ làm ở phòng tài chính."],
+      ["实习生", "shíxíshēng", "danh từ", "thực tập sinh", "新来的实习生很勤快。", "Xīn lái de shíxíshēng hěn qínkuai.", "Bạn thực tập mới vô siêng lắm."],
+      ["总部", "zǒngbù", "danh từ", "trụ sở chính", "公司总部在上海。", "Gōngsī zǒngbù zài Shànghǎi.", "Trụ sở chính công ty ở Thượng Hải."],
+      ["通勤", "tōngqín", "động từ", "đi làm (đi về hằng ngày)", "我每天通勤要一个小时。", "Wǒ měitiān tōngqín yào yí ge xiǎoshí.", "Ngày nào đi làm cũng mất cả tiếng."]
+    ] },
+    { "pack": "ja-topic", "level": "WORK", "rows": [
+      ["部署", "ぶしょ · busho", "danh từ", "phòng ban, bộ phận", "来月から別の部署に異動します。", "Raigetsu kara betsu no busho ni idō shimasu.", "Tháng sau tui chuyển qua phòng khác."],
+      ["研修", "けんしゅう · kenshū", "danh từ / động từ", "đào tạo, tập huấn", "新入社員は一週間の研修を受ける。", "Shinnyū shain wa isshūkan no kenshū o ukeru.", "Nhân viên mới phải đi tập huấn một tuần."],
+      ["本社", "ほんしゃ · honsha", "danh từ", "trụ sở chính", "本社は東京にあります。", "Honsha wa Tōkyō ni arimasu.", "Trụ sở chính nằm ở Tokyo."],
+      ["通勤", "つうきん · tsūkin", "danh từ / động từ", "đi làm (đi về hằng ngày)", "通勤電車はいつも満員だ。", "Tsūkin densha wa itsumo man'in da.", "Tàu giờ đi làm lúc nào cũng chật cứng."]
+    ] },
+    { "pack": "en-topic", "level": "HEALTH", "rows": [
+      ["clinic", "/ˈklɪnɪk/", "n", "phòng khám", "The clinic opens at seven in the morning.", "Phòng khám mở cửa lúc bảy giờ sáng."],
+      ["vitamin", "/ˈvɪtəmɪn/", "n", "vitamin", "Oranges are full of vitamin C.", "Cam nhiều vitamin C lắm."],
+      ["sprain", "/spreɪn/", "v", "bong gân, trật (khớp)", "I sprained my ankle playing football.", "Đá banh bị trật mắt cá chân."],
+      ["runny nose", "/ˌrʌni ˈnəʊz/", "n", "sổ mũi", "I have a runny nose, so I'll stay home today.", "Tui bị sổ mũi, nay ở nhà luôn."]
+    ] },
+    { "pack": "zh-topic", "level": "HEALTH", "rows": [
+      ["诊所", "zhěnsuǒ", "danh từ", "phòng khám", "楼下有一家小诊所。", "Lóu xià yǒu yì jiā xiǎo zhěnsuǒ.", "Dưới lầu có cái phòng khám nhỏ."],
+      ["维生素", "wéishēngsù", "danh từ", "vitamin", "多吃水果可以补充维生素。", "Duō chī shuǐguǒ kěyǐ bǔchōng wéishēngsù.", "Ăn nhiều trái cây để bổ sung vitamin."],
+      ["扭伤", "niǔshāng", "động từ", "bong gân, trật (khớp)", "我打球的时候扭伤了脚。", "Wǒ dǎ qiú de shíhou niǔshāng le jiǎo.", "Lúc chơi banh tui bị trật chân."],
+      ["流鼻涕", "liú bítì", "cụm động từ", "sổ mũi, chảy nước mũi", "我感冒了，一直流鼻涕。", "Wǒ gǎnmào le, yìzhí liú bítì.", "Tui bị cảm, nước mũi chảy hoài."]
+    ] },
+    { "pack": "ja-topic", "level": "HEALTH", "rows": [
+      ["クリニック", "kurinikku", "danh từ", "phòng khám", "駅前のクリニックで診てもらった。", "Ekimae no kurinikku de mite moratta.", "Tui đi khám ở phòng khám trước ga."],
+      ["ビタミン", "bitamin", "danh từ", "vitamin", "野菜でビタミンをとろう。", "Yasai de bitamin o torō.", "Ăn rau để lấy vitamin nha."],
+      ["捻挫", "ねんざ · nenza", "danh từ / động từ", "bong gân", "階段で足首を捻挫した。", "Kaidan de ashikubi o nenza shita.", "Té cầu thang bị bong gân mắt cá chân."],
+      ["鼻水", "はなみず · hanamizu", "danh từ", "nước mũi", "寒くて鼻水が止まらない。", "Samukute hanamizu ga tomaranai.", "Lạnh quá, nước mũi chảy hoài không ngưng."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới tới rồi. {sen} lướt qua như lướt tin nhắn tui hả?"],
+    "idle_tap": ["Chọt tui không ra chữ đâu {sen}. Bấm Học."],
+    "forgot": ["Chữ hôm qua mà quên rồi? Lẹ ghê, {sen}."],
+    "life_alarm": ["Báo thức kêu ba lần. {sen} tắt cả ba. Né giỏi ghê."],
+    "jab_idle": ["Ngồi lướt điện thoại hoài, chữ đâu tự chui vô."],
+    "done": ["Xong. Thấy chưa, có gì đâu. Mai làm tiếp."]
+  }
+}
