@@ -1,0 +1,73 @@
+{
+  "d": "2026-12-11",
+  "note": "Bơm HSK4, HSK5, HSK6 (36 chữ, mỏng nhất lộ trình) và N4 (38 chữ, chưa bơm 3 ngày gần đây), xoay sang chủ đề Ăn uống và Gia đình (23 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "zh-hsk", "level": "HSK4", "rows": [
+      ["无聊", "wúliáo", "tính từ", "chán, buồn chán", "下雨天没事做，猫和我都很无聊。", "Xià yǔ tiān méi shì zuò, māo hé wǒ dōu hěn wúliáo.", "Trời mưa không có gì làm, tui với con mèo đều chán thúi ruột."],
+      ["轻松", "qīngsōng", "tính từ", "nhẹ nhàng, thoải mái", "每天背五个词，其实很轻松。", "Měitiān bèi wǔ gè cí, qíshí hěn qīngsōng.", "Mỗi ngày học năm chữ thôi, thiệt ra nhẹ tênh."],
+      ["感动", "gǎndòng", "động từ / tính từ", "cảm động", "收到朋友的信，我很感动。", "Shōudào péngyou de xìn, wǒ hěn gǎndòng.", "Nhận được thư của bạn, tui cảm động ghê."],
+      ["难道", "nándào", "phó từ", "lẽ nào, chẳng lẽ", "难道你又忘了喂猫？", "Nándào nǐ yòu wàng le wèi māo?", "Chẳng lẽ bồ lại quên cho mèo ăn nữa hả?"]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK5", "rows": [
+      ["坚强", "jiānqiáng", "tính từ", "kiên cường, mạnh mẽ", "遇到困难的时候，她一直很坚强。", "Yùdào kùnnan de shíhou, tā yìzhí hěn jiānqiáng.", "Lúc gặp khó khăn, chỉ lúc nào cũng mạnh mẽ."],
+      ["忽视", "hūshì", "động từ", "xem nhẹ, lơ là", "别忽视小问题，它们会变成大问题。", "Bié hūshì xiǎo wèntí, tāmen huì biànchéng dà wèntí.", "Đừng xem nhẹ chuyện nhỏ, để lâu nó thành chuyện lớn đó."],
+      ["匆忙", "cōngmáng", "tính từ", "vội vàng, hấp tấp", "早上太匆忙，我忘了带钥匙。", "Zǎoshang tài cōngmáng, wǒ wàng le dài yàoshi.", "Sáng vội quá, tui quên mang chìa khoá."],
+      ["效率", "xiàolǜ", "danh từ", "hiệu suất, năng suất", "一边看手机一边学习，效率很低。", "Yìbiān kàn shǒujī yìbiān xuéxí, xiàolǜ hěn dī.", "Vừa coi điện thoại vừa học thì năng suất thấp lắm."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK6", "rows": [
+      ["懈怠", "xièdài", "động từ", "lơ là, chểnh mảng", "考试快到了，千万不能懈怠。", "Kǎoshì kuài dào le, qiānwàn bù néng xièdài.", "Sắp thi rồi, nhất định không được chểnh mảng."],
+      ["锲而不舍", "qiè'érbùshě", "thành ngữ", "bền bỉ không bỏ cuộc", "学语言要有锲而不舍的精神。", "Xué yǔyán yào yǒu qiè'érbùshě de jīngshén.", "Học ngoại ngữ phải có tinh thần bền bỉ, không bỏ ngang."],
+      ["一如既往", "yìrújìwǎng", "thành ngữ", "vẫn như trước nay", "我的猫一如既往地睡在键盘上。", "Wǒ de māo yìrújìwǎng de shuì zài jiànpán shang.", "Con mèo nhà tui vẫn như mọi khi, nằm ngủ trên bàn phím."],
+      ["鞭策", "biāncè", "động từ", "thúc giục, thúc đẩy (cố gắng)", "老师的批评是对我的鞭策。", "Lǎoshī de pīpíng shì duì wǒ de biāncè.", "Lời phê bình của thầy là cú hích để tui ráng hơn."]
+    ] },
+    { "pack": "ja-core", "level": "N4", "rows": [
+      ["用意", "ようい · yōi", "danh từ / động từ", "chuẩn bị sẵn", "旅行の荷物はもう用意した？", "Ryokō no nimotsu wa mō yōi shita?", "Đồ đi du lịch soạn sẵn chưa?"],
+      ["都合", "つごう · tsugō", "danh từ", "sự tiện (thời gian, hoàn cảnh)", "明日の午後は都合が悪いです。", "Ashita no gogo wa tsugō ga warui desu.", "Chiều mai tui không tiện."],
+      ["適当", "てきとう · tekitō", "tính từ đuôi na", "phù hợp; (khẩu ngữ) qua loa, đại khái", "宿題を適当にやったら、先生にばれた。", "Shukudai o tekitō ni yattara, sensei ni bareta.", "Làm bài tập qua loa, bị cô phát hiện liền."],
+      ["残念", "ざんねん · zannen", "tính từ đuôi na", "tiếc, đáng tiếc", "雨で花火が中止になって残念だ。", "Ame de hanabi ga chūshi ni natte zannen da.", "Mưa nên pháo hoa bị huỷ, tiếc ghê."]
+    ] },
+    { "pack": "en-topic", "level": "FOOD", "rows": [
+      ["crispy", "/ˈkrɪspi/", "adj", "giòn", "The fried chicken is crispy outside and juicy inside.", "Gà rán giòn rụm bên ngoài, mọng nước bên trong."],
+      ["sour", "/ˈsaʊə(r)/", "adj", "chua", "This soup is a bit sour, just how I like it.", "Canh này hơi chua, đúng kiểu tui thích."],
+      ["starter", "/ˈstɑːtə(r)/", "n", "món khai vị", "Let's share a starter before the main course.", "Gọi một món khai vị ăn chung trước món chính nha."],
+      ["chef", "/ʃef/", "n", "đầu bếp", "The chef came out to ask if we liked the soup.", "Anh đầu bếp ra hỏi tụi mình canh ăn được hông."]
+    ] },
+    { "pack": "zh-topic", "level": "FOOD", "rows": [
+      ["脆", "cuì", "tính từ", "giòn", "这个饼干又香又脆。", "Zhège bǐnggān yòu xiāng yòu cuì.", "Bánh quy này vừa thơm vừa giòn."],
+      ["凉菜", "liángcài", "danh từ", "món nguội (khai vị)", "我们先点两个凉菜吧。", "Wǒmen xiān diǎn liǎng gè liángcài ba.", "Mình gọi trước hai món nguội nha."],
+      ["自助餐", "zìzhùcān", "danh từ", "buffet, tiệc tự chọn", "周末我们去吃自助餐吧。", "Zhōumò wǒmen qù chī zìzhùcān ba.", "Cuối tuần đi ăn buffet đi."],
+      ["夜宵", "yèxiāo", "danh từ", "đồ ăn khuya", "加班到十点，大家一起去吃夜宵。", "Jiābān dào shí diǎn, dàjiā yìqǐ qù chī yèxiāo.", "Tăng ca tới mười giờ, cả đám rủ nhau đi ăn khuya."]
+    ] },
+    { "pack": "ja-topic", "level": "FOOD", "rows": [
+      ["酸っぱい", "すっぱい · suppai", "tính từ đuôi i", "chua", "このみかん、ちょっと酸っぱいね。", "Kono mikan, chotto suppai ne.", "Trái quýt này hơi chua ha."],
+      ["揚げる", "あげる · ageru", "động từ", "chiên ngập dầu", "今夜は母が天ぷらを揚げてくれる。", "Kon'ya wa haha ga tenpura o agete kureru.", "Tối nay mẹ chiên tempura cho ăn."],
+      ["夜食", "やしょく · yashoku", "danh từ", "đồ ăn khuya", "夜食にラーメンを食べちゃった。", "Yashoku ni rāmen o tabechatta.", "Lỡ ăn mì ramen lúc khuya mất rồi."],
+      ["割り勘", "わりかん · warikan", "danh từ", "chia tiền (ai trả phần nấy)", "今日は割り勘にしよう。", "Kyō wa warikan ni shiyō.", "Bữa nay chia tiền nha."]
+    ] },
+    { "pack": "en-topic", "level": "FAMILY", "rows": [
+      ["adopt", "/əˈdɒpt/", "v", "nhận nuôi", "They adopted a grumpy old cat from the shelter.", "Nhà đó nhận nuôi một con mèo già khó ở từ trạm cứu hộ."],
+      ["stepmother", "/ˈstepmʌðə(r)/", "n", "mẹ kế", "Her stepmother taught her how to cook.", "Mẹ kế dạy chỉ nấu ăn."],
+      ["grow up", "/ɡrəʊ ˈʌp/", "phr v", "lớn lên", "I want my kids to grow up with a cat around.", "Tui muốn con mình lớn lên có con mèo kế bên."],
+      ["family reunion", "/ˈfæməli riːˈjuːniən/", "n", "buổi họp mặt gia đình", "We have a big family reunion every Tet.", "Tết nào nhà tui cũng họp mặt đông đủ."]
+    ] },
+    { "pack": "zh-topic", "level": "FAMILY", "rows": [
+      ["外婆", "wàipó", "danh từ", "bà ngoại", "外婆每年都给我包饺子。", "Wàipó měinián dōu gěi wǒ bāo jiǎozi.", "Năm nào bà ngoại cũng gói sủi cảo cho tui."],
+      ["收养", "shōuyǎng", "động từ", "nhận nuôi", "他们收养了一只流浪猫。", "Tāmen shōuyǎng le yì zhī liúlàng māo.", "Nhà đó nhận nuôi một con mèo hoang."],
+      ["继母", "jìmǔ", "danh từ", "mẹ kế", "她和继母相处得很好。", "Tā hé jìmǔ xiāngchǔ de hěn hǎo.", "Chỉ với mẹ kế sống hoà thuận lắm."],
+      ["娘家", "niángjia", "danh từ", "nhà ngoại (nhà cha mẹ ruột của vợ)", "春节第二天，她带孩子回娘家。", "Chūnjié dì-èr tiān, tā dài háizi huí niángjia.", "Mùng hai Tết, chỉ dẫn con về nhà ngoại."]
+    ] },
+    { "pack": "ja-topic", "level": "FAMILY", "rows": [
+      ["育つ", "そだつ · sodatsu", "động từ", "lớn lên", "自然の中で育つ子どもは元気だ。", "Shizen no naka de sodatsu kodomo wa genki da.", "Con nít lớn lên giữa thiên nhiên thì khoẻ re."],
+      ["里帰り", "さとがえり · satogaeri", "danh từ", "về quê thăm nhà", "お正月は家族で里帰りする。", "Oshōgatsu wa kazoku de satogaeri suru.", "Dịp năm mới cả nhà về quê."],
+      ["いとこ", "いとこ · itoko", "danh từ", "anh chị em họ", "来週いとこの結婚式に行きます。", "Raishū itoko no kekkonshiki ni ikimasu.", "Tuần sau tui đi đám cưới đứa em họ."],
+      ["親孝行", "おやこうこう · oyakōkō", "danh từ", "hiếu thảo với cha mẹ", "たまに電話するのも親孝行だよ。", "Tamani denwa suru no mo oyakōkō da yo.", "Thỉnh thoảng gọi điện về cũng là hiếu thảo đó."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó từ sáng. {sen} định để nó mốc meo hả?"],
+    "life_phone": ["Lướt thêm cái nữa là hết buổi. Chữ vẫn nằm im đó, {sen}."],
+    "forgot": ["Quên nữa rồi. Ôn lại đi {sen}, tui ngồi canh."],
+    "idle_tap": ["Chọt hoài. Tui đâu phải nút Học, {sen}."],
+    "done": ["Xong rồi đó. Tui hông khen đâu… nhưng được."]
+  }
+}
