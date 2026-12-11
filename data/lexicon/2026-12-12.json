@@ -1,0 +1,73 @@
+{
+  "d": "2026-12-12",
+  "note": "Bơm B1, B2, HSK2 (40 chữ, chưa bơm mấy ngày gần đây) và N2 (38 chữ, mỏng nhất tiếng Nhật), xoay sang chủ đề Giao thông và Cảm xúc (23 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-core", "level": "B1", "rows": [
+      ["reliable", "/rɪˈlaɪəbl/", "adj", "đáng tin cậy, chắc ăn", "My old phone is slow but reliable.", "Cái điện thoại cũ chậm mà xài chắc lắm."],
+      ["attempt", "/əˈtempt/", "n, v", "lần thử; cố thử", "The cat made three attempts to catch the fly.", "Con mèo ráng vồ con ruồi tới ba lần."],
+      ["remind", "/rɪˈmaɪnd/", "v", "nhắc (ai nhớ làm gì)", "Remind me to buy cat food after work.", "Nhắc tui tan làm mua đồ ăn cho mèo nha."],
+      ["mention", "/ˈmenʃn/", "v", "nhắc tới, kể sơ qua", "She didn't mention the test at all.", "Bả hổng hề nhắc gì tới bài kiểm tra luôn."]
+    ]},
+    { "pack": "en-core", "level": "B2", "rows": [
+      ["postpone", "/pəˈspəʊn/", "v", "hoãn lại", "They postponed the match because of the rain.", "Trời mưa nên người ta hoãn trận đấu."],
+      ["distract", "/dɪˈstrækt/", "v", "làm xao nhãng, làm phân tâm", "Phone notifications distract me when I study.", "Thông báo điện thoại cứ làm tui phân tâm lúc học."],
+      ["cope", "/kəʊp/", "v", "xoay xở, đương đầu (cope with)", "How do you cope with so much homework?", "Bài tập nhiều cỡ đó sao bạn xoay xở nổi?"],
+      ["overcome", "/ˌəʊvəˈkʌm/", "v", "vượt qua (khó khăn, nỗi sợ)", "He finally overcame his fear of speaking in public.", "Cuối cùng ảnh cũng vượt qua được nỗi sợ nói trước đám đông."]
+    ]},
+    { "pack": "zh-core", "level": "HSK2", "rows": [
+      ["因为", "yīnwèi", "liên từ", "vì, bởi vì", "因为下雨，我们今天不出去了。", "Yīnwèi xià yǔ, wǒmen jīntiān bù chūqu le.", "Vì trời mưa nên bữa nay tụi mình hổng đi đâu nữa."],
+      ["跑步", "pǎobù", "động từ", "chạy bộ", "我每天早上跑步半个小时。", "Wǒ měitiān zǎoshang pǎobù bàn ge xiǎoshí.", "Sáng nào tui cũng chạy bộ nửa tiếng."],
+      ["笑", "xiào", "động từ", "cười", "你笑什么？我脸上有东西吗？", "Nǐ xiào shénme? Wǒ liǎn shang yǒu dōngxi ma?", "Cười gì đó? Mặt tui dính gì hả?"],
+      ["事情", "shìqing", "danh từ", "chuyện, việc", "今天的事情太多了，我有点儿累。", "Jīntiān de shìqing tài duō le, wǒ yǒudiǎnr lèi.", "Bữa nay nhiều chuyện quá, tui hơi mệt."]
+    ]},
+    { "pack": "ja-core", "level": "N2", "rows": [
+      ["見逃す", "みのがす · minogasu", "động từ", "bỏ lỡ; bỏ qua (cho qua)", "好きなドラマの最終回を見逃した。", "Suki na dorama no saishūkai o minogashita.", "Lỡ mất tập cuối bộ phim mình mê rồi."],
+      ["頼もしい", "たのもしい · tanomoshii", "tính từ", "đáng tin, đáng trông cậy", "困った時に助けてくれる先輩は頼もしい。", "Komatta toki ni tasukete kureru senpai wa tanomoshii.", "Đàn anh hễ mình kẹt là ra tay giúp, đáng tin ghê."],
+      ["慌ただしい", "あわただしい · awatadashii", "tính từ", "tất bật, vội vã", "年末は毎日慌ただしい。", "Nenmatsu wa mainichi awatadashii.", "Cuối năm ngày nào cũng tất bật."],
+      ["尽きる", "つきる · tsukiru", "động từ", "cạn, hết", "猫の話になると話題が尽きない。", "Neko no hanashi ni naru to wadai ga tsukinai.", "Hễ nói chuyện mèo là kể hoài không hết."]
+    ]},
+    { "pack": "en-topic", "level": "TRANSPORT", "rows": [
+      ["lane", "/leɪn/", "n", "làn đường", "Motorbikes should stay in the right lane.", "Xe máy nên chạy làn bên phải."],
+      ["brake", "/breɪk/", "n, v", "phanh, thắng xe", "The bus braked hard and everyone fell forward.", "Xe buýt thắng gấp, ai cũng chúi nhủi về trước."],
+      ["commuter", "/kəˈmjuːtə(r)/", "n", "người đi làm/đi học bằng xe mỗi ngày", "The morning train is full of sleepy commuters.", "Chuyến tàu sáng toàn người đi làm mặt còn ngái ngủ."],
+      ["honk", "/hɒŋk/", "v", "bấm còi", "Stop honking, the light is still red!", "Đừng bấm còi nữa, đèn còn đỏ mà!"]
+    ]},
+    { "pack": "zh-topic", "level": "TRANSPORT", "rows": [
+      ["换乘", "huànchéng", "động từ", "chuyển tuyến, đổi chuyến", "去机场要在下一站换乘二号线。", "Qù jīchǎng yào zài xià yí zhàn huànchéng èr hào xiàn.", "Ra sân bay phải đổi qua tuyến số 2 ở trạm tới."],
+      ["斑马线", "bānmǎxiàn", "danh từ", "vạch kẻ cho người đi bộ qua đường", "过马路要走斑马线。", "Guò mǎlù yào zǒu bānmǎxiàn.", "Qua đường thì đi trên vạch kẻ nha."],
+      ["晕车", "yùnchē", "động từ", "say xe", "我一坐长途车就晕车。", "Wǒ yí zuò chángtúchē jiù yùnchē.", "Tui hễ ngồi xe đường dài là say xe."],
+      ["刹车", "shāchē", "động từ / danh từ", "phanh, thắng xe", "前面有只猫，司机赶紧刹车。", "Qiánmian yǒu zhī māo, sījī gǎnjǐn shāchē.", "Phía trước có con mèo, tài xế vội thắng gấp."]
+    ]},
+    { "pack": "ja-topic", "level": "TRANSPORT", "rows": [
+      ["定期券", "ていきけん · teikiken", "danh từ", "vé tháng", "定期券を忘れて、切符を買った。", "Teikiken o wasurete, kippu o katta.", "Quên vé tháng nên phải mua vé lượt."],
+      ["遅延", "ちえん · chien", "danh từ", "trễ chuyến, chậm giờ", "大雪で電車に遅延が出ている。", "Ōyuki de densha ni chien ga dete iru.", "Tuyết lớn nên tàu điện đang bị trễ."],
+      ["乗り遅れる", "のりおくれる · noriokureru", "động từ", "lỡ chuyến (xe, tàu)", "寝坊してバスに乗り遅れた。", "Nebō shite basu ni noriokureta.", "Ngủ quên nên lỡ chuyến xe buýt."],
+      ["駐車場", "ちゅうしゃじょう · chūshajō", "danh từ", "bãi đậu xe", "駐車場がいっぱいで、車を止められない。", "Chūshajō ga ippai de, kuruma o tomerarenai.", "Bãi đậu xe kín chỗ, hổng đậu xe được."]
+    ]},
+    { "pack": "en-topic", "level": "FEEL", "rows": [
+      ["guilty", "/ˈɡɪlti/", "adj", "áy náy, cắn rứt", "I feel guilty when I skip my lessons.", "Bỏ bài học là tui thấy áy náy."],
+      ["delighted", "/dɪˈlaɪtɪd/", "adj", "vui mừng, hớn hở", "The cat was delighted to see the new box.", "Con mèo thấy cái thùng mới là mừng rơn."],
+      ["miserable", "/ˈmɪzrəbl/", "adj", "khổ sở, buồn thảm", "I felt miserable with a cold all weekend.", "Bị cảm nguyên cuối tuần, khổ muốn xỉu."],
+      ["furious", "/ˈfjʊəriəs/", "adj", "giận điên lên", "Mum was furious when she saw the broken vase.", "Mẹ thấy cái bình bể là giận điên luôn."]
+    ]},
+    { "pack": "zh-topic", "level": "FEEL", "rows": [
+      ["伤心", "shāngxīn", "tính từ", "buồn, đau lòng", "小猫不见了，她伤心地哭了。", "Xiǎo māo bú jiàn le, tā shāngxīn de kū le.", "Con mèo nhỏ mất tiêu, cổ khóc buồn lắm."],
+      ["吃惊", "chījīng", "tính từ / động từ", "giật mình, ngạc nhiên", "听到这个消息，大家都很吃惊。", "Tīngdào zhège xiāoxi, dàjiā dōu hěn chījīng.", "Nghe tin này ai cũng giật mình."],
+      ["放心", "fàngxīn", "động từ", "yên tâm", "放心吧，我会按时到的。", "Fàngxīn ba, wǒ huì ànshí dào de.", "Yên tâm đi, tui tới đúng giờ mà."],
+      ["难受", "nánshòu", "tính từ", "khó chịu (trong người, trong lòng)", "吃太多了，肚子很难受。", "Chī tài duō le, dùzi hěn nánshòu.", "Ăn nhiều quá, bụng khó chịu ghê."]
+    ]},
+    { "pack": "ja-topic", "level": "FEEL", "rows": [
+      ["うらやましい", "うらやましい · urayamashii", "tính từ", "thèm (được như ai), ghen tị", "毎日昼寝できる猫がうらやましい。", "Mainichi hirune dekiru neko ga urayamashii.", "Thèm được như con mèo, ngày nào cũng ngủ trưa."],
+      ["腹が立つ", "はらがたつ · hara ga tatsu", "cụm động từ", "nổi giận, bực mình", "約束を破られて腹が立った。", "Yakusoku o yaburarete hara ga tatta.", "Bị thất hứa nên bực mình."],
+      ["情けない", "なさけない · nasakenai", "tính từ", "thấy mình thảm, tủi hổ", "また寝坊するなんて、自分が情けない。", "Mata nebō suru nante, jibun ga nasakenai.", "Lại ngủ quên nữa, tự thấy mình thảm ghê."],
+      ["心強い", "こころづよい · kokorozuyoi", "tính từ", "vững dạ, an tâm (vì có người bên cạnh)", "友達が一緒に来てくれて心強い。", "Tomodachi ga issho ni kite kurete kokorozuyoi.", "Có bạn đi cùng nên vững bụng hẳn."]
+    ]}
+  ],
+  "lines": {
+    "nag_due": ["Chữ tới hạn ôn chất đống rồi. {sen} tính để tới Tết hả?"],
+    "pause_back": ["Ủa, về rồi hả {sen}? Tưởng trốn luôn chứ."],
+    "lapse": ["Đứt chuỗi rồi. Hông sao, mà đừng tập thành thói nha {sen}."],
+    "jab_idle": ["Mở app rồi ngồi ngó. Chữ hông tự chui vô đầu đâu, {sen}."],
+    "done": ["Xong. Bữa nay {sen} hông lướt điện thoại giữa chừng. Lạ ghê."]
+  }
+}
