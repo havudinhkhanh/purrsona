@@ -1,0 +1,427 @@
+{
+  "d": "2026-12-13",
+  "note": "Bơm Starters, Movers, N1 (38 chữ, mỏng nhất lộ trình, chưa bơm 3 ngày gần đây) và HSK3, xoay sang chủ đề Xin việc và Thương mại (24 chữ, mỏng nhất chủ đề) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    {
+      "pack": "en-yle",
+      "level": "STARTERS",
+      "rows": [
+        [
+          "pear",
+          "/peə(r)/",
+          "n",
+          "quả lê",
+          "My cat sniffs the pear and walks away.",
+          "Con mèo nhà tui hửi trái lê rồi bỏ đi luôn."
+        ],
+        [
+          "cow",
+          "/kaʊ/",
+          "n",
+          "con bò",
+          "The cow says moo.",
+          "Con bò kêu ò ò."
+        ],
+        [
+          "horse",
+          "/hɔːs/",
+          "n",
+          "con ngựa",
+          "The horse is eating grass.",
+          "Con ngựa đang ăn cỏ."
+        ],
+        [
+          "spider",
+          "/ˈspaɪdə(r)/",
+          "n",
+          "con nhện",
+          "There is a spider on the wall!",
+          "Có con nhện trên tường kìa!"
+        ]
+      ]
+    },
+    {
+      "pack": "en-yle",
+      "level": "MOVERS",
+      "rows": [
+        [
+          "farmer",
+          "/ˈfɑːmə(r)/",
+          "n",
+          "nông dân",
+          "The farmer gets up very early.",
+          "Bác nông dân dậy sớm lắm."
+        ],
+        [
+          "nurse",
+          "/nɜːs/",
+          "n",
+          "y tá",
+          "The nurse gives me some water.",
+          "Cô y tá đưa tui ly nước."
+        ],
+        [
+          "dentist",
+          "/ˈdentɪst/",
+          "n",
+          "nha sĩ",
+          "I go to the dentist twice a year.",
+          "Một năm tui đi nha sĩ hai lần."
+        ],
+        [
+          "pirate",
+          "/ˈpaɪrət/",
+          "n",
+          "cướp biển",
+          "The pirate has a cat on his ship.",
+          "Tên cướp biển nuôi một con mèo trên tàu."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-core",
+      "level": "N1",
+      "rows": [
+        [
+          "躊躇う",
+          "ためらう · tamerau",
+          "động từ",
+          "do dự, chần chừ",
+          "質問するのを躊躇わないでください。",
+          "Shitsumon suru no o tamerawanaide kudasai.",
+          "Đừng ngại hỏi nha."
+        ],
+        [
+          "携わる",
+          "たずさわる · tazusawaru",
+          "động từ",
+          "tham gia, góp sức vào (công việc)",
+          "彼女は十年間、教育に携わっている。",
+          "Kanojo wa jūnenkan, kyōiku ni tazusawatte iru.",
+          "Cổ làm trong ngành giáo dục mười năm rồi."
+        ],
+        [
+          "素っ気ない",
+          "そっけない · sokkenai",
+          "tính từ",
+          "lạnh nhạt, hờ hững",
+          "うちの猫はいつも素っ気ない。",
+          "Uchi no neko wa itsumo sokkenai.",
+          "Con mèo nhà tui lúc nào cũng hờ hững."
+        ],
+        [
+          "心許ない",
+          "こころもとない · kokoromotonai",
+          "tính từ",
+          "bất an, không yên tâm",
+          "準備が足りなくて心許ない。",
+          "Junbi ga tarinakute kokoromotonai.",
+          "Chuẩn bị chưa đủ nên thấy không yên tâm."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-core",
+      "level": "HSK3",
+      "rows": [
+        [
+          "完成",
+          "wánchéng",
+          "động từ",
+          "hoàn thành",
+          "我今天终于完成了作业。",
+          "Wǒ jīntiān zhōngyú wánchéng le zuòyè.",
+          "Hôm nay cuối cùng tui cũng làm xong bài tập."
+        ],
+        [
+          "同意",
+          "tóngyì",
+          "động từ",
+          "đồng ý",
+          "妈妈同意我养一只猫。",
+          "Māma tóngyì wǒ yǎng yì zhī māo.",
+          "Mẹ đồng ý cho tui nuôi một con mèo."
+        ],
+        [
+          "发现",
+          "fāxiàn",
+          "động từ",
+          "phát hiện, nhận ra",
+          "我发现猫在我的床上睡觉。",
+          "Wǒ fāxiàn māo zài wǒ de chuáng shàng shuìjiào.",
+          "Tui phát hiện con mèo đang ngủ trên giường tui."
+        ],
+        [
+          "相信",
+          "xiāngxìn",
+          "động từ",
+          "tin, tin tưởng",
+          "我相信你明天能考好。",
+          "Wǒ xiāngxìn nǐ míngtiān néng kǎo hǎo.",
+          "Tui tin mai bạn thi tốt."
+        ]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "headhunter",
+          "/ˈhedhʌntə(r)/",
+          "n",
+          "người săn đầu người (tuyển dụng)",
+          "A headhunter called me about a manager job.",
+          "Có bên săn đầu người gọi tui về vụ một chỗ làm quản lý."
+        ],
+        [
+          "onboarding",
+          "/ˈɒnbɔːdɪŋ/",
+          "n",
+          "quá trình hội nhập nhân viên mới",
+          "The onboarding takes two weeks.",
+          "Giai đoạn hội nhập nhân viên mới kéo dài hai tuần."
+        ],
+        [
+          "soft skills",
+          "/ˈsɒft skɪlz/",
+          "n",
+          "kỹ năng mềm",
+          "Good soft skills help you work with others.",
+          "Kỹ năng mềm tốt giúp mình làm việc chung với người khác dễ hơn."
+        ],
+        [
+          "employer",
+          "/ɪmˈplɔɪə(r)/",
+          "n",
+          "nhà tuyển dụng, chủ lao động",
+          "My new employer gives us free lunch.",
+          "Chỗ làm mới của tui bao cơm trưa."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "猎头",
+          "liètóu",
+          "danh từ",
+          "người săn đầu người",
+          "昨天有个猎头给我打电话。",
+          "Zuótiān yǒu gè liètóu gěi wǒ dǎ diànhuà.",
+          "Hôm qua có một bên săn đầu người gọi cho tui."
+        ],
+        [
+          "薪资",
+          "xīnzī",
+          "danh từ",
+          "lương, mức lương",
+          "这个岗位的薪资可以谈。",
+          "Zhège gǎngwèi de xīnzī kěyǐ tán.",
+          "Lương vị trí này thương lượng được."
+        ],
+        [
+          "背景调查",
+          "bèijǐng diàochá",
+          "danh từ",
+          "kiểm tra lý lịch",
+          "公司录用前会做背景调查。",
+          "Gōngsī lùyòng qián huì zuò bèijǐng diàochá.",
+          "Trước khi nhận người, công ty sẽ kiểm tra lý lịch."
+        ],
+        [
+          "转正",
+          "zhuǎnzhèng",
+          "động từ",
+          "lên nhân viên chính thức (qua thử việc)",
+          "我下个月就可以转正了。",
+          "Wǒ xià gè yuè jiù kěyǐ zhuǎnzhèng le.",
+          "Tháng sau là tui lên chính thức rồi."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "JOB",
+      "rows": [
+        [
+          "中途採用",
+          "ちゅうとさいよう · chūto saiyō",
+          "danh từ",
+          "tuyển người có kinh nghiệm (không phải sinh viên mới ra trường)",
+          "この会社は中途採用を増やしている。",
+          "Kono kaisha wa chūto saiyō o fuyashite iru.",
+          "Công ty này đang tuyển thêm người có kinh nghiệm."
+        ],
+        [
+          "年収",
+          "ねんしゅう · nenshū",
+          "danh từ",
+          "thu nhập một năm",
+          "転職して年収が上がった。",
+          "Tenshoku shite nenshū ga agatta.",
+          "Đổi việc xong thu nhập năm tăng lên."
+        ],
+        [
+          "適性検査",
+          "てきせいけんさ · tekisei kensa",
+          "danh từ",
+          "bài kiểm tra năng lực, tính cách (khi xin việc)",
+          "面接の前に適性検査を受けた。",
+          "Mensetsu no mae ni tekisei kensa o uketa.",
+          "Trước buổi phỏng vấn tui làm bài kiểm tra năng lực."
+        ],
+        [
+          "逆質問",
+          "ぎゃくしつもん · gyaku shitsumon",
+          "danh từ",
+          "câu hỏi ngược lại nhà tuyển dụng (cuối buổi phỏng vấn)",
+          "逆質問をいくつか準備しておこう。",
+          "Gyaku shitsumon o ikutsuka junbi shite okō.",
+          "Chuẩn bị sẵn vài câu hỏi ngược lại nhà tuyển dụng đi."
+        ]
+      ]
+    },
+    {
+      "pack": "en-topic",
+      "level": "COMM",
+      "rows": [
+        [
+          "freight",
+          "/freɪt/",
+          "n",
+          "cước vận chuyển hàng hoá; hàng hoá chở đi",
+          "Who pays the freight, us or the supplier?",
+          "Ai trả cước vận chuyển, mình hay nhà cung cấp?"
+        ],
+        [
+          "warehouse",
+          "/ˈweəhaʊs/",
+          "n",
+          "kho hàng",
+          "The goods are still in the warehouse.",
+          "Hàng vẫn còn nằm trong kho."
+        ],
+        [
+          "bulk order",
+          "/ˌbʌlk ˈɔːdə(r)/",
+          "n",
+          "đơn hàng số lượng lớn",
+          "We give a discount on bulk orders.",
+          "Bên tui giảm giá cho đơn hàng số lượng lớn."
+        ],
+        [
+          "unit price",
+          "/ˈjuːnɪt praɪs/",
+          "n",
+          "đơn giá",
+          "The unit price drops if you buy more.",
+          "Mua nhiều thì đơn giá giảm."
+        ]
+      ]
+    },
+    {
+      "pack": "zh-topic",
+      "level": "COMM",
+      "rows": [
+        [
+          "运费",
+          "yùnfèi",
+          "danh từ",
+          "cước vận chuyển",
+          "运费由买方承担。",
+          "Yùnfèi yóu mǎifāng chéngdān.",
+          "Cước vận chuyển do bên mua chịu."
+        ],
+        [
+          "样品",
+          "yàngpǐn",
+          "danh từ",
+          "hàng mẫu",
+          "下单之前，能先寄样品吗？",
+          "Xiàdān zhīqián, néng xiān jì yàngpǐn ma?",
+          "Trước khi đặt hàng, gửi hàng mẫu trước được không?"
+        ],
+        [
+          "单价",
+          "dānjià",
+          "danh từ",
+          "đơn giá",
+          "数量越多，单价越低。",
+          "Shùliàng yuè duō, dānjià yuè dī.",
+          "Số lượng càng nhiều, đơn giá càng thấp."
+        ],
+        [
+          "违约",
+          "wéiyuē",
+          "động từ",
+          "vi phạm hợp đồng",
+          "如果延迟交货，就算违约。",
+          "Rúguǒ yánchí jiāohuò, jiù suàn wéiyuē.",
+          "Giao hàng trễ là tính vi phạm hợp đồng."
+        ]
+      ]
+    },
+    {
+      "pack": "ja-topic",
+      "level": "COMM",
+      "rows": [
+        [
+          "送料",
+          "そうりょう · sōryō",
+          "danh từ",
+          "phí vận chuyển, phí gửi hàng",
+          "送料はこちらで負担します。",
+          "Sōryō wa kochira de futan shimasu.",
+          "Phí vận chuyển bên tui chịu."
+        ],
+        [
+          "見本",
+          "みほん · mihon",
+          "danh từ",
+          "hàng mẫu",
+          "まず見本を送っていただけますか。",
+          "Mazu mihon o okutte itadakemasu ka.",
+          "Anh gửi hàng mẫu trước giúp tui được không?"
+        ],
+        [
+          "違約金",
+          "いやくきん · iyakukin",
+          "danh từ",
+          "tiền phạt vi phạm hợp đồng",
+          "納期に遅れると違約金が発生します。",
+          "Nōki ni okureru to iyakukin ga hassei shimasu.",
+          "Giao trễ hạn là phát sinh tiền phạt hợp đồng."
+        ],
+        [
+          "値下げ交渉",
+          "ねさげこうしょう · nesage kōshō",
+          "danh từ",
+          "thương lượng giảm giá",
+          "大口注文なので値下げ交渉をした。",
+          "Ōguchi chūmon na node nesage kōshō o shita.",
+          "Đơn hàng lớn nên tui đã thương lượng giảm giá."
+        ]
+      ]
+    }
+  ],
+  "lines": {
+    "nag_new": [
+      "Chữ mới nằm đó chờ. {sen} tính chờ nó tự chui vô đầu hả?"
+    ],
+    "idle_tap": [
+      "Gõ tui hoài mà không học. Tui đâu phải nút bấm."
+    ],
+    "pause_back": [
+      "Ồ, về rồi đó hả. Tưởng {sen} đi xin việc chỗ khác luôn."
+    ],
+    "done": [
+      "Xong. Lần này khỏi phải nhắc. Hiếm à nha."
+    ],
+    "life_sock": [
+      "Vớ một chiếc ở đây, chiếc kia đâu? {sen} cũng lười tìm y như lười học."
+    ]
+  }
+}
