@@ -1,0 +1,424 @@
+{
+ "d": "2026-12-14",
+ "note": "Thứ hai: bơm Chữ sâu · 2 (16 chữ, lâu nhất chưa bơm từ 30/11) và Đời thường cho cả 3 thứ tiếng, thêm A1 (38 chữ, mỏng nhất lộ trình) và xoay sang chủ đề Bán hàng (24 chữ, mỏng nhất chủ đề); API số liệu học không đọc được nên chọn theo số chữ.",
+ "add": [
+  {
+   "pack": "en-exam",
+   "level": "A1",
+   "rows": [
+    [
+     "evening",
+     "/ˈiːvnɪŋ/",
+     "n",
+     "buổi tối",
+     "My cat sleeps all day and runs around every evening.",
+     "Con mèo nhà tui ngủ cả ngày, tối nào cũng chạy giỡn khắp nhà."
+    ],
+    [
+     "rain",
+     "/reɪn/",
+     "n, v",
+     "mưa; trời mưa",
+     "Take an umbrella, it's going to rain.",
+     "Đem dù theo đi, trời sắp mưa đó."
+    ],
+    [
+     "cinema",
+     "/ˈsɪnəmə/",
+     "n",
+     "rạp chiếu phim",
+     "Let's go to the cinema on Saturday night.",
+     "Tối thứ Bảy đi coi phim ngoài rạp hông?"
+    ],
+    [
+     "busy",
+     "/ˈbɪzi/",
+     "adj",
+     "bận",
+     "Sorry, I'm busy right now. Can I call you later?",
+     "Xin lỗi, giờ mình đang bận. Lát gọi lại nha?"
+    ]
+   ]
+  },
+  {
+   "pack": "en-deep",
+   "level": "DEEP2",
+   "rows": [
+    [
+     "poignant",
+     "/ˈpɔɪnjənt/",
+     "adj",
+     "day dứt, chạm lòng",
+     "It was a poignant goodbye at the airport.",
+     "Cuộc chia tay ở sân bay đó day dứt lắm."
+    ],
+    [
+     "cherish",
+     "/ˈtʃerɪʃ/",
+     "v",
+     "trân trọng, nâng niu",
+     "I cherish these slow Sunday mornings.",
+     "Tui quý mấy buổi sáng Chủ nhật chậm rãi này lắm."
+    ],
+    [
+     "reminisce",
+     "/ˌremɪˈnɪs/",
+     "v",
+     "hồi tưởng, nhắc chuyện xưa",
+     "We sat on the porch and reminisced about school.",
+     "Tụi mình ngồi trước hiên nhắc lại chuyện hồi đi học."
+    ],
+    [
+     "heartfelt",
+     "/ˈhɑːtfelt/",
+     "adj",
+     "chân thành, từ đáy lòng",
+     "She wrote him a short but heartfelt note.",
+     "Cổ viết cho ảnh một lời nhắn ngắn mà chân thành."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-deep",
+   "level": "DEEP2",
+   "rows": [
+    [
+     "释然",
+     "shìrán",
+     "tính từ",
+     "nhẹ lòng, thanh thản (sau khi buông bỏ)",
+     "听他解释完，我心里释然了。",
+     "Tīng tā jiěshì wán, wǒ xīnli shìrán le.",
+     "Nghe ảnh giải thích xong, mình thấy nhẹ lòng hẳn."
+    ],
+    [
+     "牵挂",
+     "qiānguà",
+     "động từ",
+     "canh cánh, lo nghĩ về ai",
+     "妈妈总是牵挂在外地的我。",
+     "Māma zǒngshì qiānguà zài wàidì de wǒ.",
+     "Mẹ lúc nào cũng canh cánh lo cho mình đang ở xa."
+    ],
+    [
+     "怀念",
+     "huáiniàn",
+     "động từ",
+     "hoài niệm, nhớ về",
+     "我很怀念小时候的夏天。",
+     "Wǒ hěn huáiniàn xiǎoshíhou de xiàtiān.",
+     "Mình nhớ mấy mùa hè hồi nhỏ ghê."
+    ],
+    [
+     "心动",
+     "xīndòng",
+     "động từ",
+     "rung động, xiêu lòng",
+     "看到那只小猫，我一下就心动了。",
+     "Kàndào nà zhī xiǎomāo, wǒ yíxià jiù xīndòng le.",
+     "Thấy con mèo con đó là mình xiêu lòng liền."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-deep",
+   "level": "DEEP2",
+   "rows": [
+    [
+     "切ない",
+     "せつない · setsunai",
+     "tính từ",
+     "nao lòng, buồn day dứt",
+     "別れの歌はいつも切ない。",
+     "Wakare no uta wa itsumo setsunai.",
+     "Mấy bài hát chia tay lúc nào nghe cũng nao lòng."
+    ],
+    [
+     "愛おしい",
+     "いとおしい · itōshii",
+     "tính từ",
+     "thương yêu da diết, đáng nâng niu",
+     "寝ている猫が愛おしい。",
+     "Nete iru neko ga itōshii.",
+     "Con mèo đang ngủ nhìn thương gì đâu."
+    ],
+    [
+     "名残惜しい",
+     "なごりおしい · nagori oshii",
+     "tính từ",
+     "lưu luyến, tiếc khi phải rời",
+     "旅の最終日はいつも名残惜しい。",
+     "Tabi no saishūbi wa itsumo nagori oshii.",
+     "Ngày cuối chuyến đi lúc nào cũng thấy lưu luyến."
+    ],
+    [
+     "余韻",
+     "よいん · yoin",
+     "danh từ",
+     "dư âm, cảm xúc còn đọng lại",
+     "映画の余韻がまだ残っている。",
+     "Eiga no yoin ga mada nokotte iru.",
+     "Dư âm bộ phim vẫn còn đọng lại."
+    ]
+   ]
+  },
+  {
+   "pack": "en-life",
+   "level": "LIFE",
+   "rows": [
+    [
+     "mirror",
+     "/ˈmɪrə(r)/",
+     "n",
+     "cái gương",
+     "My cat hisses at the cat in the mirror.",
+     "Con mèo nhà tui khè con mèo trong gương."
+    ],
+    [
+     "toothpaste",
+     "/ˈtuːθpeɪst/",
+     "n",
+     "kem đánh răng",
+     "We're out of toothpaste again.",
+     "Nhà lại hết kem đánh răng rồi."
+    ],
+    [
+     "sweep the floor",
+     "/swiːp ðə flɔː(r)/",
+     "phrase",
+     "quét nhà",
+     "I sweep the floor every morning because of cat hair.",
+     "Sáng nào tui cũng quét nhà vì lông mèo."
+    ],
+    [
+     "laundry basket",
+     "/ˈlɔːndri ˌbɑːskɪt/",
+     "n",
+     "giỏ đồ dơ",
+     "Put your socks in the laundry basket, not on the floor.",
+     "Bỏ vớ vô giỏ đồ dơ, đừng quăng dưới sàn."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-life",
+   "level": "LIFE",
+   "rows": [
+    [
+     "镜子",
+     "jìngzi",
+     "danh từ",
+     "cái gương",
+     "猫对着镜子里的自己哈气。",
+     "Māo duìzhe jìngzi lǐ de zìjǐ hāqì.",
+     "Con mèo khè cái bóng của nó trong gương."
+    ],
+    [
+     "牙膏",
+     "yágāo",
+     "danh từ",
+     "kem đánh răng",
+     "牙膏快用完了，记得买。",
+     "Yágāo kuài yòng wán le, jìde mǎi.",
+     "Kem đánh răng sắp hết rồi, nhớ mua nha."
+    ],
+    [
+     "扫地",
+     "sǎodì",
+     "động từ",
+     "quét nhà",
+     "猫掉毛，我每天都要扫地。",
+     "Māo diào máo, wǒ měitiān dōu yào sǎodì.",
+     "Mèo rụng lông, ngày nào tui cũng phải quét nhà."
+    ],
+    [
+     "脏衣篮",
+     "zāngyīlán",
+     "danh từ",
+     "giỏ đồ dơ",
+     "袜子放进脏衣篮，别扔地上。",
+     "Wàzi fàngjìn zāngyīlán, bié rēng dìshang.",
+     "Vớ bỏ vô giỏ đồ dơ, đừng quăng dưới đất."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-life",
+   "level": "LIFE",
+   "rows": [
+    [
+     "鏡",
+     "かがみ · kagami",
+     "danh từ",
+     "cái gương",
+     "猫が鏡の中の自分に怒っている。",
+     "Neko ga kagami no naka no jibun ni okotte iru.",
+     "Con mèo đang nổi cáu với chính nó trong gương."
+    ],
+    [
+     "歯磨き粉",
+     "はみがきこ · hamigakiko",
+     "danh từ",
+     "kem đánh răng",
+     "歯磨き粉がもうすぐなくなる。",
+     "Hamigakiko ga mōsugu nakunaru.",
+     "Kem đánh răng sắp hết rồi."
+    ],
+    [
+     "床を掃く",
+     "ゆかをはく · yuka o haku",
+     "cụm động từ",
+     "quét sàn, quét nhà",
+     "猫の毛が多いので、毎朝床を掃く。",
+     "Neko no ke ga ōi node, maiasa yuka o haku.",
+     "Lông mèo nhiều nên sáng nào cũng quét nhà."
+    ],
+    [
+     "洗濯かご",
+     "せんたくかご · sentaku kago",
+     "danh từ",
+     "giỏ đồ dơ",
+     "靴下は洗濯かごに入れてね。",
+     "Kutsushita wa sentaku kago ni irete ne.",
+     "Vớ thì bỏ vô giỏ đồ dơ nha."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "SALES",
+   "rows": [
+    [
+     "cross-sell",
+     "/ˌkrɒs ˈsel/",
+     "v",
+     "bán chéo, mời mua thêm món liên quan",
+     "The staff tried to cross-sell a case with every phone.",
+     "Nhân viên cứ mời mua thêm ốp lưng với mỗi cái điện thoại."
+    ],
+    [
+     "referral",
+     "/rɪˈfɜːrəl/",
+     "n",
+     "khách được người quen giới thiệu",
+     "Most of our new clients come from referrals.",
+     "Phần lớn khách mới của tụi mình là do người quen giới thiệu."
+    ],
+    [
+     "sales quota",
+     "/ˈseɪlz ˌkwəʊtə/",
+     "n",
+     "chỉ tiêu doanh số",
+     "She hit her sales quota a week early.",
+     "Cổ đạt chỉ tiêu doanh số sớm một tuần."
+    ],
+    [
+     "customer retention",
+     "/ˈkʌstəmə rɪˈtenʃn/",
+     "n",
+     "giữ chân khách hàng",
+     "Good after-sales care improves customer retention.",
+     "Chăm sóc sau bán tốt thì giữ chân khách hàng tốt hơn."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "SALES",
+   "rows": [
+    [
+     "回访",
+     "huífǎng",
+     "động từ",
+     "gọi lại / ghé lại hỏi thăm khách",
+     "买完一周后，客服会回访客户。",
+     "Mǎi wán yì zhōu hòu, kèfú huì huífǎng kèhù.",
+     "Mua xong một tuần, bên chăm sóc khách sẽ gọi hỏi thăm lại."
+    ],
+    [
+     "老带新",
+     "lǎo dài xīn",
+     "cụm từ",
+     "khách cũ giới thiệu khách mới",
+     "我们靠老带新拿到不少订单。",
+     "Wǒmen kào lǎo dài xīn nádào bù shǎo dìngdān.",
+     "Tụi mình nhờ khách cũ giới thiệu khách mới mà có kha khá đơn."
+    ],
+    [
+     "签单",
+     "qiāndān",
+     "động từ",
+     "chốt đơn, ký đơn hàng",
+     "他这个月签单最多。",
+     "Tā zhège yuè qiāndān zuì duō.",
+     "Tháng này ảnh chốt được nhiều đơn nhất."
+    ],
+    [
+     "话术",
+     "huàshù",
+     "danh từ",
+     "kịch bản nói chuyện bán hàng",
+     "新人要先背熟销售话术。",
+     "Xīnrén yào xiān bèishú xiāoshòu huàshù.",
+     "Người mới phải học thuộc kịch bản bán hàng trước."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "SALES",
+   "rows": [
+    [
+     "顧客満足度",
+     "こきゃくまんぞくど · kokyaku manzokudo",
+     "danh từ",
+     "mức độ hài lòng của khách",
+     "アンケートで顧客満足度を調べる。",
+     "Ankēto de kokyaku manzokudo o shiraberu.",
+     "Làm khảo sát để đo mức độ hài lòng của khách."
+    ],
+    [
+     "飛び込み営業",
+     "とびこみえいぎょう · tobikomi eigyō",
+     "danh từ",
+     "đi gõ cửa chào hàng không hẹn trước",
+     "新人の頃は毎日飛び込み営業をした。",
+     "Shinjin no koro wa mainichi tobikomi eigyō o shita.",
+     "Hồi mới vô nghề, ngày nào cũng đi gõ cửa chào hàng."
+    ],
+    [
+     "販売目標",
+     "はんばいもくひょう · hanbai mokuhyō",
+     "danh từ",
+     "mục tiêu doanh số",
+     "今月の販売目標を達成した。",
+     "Kongetsu no hanbai mokuhyō o tassei shita.",
+     "Tháng này đạt mục tiêu doanh số rồi."
+    ],
+    [
+     "追加注文",
+     "ついかちゅうもん · tsuika chūmon",
+     "danh từ",
+     "đơn đặt thêm",
+     "お客様から追加注文をいただいた。",
+     "Okyakusama kara tsuika chūmon o itadaita.",
+     "Khách vừa đặt thêm đơn."
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "nag_streak": [
+   "Chuỗi ngày sắp đứt. {sen} tính để nó đứt thiệt hả?"
+  ],
+  "life_alarm": [
+   "Báo thức kêu ba lần rồi. Tui còn dậy trước {sen}."
+  ],
+  "idle_tap": [
+   "Chọc tui hoài mà chưa ôn chữ nào."
+  ],
+  "done": [
+   "Xong rồi đó. Hiếm thấy ghê."
+  ]
+ }
+}
