@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-15",
+  "note": "Bơm Flyers và C1 (38 chữ, mỏng nhất lộ trình), N3 và HSK4 (40 chữ, chưa bơm từ 10–11/12), xoay sang chủ đề Tài chính (25 chữ, mỏng nhất) và Mua sắm (26 chữ, lâu chưa bơm) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-yle", "level": "FLYERS", "rows": [
+      ["necklace", "/ˈnekləs/", "n", "dây chuyền", "My aunt gave me a silver necklace for my birthday.", "Dì tặng tui sợi dây chuyền bạc hôm sinh nhật."],
+      ["pyramid", "/ˈpɪrəmɪd/", "n", "kim tự tháp", "We saw a big pyramid in a book about Egypt.", "Tụi tui thấy cái kim tự tháp bự trong cuốn sách về Ai Cập."],
+      ["stamp", "/stæmp/", "n", "con tem", "Don't forget to put a stamp on the letter.", "Nhớ dán tem lên lá thư nha."],
+      ["beetle", "/ˈbiːtl/", "n", "bọ cánh cứng", "The cat is watching a black beetle in the garden.", "Con mèo đang rình con bọ cánh cứng đen ngoài vườn."]
+    ] },
+    { "pack": "en-exam", "level": "C1", "rows": [
+      ["scrutiny", "/ˈskruːtəni/", "n", "sự soi xét kỹ lưỡng", "Every expense claim is under close scrutiny this month.", "Tháng này phiếu chi nào cũng bị soi kỹ từng đồng."],
+      ["underlying", "/ˌʌndəˈlaɪɪŋ/", "adj", "nằm bên dưới, gốc rễ", "The underlying problem is not time, it is the phone in your hand.", "Vấn đề gốc không phải thiếu thời gian, mà là cái điện thoại trên tay."],
+      ["deem", "/diːm/", "v", "cho là, xem như", "The cat deemed the new sofa its own bed.", "Con mèo coi cái sofa mới là giường riêng của nó luôn."],
+      ["prevail", "/prɪˈveɪl/", "v", "thắng thế, chiếm ưu thế", "In the end, common sense prevailed and we cancelled the trip.", "Cuối cùng lý trí thắng thế, tụi mình huỷ chuyến đi."]
+    ] },
+    { "pack": "ja-core", "level": "N3", "rows": [
+      ["ため息", "ためいき · tameiki", "danh từ", "tiếng thở dài", "宿題を見て、大きなため息をついた。", "Shukudai o mite, ōkina tameiki o tsuita.", "Nhìn đống bài tập mà thở dài một cái thườn thượt."],
+      ["素直", "すなお · sunao", "tính từ đuôi na", "ngoan, thật thà, dễ nghe lời", "うちの猫は全然素直じゃない。", "Uchi no neko wa zenzen sunao ja nai.", "Con mèo nhà tui chẳng biết nghe lời gì hết."],
+      ["片付く", "かたづく · katazuku", "động từ", "được dọn gọn; (việc) xong xuôi", "部屋がやっと片付いた。", "Heya ga yatto katazuita.", "Cái phòng cuối cùng cũng gọn gàng."],
+      ["取り消す", "とりけす · torikesu", "động từ", "huỷ bỏ, rút lại", "ホテルの予約を取り消した。", "Hoteru no yoyaku o torikeshita.", "Tui huỷ đặt phòng khách sạn rồi."]
+    ] },
+    { "pack": "zh-hsk", "level": "HSK4", "rows": [
+      ["马虎", "mǎhu", "tính từ", "cẩu thả, qua loa", "做作业不能马虎。", "Zuò zuòyè bù néng mǎhu.", "Làm bài tập không được qua loa."],
+      ["怀疑", "huáiyí", "động từ", "nghi ngờ", "我怀疑鱼是被猫偷吃的。", "Wǒ huáiyí yú shì bèi māo tōuchī de.", "Tui nghi con cá là bị mèo ăn vụng."],
+      ["讨厌", "tǎoyàn", "động từ", "ghét, khó chịu", "我的猫讨厌洗澡。", "Wǒ de māo tǎoyàn xǐzǎo.", "Mèo nhà tui ghét tắm."],
+      ["理解", "lǐjiě", "động từ", "hiểu, thông cảm", "我理解你的意思了。", "Wǒ lǐjiě nǐ de yìsi le.", "Tui hiểu ý bạn rồi."]
+    ] },
+    { "pack": "en-topic", "level": "FIN", "rows": [
+      ["amortisation", "/əˌmɔːtaɪˈzeɪʃn/", "n", "phân bổ, khấu hao (tài sản vô hình)", "The software licence is expensed through amortisation over three years.", "Bản quyền phần mềm được phân bổ dần vào chi phí trong ba năm."],
+      ["reconciliation", "/ˌrekənsɪliˈeɪʃn/", "n", "đối chiếu (sổ sách)", "The bank reconciliation shows a small difference we need to explain.", "Đối chiếu ngân hàng ra lệch một chút, phải giải trình."],
+      ["overdraft", "/ˈəʊvədrɑːft/", "n", "thấu chi", "The company used its overdraft to pay salaries on time.", "Công ty xài hạn mức thấu chi để trả lương cho kịp."],
+      ["bad debt", "/ˌbæd ˈdet/", "n", "nợ khó đòi", "The client went bankrupt, so we wrote off the invoice as a bad debt.", "Khách phá sản rồi nên tụi mình xoá sổ hoá đơn đó, tính là nợ khó đòi."]
+    ] },
+    { "pack": "zh-topic", "level": "FIN", "rows": [
+      ["现金流量表", "xiànjīn liúliàng biǎo", "danh từ", "báo cáo lưu chuyển tiền tệ", "现金流量表显示公司这个季度现金不够。", "Xiànjīn liúliàng biǎo xiǎnshì gōngsī zhège jìdù xiànjīn bú gòu.", "Báo cáo lưu chuyển tiền tệ cho thấy quý này công ty thiếu tiền mặt."],
+      ["坏账", "huàizhàng", "danh từ", "nợ khó đòi", "这笔货款收不回来，只能算坏账。", "Zhè bǐ huòkuǎn shōu bù huílai, zhǐ néng suàn huàizhàng.", "Khoản tiền hàng này đòi không được, đành tính là nợ khó đòi."],
+      ["摊销", "tānxiāo", "động từ", "phân bổ (chi phí, tài sản vô hình)", "这套软件的费用分三年摊销。", "Zhè tào ruǎnjiàn de fèiyòng fēn sān nián tānxiāo.", "Chi phí bộ phần mềm này được phân bổ trong ba năm."],
+      ["存货", "cúnhuò", "danh từ", "hàng tồn kho", "年底要盘点存货。", "Niándǐ yào pándiǎn cúnhuò.", "Cuối năm phải kiểm kê hàng tồn kho."]
+    ] },
+    { "pack": "ja-topic", "level": "FIN", "rows": [
+      ["キャッシュフロー計算書", "キャッシュフローけいさんしょ · kyasshu furō keisansho", "danh từ", "báo cáo lưu chuyển tiền tệ", "キャッシュフロー計算書で資金の動きを確認する。", "Kyasshu furō keisansho de shikin no ugoki o kakunin suru.", "Xem báo cáo lưu chuyển tiền tệ để nắm tiền chạy đi đâu."],
+      ["貸倒れ", "かしだおれ · kashidaore", "danh từ", "nợ khó đòi (không thu hồi được)", "取引先が倒産して、売掛金が貸倒れになった。", "Torihikisaki ga tōsan shite, urikakekin ga kashidaore ni natta.", "Đối tác phá sản, khoản phải thu thành nợ không đòi được."],
+      ["棚卸資産", "たなおろししさん · tanaoroshi shisan", "danh từ", "hàng tồn kho (tài sản)", "期末に棚卸資産の数を確認する。", "Kimatsu ni tanaoroshi shisan no kazu o kakunin suru.", "Cuối kỳ kiểm lại số lượng hàng tồn kho."],
+      ["純資産", "じゅんしさん · junshisan", "danh từ", "tài sản thuần (vốn chủ sở hữu)", "純資産は資産から負債を引いた額だ。", "Junshisan wa shisan kara fusai o hiita gaku da.", "Tài sản thuần là tài sản trừ đi nợ phải trả."]
+    ] },
+    { "pack": "en-topic", "level": "SHOP", "rows": [
+      ["return policy", "/rɪˈtɜːn ˌpɒləsi/", "n", "chính sách đổi trả", "Check the return policy before you buy shoes online.", "Coi chính sách đổi trả trước khi mua giày trên mạng nha."],
+      ["gift wrap", "/ˈɡɪft ræp/", "v", "gói quà", "Could you gift wrap this scarf, please?", "Gói quà giùm em cái khăn này nha."],
+      ["cashback", "/ˈkæʃbæk/", "n", "tiền hoàn lại (khi mua hàng)", "This card gives you 2% cashback on groceries.", "Thẻ này hoàn 2% khi đi chợ."],
+      ["shopping mall", "/ˈʃɒpɪŋ mɔːl/", "n", "trung tâm thương mại", "We went to the shopping mall just to enjoy the air conditioning.", "Tụi tui vô trung tâm thương mại chỉ để hưởng máy lạnh."]
+    ] },
+    { "pack": "zh-topic", "level": "SHOP", "rows": [
+      ["满减", "mǎnjiǎn", "danh từ", "mua đủ mức thì được giảm", "这家店有满减活动，满两百减三十。", "Zhè jiā diàn yǒu mǎnjiǎn huódòng, mǎn liǎngbǎi jiǎn sānshí.", "Tiệm này đang có khuyến mãi, mua đủ 200 giảm 30."],
+      ["网购", "wǎnggòu", "động từ", "mua sắm trên mạng", "我妈最近天天网购。", "Wǒ mā zuìjìn tiāntiān wǎnggòu.", "Dạo này mẹ tui ngày nào cũng mua đồ trên mạng."],
+      ["商场", "shāngchǎng", "danh từ", "trung tâm thương mại", "周末商场里人特别多。", "Zhōumò shāngchǎng lǐ rén tèbié duō.", "Cuối tuần trung tâm thương mại đông nghẹt."],
+      ["退款", "tuìkuǎn", "động từ", "hoàn tiền", "东西坏了，我申请了退款。", "Dōngxi huài le, wǒ shēnqǐng le tuìkuǎn.", "Đồ bị hư, tui yêu cầu hoàn tiền rồi."]
+    ] },
+    { "pack": "ja-topic", "level": "SHOP", "rows": [
+      ["返金", "へんきん · henkin", "danh từ", "hoàn tiền", "不良品だったので返金してもらった。", "Furyōhin datta node henkin shite moratta.", "Hàng bị lỗi nên được hoàn tiền."],
+      ["ラッピング", "rappingu", "danh từ", "gói quà", "プレゼント用にラッピングをお願いします。", "Purezento-yō ni rappingu o onegai shimasu.", "Gói quà giùm tui nha, để tặng."],
+      ["送料無料", "そうりょうむりょう · sōryō muryō", "danh từ", "miễn phí vận chuyển", "3000円以上買うと送料無料になる。", "Sanzen-en ijō kau to sōryō muryō ni naru.", "Mua từ 3000 yên là được miễn phí ship."],
+      ["レジ袋", "レジぶくろ · rejibukuro", "danh từ", "túi ni-lông ở quầy tính tiền", "レジ袋はいりません。", "Rejibukuro wa irimasen.", "Khỏi lấy túi ni-lông nha."]
+    ] }
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới nằm đó chờ. {sen} còn lướt điện thoại tới chừng nào?"],
+    "lapse": ["Bỏ ôn ba bữa. Chữ cũ bay sạch rồi đó."],
+    "idle_tap": ["Gõ tui chi. Gõ vô bài học kìa."],
+    "done": ["Ờ. Xong. Mai nhớ quay lại, đừng có trốn."]
+  }
+}
