@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-16",
+  "note": "Bơm A2, HSK5, HSK6 (40 chữ, mỏng nhất lộ trình; A2 cả tháng chưa bơm) và N4 (42 chữ), xoay sang chủ đề Trường học và Công nghệ (26 chữ, mỏng nhất, lâu chưa bơm) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-core", "level": "A2", "rows": [
+      ["careful", "/ˈkeəfl/", "adj", "cẩn thận", "Be careful, the cat is sleeping on the stairs.", "Cẩn thận nha, con mèo đang ngủ trên cầu thang đó."],
+      ["dangerous", "/ˈdeɪndʒərəs/", "adj", "nguy hiểm", "It's dangerous to cross the road while looking at your phone.", "Vừa băng qua đường vừa coi điện thoại là nguy hiểm lắm."],
+      ["describe", "/dɪˈskraɪb/", "v", "miêu tả, tả lại", "Can you describe the bag you lost?", "Bạn tả lại cái túi bị mất được không?"],
+      ["lucky", "/ˈlʌki/", "adj", "may mắn, hên", "You're lucky the bus was late today.", "Hên cho bạn là bữa nay xe buýt tới trễ."]
+    ]},
+    { "pack": "zh-hsk", "level": "HSK5", "rows": [
+      ["拼命", "pīnmìng", "phó từ", "liều mạng, dốc hết sức", "考试前一天他才拼命复习。", "Kǎoshì qián yì tiān tā cái pīnmìng fùxí.", "Tới trước ngày thi một bữa ổng mới cắm đầu ôn bán sống bán chết."],
+      ["难怪", "nánguài", "phó từ", "thảo nào, hèn chi", "难怪猫不理你，你一直没喂它。", "Nánguài māo bù lǐ nǐ, nǐ yìzhí méi wèi tā.", "Hèn chi con mèo không thèm ngó bạn, bạn có cho nó ăn đâu."],
+      ["迟早", "chízǎo", "phó từ", "sớm muộn gì", "迟早会忘的，不复习可不行。", "Chízǎo huì wàng de, bú fùxí kě bù xíng.", "Sớm muộn gì cũng quên, không ôn là không được đâu."],
+      ["挑战", "tiǎozhàn", "danh từ / động từ", "thử thách", "挑战自己，每天学十个新词。", "Tiǎozhàn zìjǐ, měitiān xué shí ge xīn cí.", "Thử thách bản thân, mỗi ngày học mười chữ mới."]
+    ]},
+    { "pack": "zh-hsk", "level": "HSK6", "rows": [
+      ["吞吞吐吐", "tūntūn tǔtǔ", "tính từ", "ấp a ấp úng", "吞吞吐吐了半天，他才说忘了做作业。", "Tūntūn tǔtǔ le bàntiān, tā cái shuō wàngle zuò zuòyè.", "Ấp a ấp úng cả buổi, nó mới khai là quên làm bài."],
+      ["不屑一顾", "búxiè yí gù", "thành ngữ", "chẳng thèm ngó tới", "不屑一顾，猫对新玩具连看都不看。", "Búxiè yí gù, māo duì xīn wánjù lián kàn dōu bú kàn.", "Chẳng thèm ngó, con mèo nhìn món đồ chơi mới cũng không thèm nhìn."],
+      ["爱不释手", "ài bú shì shǒu", "thành ngữ", "mê không rời tay", "爱不释手的这本书，我一晚上就看完了。", "Ài bú shì shǒu de zhè běn shū, wǒ yì wǎnshang jiù kànwán le.", "Cuốn sách này mê quá không buông được, tui đọc hết trong một tối."],
+      ["一举两得", "yì jǔ liǎng dé", "thành ngữ", "một công đôi việc", "一举两得：走路上班，省钱又锻炼。", "Yì jǔ liǎng dé: zǒulù shàngbān, shěng qián yòu duànliàn.", "Một công đôi việc: đi bộ đi làm, vừa đỡ tiền vừa tập thể dục."]
+    ]},
+    { "pack": "ja-core", "level": "N4", "rows": [
+      ["落とす", "おとす · otosu", "động từ", "làm rơi, đánh rớt", "スマホを落とすと、画面が割れるよ。", "Sumaho o otosu to, gamen ga wareru yo.", "Làm rớt điện thoại là bể màn hình đó."],
+      ["叱る", "しかる · shikaru", "động từ", "la mắng, rầy", "子どもを叱る前に、話を聞いてあげて。", "Kodomo o shikaru mae ni, hanashi o kiite agete.", "Trước khi rầy con thì nghe nó nói cái đã."],
+      ["褒める", "ほめる · homeru", "động từ", "khen", "先生に作文を褒められた。", "Sensei ni sakubun o homerareta.", "Được cô khen bài tập làm văn."],
+      ["謝る", "あやまる · ayamaru", "động từ", "xin lỗi", "悪いと思ったら、すぐ謝るほうがいい。", "Warui to omottara, sugu ayamaru hō ga ii.", "Thấy mình sai thì xin lỗi liền cho rồi."]
+    ]},
+    { "pack": "en-topic", "level": "SCHOOL", "rows": [
+      ["report card", "/rɪˈpɔːt kɑːd/", "n", "phiếu điểm, sổ liên lạc", "Mum signed my report card without saying a word.", "Mẹ ký sổ liên lạc mà không nói tiếng nào."],
+      ["field trip", "/ˈfiːld trɪp/", "n", "chuyến đi thực tế, dã ngoại", "Our class is going on a field trip to the zoo.", "Lớp tui sắp đi dã ngoại sở thú."],
+      ["tuition fee", "/tjuˈɪʃn fiː/", "n", "học phí", "The tuition fee goes up every year.", "Học phí năm nào cũng tăng."],
+      ["group project", "/ɡruːp ˈprɒdʒekt/", "n", "bài tập nhóm", "In every group project, one person ends up doing all the work.", "Bài nhóm nào rốt cuộc cũng có một đứa ôm hết."]
+    ]},
+    { "pack": "zh-topic", "level": "SCHOOL", "rows": [
+      ["学费", "xuéfèi", "danh từ", "học phí", "学费已经交了，这学期别再逃课了。", "Xuéfèi yǐjīng jiāo le, zhè xuéqī bié zài táokè le.", "Học phí đóng rồi, học kỳ này đừng cúp học nữa."],
+      ["班主任", "bānzhǔrèn", "danh từ", "giáo viên chủ nhiệm", "班主任让我明天叫家长来。", "Bānzhǔrèn ràng wǒ míngtiān jiào jiāzhǎng lái.", "Cô chủ nhiệm biểu mai mời phụ huynh lên."],
+      ["期末考试", "qīmò kǎoshì", "danh từ", "thi cuối kỳ", "期末考试下周就开始了。", "Qīmò kǎoshì xià zhōu jiù kāishǐ le.", "Tuần sau là thi cuối kỳ rồi."],
+      ["选修课", "xuǎnxiūkè", "danh từ", "môn tự chọn", "选修课我选了日语。", "Xuǎnxiūkè wǒ xuǎnle Rìyǔ.", "Môn tự chọn tui chọn tiếng Nhật."]
+    ]},
+    { "pack": "ja-topic", "level": "SCHOOL", "rows": [
+      ["学費", "がくひ · gakuhi", "danh từ", "học phí", "学費のためにアルバイトをしている。", "Gakuhi no tame ni arubaito o shite iru.", "Đi làm thêm để có tiền đóng học phí."],
+      ["担任", "たんにん · tannin", "danh từ", "giáo viên chủ nhiệm", "担任の先生は猫が大好きだ。", "Tannin no sensei wa neko ga daisuki da.", "Cô chủ nhiệm mê mèo lắm."],
+      ["期末試験", "きまつしけん · kimatsu shiken", "danh từ", "thi cuối kỳ", "期末試験の前の日に、やっと教科書を開いた。", "Kimatsu shiken no mae no hi ni, yatto kyōkasho o hiraita.", "Trước ngày thi cuối kỳ một bữa mới chịu mở sách ra."],
+      ["遠足", "えんそく · ensoku", "danh từ", "chuyến dã ngoại (của trường)", "遠足は雨で中止になった。", "Ensoku wa ame de chūshi ni natta.", "Buổi dã ngoại bị hủy vì mưa."]
+    ]},
+    { "pack": "en-topic", "level": "TECH", "rows": [
+      ["username", "/ˈjuːzəneɪm/", "n", "tên đăng nhập", "I forgot my username again, not just my password.", "Tui lại quên tên đăng nhập, chứ đâu riêng gì mật khẩu."],
+      ["verification code", "/ˌverɪfɪˈkeɪʃn kəʊd/", "n", "mã xác thực", "Enter the verification code we sent to your phone.", "Nhập mã xác thực tụi tui gửi về điện thoại bạn."],
+      ["glitch", "/ɡlɪtʃ/", "n", "trục trặc nhỏ, lỗi vặt", "A small glitch made the app close by itself.", "Một lỗi vặt làm app tự tắt."],
+      ["pop-up", "/ˈpɒp ʌp/", "n", "cửa sổ bật lên", "Close that pop-up before you click anything else.", "Tắt cái cửa sổ bật lên đó đi rồi hẵng bấm gì thì bấm."]
+    ]},
+    { "pack": "zh-topic", "level": "TECH", "rows": [
+      ["用户名", "yònghùmíng", "danh từ", "tên người dùng, tên đăng nhập", "用户名就是我家猫的名字。", "Yònghùmíng jiù shì wǒ jiā māo de míngzi.", "Tên đăng nhập chính là tên con mèo nhà tui."],
+      ["验证码", "yànzhèngmǎ", "danh từ", "mã xác thực", "验证码五分钟后就失效了。", "Yànzhèngmǎ wǔ fēnzhōng hòu jiù shīxiào le.", "Mã xác thực năm phút là hết hiệu lực."],
+      ["蓝牙", "lányá", "danh từ", "Bluetooth", "蓝牙又连不上耳机了。", "Lányá yòu lián bú shàng ěrjī le.", "Bluetooth lại không kết nối được tai nghe nữa."],
+      ["卡顿", "kǎdùn", "động từ", "giật, lag", "卡顿得厉害，这手机该换了。", "Kǎdùn de lìhai, zhè shǒujī gāi huàn le.", "Giật lag dữ quá, cái điện thoại này nên đổi rồi."]
+    ]},
+    { "pack": "ja-topic", "level": "TECH", "rows": [
+      ["ユーザー名", "ユーザーめい · yūzāmei", "danh từ", "tên người dùng, tên đăng nhập", "ユーザー名を入力してください。", "Yūzāmei o nyūryoku shite kudasai.", "Vui lòng nhập tên người dùng."],
+      ["認証コード", "にんしょうコード · ninshō kōdo", "danh từ", "mã xác thực", "認証コードがなかなか届かない。", "Ninshō kōdo ga nakanaka todokanai.", "Mã xác thực mãi không thấy gửi tới."],
+      ["不具合", "ふぐあい · fuguai", "danh từ", "trục trặc, lỗi", "不具合でアプリの写真が消えてしまった。", "Fuguai de apuri no shashin ga kiete shimatta.", "App bị lỗi nên hình bay mất tiêu."],
+      ["既読", "きどく · kidoku", "danh từ", "đã xem (tin nhắn)", "既読なのに返事が来ない。", "Kidoku na no ni henji ga konai.", "Đã xem rồi mà không thấy trả lời."]
+    ]}
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới chất đống rồi. {sen} còn tính để mai mốt nữa hả?"],
+    "life_phone": ["Lướt điện thoại nãy giờ. Bài ôn thì không thấy lướt tới."],
+    "done": ["Ờ, xong. Mai đừng ngủ quên rồi trốn luôn đó."],
+    "idle_tap": ["Bấm tui làm chi. Bài ôn nằm ngay kế bên kìa."]
+  }
+}
