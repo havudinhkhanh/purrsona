@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-17",
+  "note": "Bơm Starters, Movers (42 chữ, mỏng nhất lộ trình tiếng Anh) và N2, N1 (42 chữ, mỏng nhất tiếng Nhật), xoay sang chủ đề Du lịch và Công sở (26 chữ, mỏng nhất, lâu chưa bơm) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-yle", "level": "STARTERS", "rows": [
+      ["zebra", "/ˈzebrə/", "n", "con ngựa vằn", "The zebra has black and white stripes, just like my cat.", "Con ngựa vằn có sọc đen trắng, y chang con mèo nhà mình."],
+      ["snake", "/sneɪk/", "n", "con rắn", "My cat jumps when she sees a toy snake.", "Con mèo nhà mình thấy con rắn đồ chơi là nhảy dựng lên."],
+      ["donkey", "/ˈdɒŋki/", "n", "con lừa", "The donkey eats carrots on the farm.", "Con lừa ăn cà rốt ở nông trại."],
+      ["smile", "/smaɪl/", "v", "cười, mỉm cười", "Smile for the photo, everyone!", "Cả nhà cười lên chụp hình nè!"]
+    ]},
+    { "pack": "en-yle", "level": "MOVERS", "rows": [
+      ["fly", "/flaɪ/", "n", "con ruồi", "My cat runs after a fly all afternoon.", "Con mèo nhà mình rượt con ruồi nguyên buổi chiều."],
+      ["cage", "/keɪdʒ/", "n", "cái lồng, chuồng", "The bird sings in its cage every morning.", "Con chim hót trong lồng mỗi sáng."],
+      ["skip", "/skɪp/", "v", "nhảy dây", "The girls skip in the playground after lunch.", "Mấy bé gái nhảy dây ngoài sân chơi sau giờ ăn trưa."],
+      ["weak", "/wiːk/", "adj", "yếu", "I'm too weak to carry this big box.", "Mình yếu quá, bưng không nổi cái thùng bự này."]
+    ]},
+    { "pack": "ja-core", "level": "N2", "rows": [
+      ["偏る", "かたよる · katayoru", "động từ", "lệch, thiên về một phía", "毎日ラーメンだと、栄養が偏る。", "Mainichi rāmen da to, eiyō ga katayoru.", "Ngày nào cũng ăn mì là dinh dưỡng bị lệch hết."],
+      ["補う", "おぎなう · oginau", "động từ", "bù đắp, bổ sung", "昨日休んだ分を今日補う。", "Kinō yasunda bun o kyō oginau.", "Phần hôm qua nghỉ thì hôm nay bù lại."],
+      ["励ます", "はげます · hagemasu", "động từ", "động viên, khích lệ", "落ち込んでいる友達を励ました。", "Ochikonde iru tomodachi o hagemashita.", "Mình động viên đứa bạn đang buồn."],
+      ["取り掛かる", "とりかかる · torikakaru", "động từ", "bắt tay vào (làm)", "宿題に取り掛かる前に、もう三十分たった。", "Shukudai ni torikakaru mae ni, mō sanjuppun tatta.", "Chưa bắt tay vô làm bài mà đã trôi mất ba chục phút."]
+    ]},
+    { "pack": "ja-core", "level": "N1", "rows": [
+      ["捗る", "はかどる · hakadoru", "động từ", "(công việc) trôi chảy, tiến triển tốt", "スマホを置くと、勉強が捗る。", "Sumaho o oku to, benkyō ga hakadoru.", "Bỏ điện thoại xuống là học vô ro ro liền."],
+      ["踏ん張る", "ふんばる · funbaru", "động từ", "gắng gượng, cố trụ lại", "試験まであと一週間、踏ん張ろう。", "Shiken made ato isshūkan, funbarō.", "Còn một tuần nữa là thi, ráng trụ thêm chút."],
+      ["吟味", "ぎんみ · ginmi", "danh từ / động từ", "cân nhắc kỹ, xem xét kỹ", "猫は餌をじっくり吟味してから食べる。", "Neko wa esa o jikkuri ginmi shite kara taberu.", "Con mèo săm soi đồ ăn kỹ càng rồi mới chịu ăn."],
+      ["凝らす", "こらす · korasu", "động từ", "dồn (tâm trí, ánh mắt), tập trung", "目を凝らすと、木の上に猫がいた。", "Me o korasu to, ki no ue ni neko ga ita.", "Nheo mắt nhìn kỹ thì thấy con mèo trên cây."]
+    ]},
+    { "pack": "en-topic", "level": "TRAVEL", "rows": [
+      ["aisle seat", "/ˈaɪl siːt/", "n", "ghế cạnh lối đi", "I always ask for an aisle seat on long flights.", "Bay đường dài là mình toàn xin ghế cạnh lối đi."],
+      ["carry-on", "/ˈkæri ɒn/", "n", "hành lý xách tay", "My carry-on is too heavy, so I have to check it in.", "Hành lý xách tay của mình nặng quá nên phải ký gửi."],
+      ["one-way ticket", "/ˌwʌn weɪ ˈtɪkɪt/", "n", "vé một chiều", "A one-way ticket is cheaper, but how will you come back?", "Vé một chiều thì rẻ hơn, mà rồi về bằng gì?"],
+      ["guided tour", "/ˌɡaɪdɪd ˈtʊə(r)/", "n", "tour có hướng dẫn viên", "We joined a guided tour of the old town.", "Tụi mình đi tour có hướng dẫn viên quanh phố cổ."]
+    ]},
+    { "pack": "zh-topic", "level": "TRAVEL", "rows": [
+      ["单程", "dānchéng", "danh từ", "một chiều (vé, chuyến)", "我只买了单程票，回来再说。", "Wǒ zhǐ mǎile dānchéng piào, huílái zàishuō.", "Mình mới mua vé một chiều thôi, chuyện về tính sau."],
+      ["跟团游", "gēntuányóu", "danh từ", "du lịch theo đoàn", "第一次出国，我选了跟团游。", "Dì yī cì chūguó, wǒ xuǎnle gēntuányóu.", "Lần đầu ra nước ngoài nên mình chọn đi tour theo đoàn."],
+      ["随身行李", "suíshēn xíngli", "danh từ", "hành lý xách tay", "随身行李不能超过七公斤。", "Suíshēn xíngli bù néng chāoguò qī gōngjīn.", "Hành lý xách tay không được quá bảy ký."],
+      ["时差", "shíchā", "danh từ", "chênh lệch múi giờ", "刚到伦敦，还在倒时差。", "Gāng dào Lúndūn, hái zài dǎo shíchā.", "Mới tới London, còn đang chỉnh lại giờ giấc."]
+    ]},
+    { "pack": "ja-topic", "level": "TRAVEL", "rows": [
+      ["為替レート", "かわせレート · kawase rēto", "danh từ", "tỷ giá hối đoái", "空港より街の方が為替レートがいい。", "Kūkō yori machi no hō ga kawase rēto ga ii.", "Tỷ giá ngoài phố ngon hơn ở sân bay."],
+      ["団体旅行", "だんたいりょこう · dantai ryokō", "danh từ", "du lịch theo đoàn", "団体旅行は楽だけど、自由時間が少ない。", "Dantai ryokō wa raku da kedo, jiyū jikan ga sukunai.", "Đi theo đoàn thì khoẻ, mà ít thời gian tự do."],
+      ["機内持ち込み", "きないもちこみ · kinai mochikomi", "danh từ", "mang lên máy bay (hành lý xách tay)", "このかばんは機内持ち込みできますか。", "Kono kaban wa kinai mochikomi dekimasu ka.", "Cái túi này mang lên máy bay được không?"],
+      ["通路側", "つうろがわ · tsūrogawa", "danh từ", "phía lối đi (chỗ ngồi)", "通路側の席をお願いします。", "Tsūrogawa no seki o onegai shimasu.", "Cho tôi ghế phía lối đi nha."]
+    ]},
+    { "pack": "en-topic", "level": "WORK", "rows": [
+      ["sick leave", "/ˈsɪk liːv/", "n", "nghỉ ốm (có phép)", "She's on sick leave until Friday.", "Chỉ nghỉ ốm tới thứ Sáu."],
+      ["performance review", "/pəˈfɔːməns rɪˌvjuː/", "n", "kỳ đánh giá hiệu quả công việc", "My performance review is next week, so I'm a bit nervous.", "Tuần sau tới kỳ đánh giá công việc nên mình hơi run."],
+      ["team leader", "/ˈtiːm ˌliːdə(r)/", "n", "trưởng nhóm", "Ask the team leader before you change the plan.", "Hỏi trưởng nhóm trước rồi hẵng đổi kế hoạch nha."],
+      ["to-do list", "/təˈduː lɪst/", "n", "danh sách việc cần làm", "Feeding the cat is always first on my to-do list.", "Cho mèo ăn lúc nào cũng đứng đầu danh sách việc cần làm của mình."]
+    ]},
+    { "pack": "zh-topic", "level": "WORK", "rows": [
+      ["病假", "bìngjià", "danh từ", "nghỉ ốm", "她发烧了，今天请病假。", "Tā fāshāo le, jīntiān qǐng bìngjià.", "Bả bị sốt, bữa nay xin nghỉ ốm."],
+      ["绩效", "jìxiào", "danh từ", "hiệu suất công việc, KPI", "年底要做绩效考核。", "Niándǐ yào zuò jìxiào kǎohé.", "Cuối năm phải chấm điểm hiệu suất."],
+      ["汇报", "huìbào", "động từ", "báo cáo (lên cấp trên)", "每周五下午要向经理汇报工作。", "Měi zhōuwǔ xiàwǔ yào xiàng jīnglǐ huìbào gōngzuò.", "Chiều thứ Sáu nào cũng phải báo cáo công việc cho quản lý."],
+      ["待办事项", "dàibàn shìxiàng", "danh từ", "việc cần làm, to-do", "我的待办事项第一条是喂猫。", "Wǒ de dàibàn shìxiàng dì yī tiáo shì wèi māo.", "Việc cần làm số một của mình là cho mèo ăn."]
+    ]},
+    { "pack": "ja-topic", "level": "WORK", "rows": [
+      ["担当", "たんとう · tantō", "danh từ / động từ", "phụ trách; người phụ trách", "この件の担当は田中さんです。", "Kono ken no tantō wa Tanaka-san desu.", "Vụ này anh Tanaka phụ trách."],
+      ["人事評価", "じんじひょうか · jinji hyōka", "danh từ", "đánh giá nhân sự", "来月、人事評価の面談がある。", "Raigetsu, jinji hyōka no mendan ga aru.", "Tháng sau có buổi gặp đánh giá nhân sự."],
+      ["病欠", "びょうけつ · byōketsu", "danh từ / động từ", "nghỉ vì ốm", "今日は風邪で病欠します。", "Kyō wa kaze de byōketsu shimasu.", "Bữa nay em bị cảm nên xin nghỉ ốm."],
+      ["報連相", "ほうれんそう · hōrensō", "danh từ", "báo cáo – liên lạc – bàn bạc (phép công sở Nhật)", "新人はまず報連相を大切にしよう。", "Shinjin wa mazu hōrensō o taisetsu ni shiyō.", "Người mới thì trước hết nhớ báo cáo, liên lạc, bàn bạc nha."]
+    ]}
+  ],
+  "lines": {
+    "nag_due": ["Chữ tới hạn ôn nằm chờ nãy giờ. {sen} tính để nó mốc hả?"],
+    "morning": ["Sáng rồi. Mở mắt ra là lướt điện thoại, tui thấy hết đó {sen}."],
+    "life_keys": ["Chìa khoá thì nhớ. Chữ hôm qua thì quên sạch. Hay ghê {sen}."],
+    "ambush_fail": ["Né được lần này thôi. Mai tui rình tiếp."]
+  }
+}
