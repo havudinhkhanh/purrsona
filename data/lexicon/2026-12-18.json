@@ -1,0 +1,72 @@
+{
+  "d": "2026-12-18",
+  "note": "Bơm A1 (42 chữ, mỏng nhất lộ trình tiếng Anh), B1, HSK1 (bỏ quên từ 17/11) và HSK2 (44 chữ), xoay sang chủ đề Sức khoẻ và Gia đình (27 chữ, mỏng nhất, lâu chưa bơm) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+  "add": [
+    { "pack": "en-exam", "level": "A1", "rows": [
+      ["favourite", "/ˈfeɪvərɪt/", "adj", "yêu thích nhất", "My cat's favourite place is the warm laptop.", "Chỗ khoái nhất của con mèo là cái laptop đang nóng."],
+      ["listen", "/ˈlɪsən/", "v", "nghe, lắng nghe", "Listen to the word, then say it out loud.", "Nghe chữ trước đã, rồi đọc to lên."],
+      ["late", "/leɪt/", "adj", "trễ, muộn", "Sorry I'm late, the bus didn't come.", "Xin lỗi mình tới trễ, xe buýt hông chịu tới."],
+      ["cook", "/kʊk/", "v", "nấu ăn", "My dad cooks fish soup every Sunday.", "Chủ nhật nào ba mình cũng nấu canh cá."]
+    ]},
+    { "pack": "en-core", "level": "B1", "rows": [
+      ["opportunity", "/ˌɒpəˈtjuːnəti/", "n", "cơ hội", "This job is a great opportunity to use my English.", "Việc này là cơ hội ngon để xài tiếng Anh."],
+      ["recommend", "/ˌrekəˈmend/", "v", "giới thiệu, khuyên dùng", "Can you recommend a good place for phở?", "Bạn chỉ giùm mình chỗ nào phở ngon được hông?"],
+      ["complain", "/kəmˈpleɪn/", "v", "phàn nàn, than phiền", "My cat complains loudly when dinner is late.", "Cơm trễ chút là con mèo nhà mình kêu ca ầm ĩ."],
+      ["reduce", "/rɪˈdjuːs/", "v", "giảm, cắt bớt", "I want to reduce my screen time this month.", "Tháng này mình muốn bớt dán mắt vô màn hình."]
+    ]},
+    { "pack": "zh-core", "level": "HSK1", "rows": [
+      ["苹果", "píngguǒ", "danh từ", "quả táo", "我每天吃一个苹果。", "Wǒ měitiān chī yí ge píngguǒ.", "Ngày nào mình cũng ăn một trái táo."],
+      ["椅子", "yǐzi", "danh từ", "cái ghế", "猫在椅子上睡觉。", "Māo zài yǐzi shang shuìjiào.", "Con mèo ngủ trên ghế."],
+      ["电视", "diànshì", "danh từ", "ti vi", "晚上我和妈妈看电视。", "Wǎnshang wǒ hé māma kàn diànshì.", "Buổi tối mình với mẹ coi ti vi."],
+      ["商店", "shāngdiàn", "danh từ", "cửa hàng, tiệm", "这个商店的东西很便宜。", "Zhège shāngdiàn de dōngxi hěn piányi.", "Đồ ở tiệm này rẻ lắm."]
+    ]},
+    { "pack": "zh-core", "level": "HSK2", "rows": [
+      ["眼睛", "yǎnjing", "danh từ", "mắt", "看手机太久，眼睛很累。", "Kàn shǒujī tài jiǔ, yǎnjing hěn lèi.", "Coi điện thoại lâu quá, mắt mỏi nhừ."],
+      ["房间", "fángjiān", "danh từ", "phòng (ngủ, khách sạn…)", "我的房间不大，但是很干净。", "Wǒ de fángjiān bú dà, dànshì hěn gānjìng.", "Phòng mình không lớn mà sạch sẽ lắm."],
+      ["欢迎", "huānyíng", "động từ", "chào mừng, hoan nghênh", "欢迎你来我家玩！", "Huānyíng nǐ lái wǒ jiā wán!", "Chào mừng bạn tới nhà mình chơi nha!"],
+      ["手表", "shǒubiǎo", "danh từ", "đồng hồ đeo tay", "这块手表是爸爸送我的。", "Zhè kuài shǒubiǎo shì bàba sòng wǒ de.", "Cái đồng hồ này ba tặng mình đó."]
+    ]},
+    { "pack": "en-topic", "level": "HEALTH", "rows": [
+      ["sore throat", "/ˌsɔː ˈθrəʊt/", "n", "đau họng", "I have a sore throat, so no ice cream today.", "Mình bị đau họng, nên bữa nay khỏi ăn kem."],
+      ["rash", "/ræʃ/", "n", "phát ban, mẩn đỏ", "The new soap gave me a rash on my arms.", "Xài cục xà bông mới mà tay mình nổi mẩn đỏ hết trơn."],
+      ["side effect", "/ˈsaɪd ɪˌfekt/", "n", "tác dụng phụ", "Feeling sleepy is a common side effect of this medicine.", "Buồn ngủ là tác dụng phụ thường gặp của thuốc này."],
+      ["health insurance", "/ˈhelθ ɪnˌʃʊərəns/", "n", "bảo hiểm y tế", "Bring your health insurance card to the clinic.", "Đi phòng khám nhớ đem theo thẻ bảo hiểm y tế."]
+    ]},
+    { "pack": "zh-topic", "level": "HEALTH", "rows": [
+      ["嗓子疼", "sǎngzi téng", "cụm từ", "đau họng", "我嗓子疼，今天不想说话。", "Wǒ sǎngzi téng, jīntiān bù xiǎng shuōhuà.", "Mình đau họng, bữa nay hổng muốn nói chuyện."],
+      ["副作用", "fùzuòyòng", "danh từ", "tác dụng phụ", "这个药的副作用是想睡觉。", "Zhège yào de fùzuòyòng shì xiǎng shuìjiào.", "Tác dụng phụ của thuốc này là buồn ngủ."],
+      ["挂号", "guàhào", "động từ", "lấy số khám bệnh", "去医院看病要先挂号。", "Qù yīyuàn kànbìng yào xiān guàhào.", "Đi bệnh viện khám thì phải lấy số trước."],
+      ["医保", "yībǎo", "danh từ", "bảo hiểm y tế (gọi tắt của 医疗保险)", "看病的时候别忘了带医保卡。", "Kànbìng de shíhou bié wàngle dài yībǎo kǎ.", "Đi khám đừng quên đem thẻ bảo hiểm y tế nha."]
+    ]},
+    { "pack": "ja-topic", "level": "HEALTH", "rows": [
+      ["喉が痛い", "のどがいたい · nodo ga itai", "cụm từ", "đau họng", "昨日カラオケで歌いすぎて、喉が痛い。", "Kinō karaoke de utaisugite, nodo ga itai.", "Hôm qua hát karaoke quá đà, giờ đau họng."],
+      ["副作用", "ふくさよう · fukusayō", "danh từ", "tác dụng phụ", "この薬は副作用で眠くなります。", "Kono kusuri wa fukusayō de nemuku narimasu.", "Thuốc này có tác dụng phụ là buồn ngủ."],
+      ["保険証", "ほけんしょう · hokenshō", "danh từ", "thẻ bảo hiểm y tế", "病院に行くときは保険証を持って行ってね。", "Byōin ni iku toki wa hokenshō o motte itte ne.", "Đi bệnh viện nhớ cầm theo thẻ bảo hiểm nha."],
+      ["吐き気", "はきけ · hakike", "danh từ", "cảm giác buồn nôn", "バスに長く乗ると、吐き気がする。", "Basu ni nagaku noru to, hakike ga suru.", "Đi xe buýt lâu là mình thấy buồn nôn."]
+    ]},
+    { "pack": "en-topic", "level": "FAMILY", "rows": [
+      ["brother-in-law", "/ˈbrʌðər ɪn lɔː/", "n", "anh/em rể; anh/em vợ, anh/em chồng", "My brother-in-law fixed our fridge last weekend.", "Cuối tuần rồi ông anh rể sửa giùm nhà mình cái tủ lạnh."],
+      ["toddler", "/ˈtɒdlə/", "n", "em bé mới biết đi (1–3 tuổi)", "The toddler keeps chasing our cat around the sofa.", "Nhóc mới biết đi cứ rượt con mèo vòng vòng cái sofa."],
+      ["bring up", "/ˌbrɪŋ ˈʌp/", "phr v", "nuôi nấng, nuôi dạy", "It's not easy to bring up kids in a big city.", "Nuôi con ở thành phố lớn đâu có dễ."],
+      ["close-knit", "/ˌkləʊs ˈnɪt/", "adj", "gắn bó, khăng khít (gia đình, nhóm)", "We're a close-knit family, we have dinner together every night.", "Nhà mình gắn bó lắm, tối nào cũng ăn cơm chung."]
+    ]},
+    { "pack": "zh-topic", "level": "FAMILY", "rows": [
+      ["姐夫", "jiěfu", "danh từ", "anh rể (chồng của chị)", "我姐夫做饭特别好吃。", "Wǒ jiěfu zuòfàn tèbié hǎochī.", "Ông anh rể mình nấu ăn ngon cực."],
+      ["嫂子", "sǎozi", "danh từ", "chị dâu (vợ của anh)", "嫂子给我织了一条围巾。", "Sǎozi gěi wǒ zhīle yì tiáo wéijīn.", "Chị dâu đan cho mình một cái khăn quàng."],
+      ["带孩子", "dài háizi", "cụm từ", "trông con, chăm con", "周末我帮姐姐带孩子。", "Zhōumò wǒ bāng jiějie dài háizi.", "Cuối tuần mình trông con giùm bà chị."],
+      ["和睦", "hémù", "tính từ", "hoà thuận", "他们一家人很和睦，很少吵架。", "Tāmen yì jiā rén hěn hémù, hěn shǎo chǎojià.", "Nhà đó hoà thuận lắm, ít khi cãi nhau."]
+    ]},
+    { "pack": "ja-topic", "level": "FAMILY", "rows": [
+      ["子育て", "こそだて · kosodate", "danh từ", "việc nuôi con", "子育てと仕事の両立は大変だ。", "Kosodate to shigoto no ryōritsu wa taihen da.", "Vừa nuôi con vừa đi làm cực lắm."],
+      ["長男", "ちょうなん · chōnan", "danh từ", "con trai trưởng", "兄は長男だから、親によく頼られる。", "Ani wa chōnan dakara, oya ni yoku tayorareru.", "Anh mình là con trai trưởng nên hay được ba mẹ trông cậy."],
+      ["仲直り", "なかなおり · nakanaori", "danh từ / động từ", "làm lành, làm hoà", "妹とけんかしたけど、すぐ仲直りした。", "Imōto to kenka shita kedo, sugu nakanaori shita.", "Cãi nhau với em gái mà làm lành liền."],
+      ["義理の兄", "ぎりのあに · giri no ani", "danh từ", "anh rể; anh chồng, anh vợ", "義理の兄はいつも猫のおやつを持ってくる。", "Giri no ani wa itsumo neko no oyatsu o motte kuru.", "Ông anh rể lần nào tới cũng đem đồ ăn vặt cho mèo."]
+    ]}
+  ],
+  "lines": {
+    "nag_new": ["Chữ mới xếp hàng nãy giờ. {sen} lướt điện thoại xong chưa?"],
+    "idle_tap": ["Gõ tui hoài. Chữ thì không thèm gõ tới."],
+    "forgot": ["Hôm qua mới học mà quên rồi hả {sen}? Tui còn nhớ chỗ giấu pate."],
+    "life_cup": ["Ly nước để đó cả buổi. Y như chữ của {sen} vậy."]
+  }
+}
