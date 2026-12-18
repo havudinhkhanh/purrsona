@@ -1,0 +1,424 @@
+{
+ "d": "2026-12-19",
+ "note": "Bơm Flyers, C1 (42 chữ, mỏng nhất lộ trình tiếng Anh), HSK3 và N3 (44 chữ, mỏng nhất tiếng Trung/Nhật), xoay sang chủ đề Ăn uống và Cảm xúc (27 chữ, mỏng nhất, lâu chưa bơm) cho cả 3 thứ tiếng; API số liệu học không đọc được nên chọn theo số chữ.",
+ "add": [
+  {
+   "pack": "en-yle",
+   "level": "FLYERS",
+   "rows": [
+    [
+     "engineer",
+     "/ˌendʒɪˈnɪə(r)/",
+     "n",
+     "kỹ sư",
+     "My aunt is an engineer, and she builds bridges.",
+     "Dì mình là kỹ sư, chuyên làm cầu."
+    ],
+    [
+     "photographer",
+     "/fəˈtɒɡrəfə(r)/",
+     "n",
+     "thợ chụp ảnh, nhiếp ảnh gia",
+     "The photographer asked my cat to smile, but it just walked away.",
+     "Anh thợ chụp ảnh kêu con mèo cười, mà nó bỏ đi một nước."
+    ],
+    [
+     "furniture",
+     "/ˈfɜːnɪtʃə(r)/",
+     "n",
+     "đồ đạc trong nhà (bàn ghế, tủ giường)",
+     "We bought new furniture, and the cat scratched it on day one.",
+     "Nhà mới mua bàn ghế, ngày đầu con mèo đã cào rồi."
+    ],
+    [
+     "glove",
+     "/ɡlʌv/",
+     "n",
+     "găng tay",
+     "I lost one glove on the bus this morning.",
+     "Sáng nay mình làm rớt một chiếc găng tay trên xe buýt."
+    ]
+   ]
+  },
+  {
+   "pack": "en-exam",
+   "level": "C1",
+   "rows": [
+    [
+     "allegedly",
+     "/əˈledʒɪdli/",
+     "adv",
+     "nghe đâu là, bị cho là",
+     "The cat allegedly ate the fish, but nobody saw it happen.",
+     "Nghe đâu con mèo ăn con cá, mà hổng ai thấy tận mắt."
+    ],
+    [
+     "hinder",
+     "/ˈhɪndə(r)/",
+     "v",
+     "cản trở",
+     "Constant phone notifications hinder my concentration.",
+     "Điện thoại cứ báo tin hoài làm mình mất tập trung."
+    ],
+    [
+     "coincide",
+     "/ˌkəʊɪnˈsaɪd/",
+     "v",
+     "trùng (thời điểm), trùng khớp",
+     "My exam happens to coincide with my best friend's wedding.",
+     "Ngày thi của mình trùng y ngày cưới đứa bạn thân."
+    ],
+    [
+     "arbitrary",
+     "/ˈɑːbɪtrəri/",
+     "adj",
+     "tuỳ tiện, tuỳ hứng",
+     "The cat's rules about which chair is hers seem completely arbitrary.",
+     "Luật của con mèo về cái ghế nào là của nó nghe tuỳ hứng hết sức."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-core",
+   "level": "HSK3",
+   "rows": [
+    [
+     "打算",
+     "dǎsuàn",
+     "động từ",
+     "định, dự tính",
+     "这个周末你打算做什么？",
+     "Zhège zhōumò nǐ dǎsuàn zuò shénme?",
+     "Cuối tuần này bạn tính làm gì?"
+    ],
+    [
+     "附近",
+     "fùjìn",
+     "danh từ",
+     "gần đây, lân cận",
+     "附近有没有好吃的饭馆？",
+     "Fùjìn yǒu méiyǒu hǎochī de fànguǎn?",
+     "Gần đây có quán nào ngon hông?"
+    ],
+    [
+     "爱好",
+     "àihào",
+     "danh từ",
+     "sở thích",
+     "我的爱好是看书，猫的爱好是睡觉。",
+     "Wǒ de àihào shì kàn shū, māo de àihào shì shuìjiào.",
+     "Sở thích của mình là đọc sách, của con mèo là ngủ."
+    ],
+    [
+     "洗澡",
+     "xǐzǎo",
+     "động từ",
+     "tắm",
+     "猫最讨厌洗澡了。",
+     "Māo zuì tǎoyàn xǐzǎo le.",
+     "Con mèo ghét tắm nhất trên đời."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-core",
+   "level": "N3",
+   "rows": [
+    [
+     "濡れる",
+     "ぬれる · nureru",
+     "động từ",
+     "bị ướt",
+     "傘を忘れて、服が全部濡れた。",
+     "Kasa o wasurete, fuku ga zenbu nureta.",
+     "Quên dù, quần áo ướt nhẹp hết."
+    ],
+    [
+     "預ける",
+     "あずける · azukeru",
+     "động từ",
+     "gửi (đồ, tiền), nhờ giữ",
+     "旅行の間、猫を友達に預けた。",
+     "Ryokō no aida, neko o tomodachi ni azuketa.",
+     "Đi du lịch nên mình gửi con mèo cho đứa bạn."
+    ],
+    [
+     "震える",
+     "ふるえる · furueru",
+     "động từ",
+     "run, rung",
+     "寒くて手が震えている。",
+     "Samukute te ga furuete iru.",
+     "Lạnh quá, tay run cầm cập."
+    ],
+    [
+     "腐る",
+     "くさる · kusaru",
+     "động từ",
+     "bị hư, bị thiu, thối",
+     "夏は食べ物がすぐ腐るから気をつけて。",
+     "Natsu wa tabemono ga sugu kusaru kara ki o tsukete.",
+     "Mùa hè đồ ăn mau hư lắm, coi chừng nha."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "FOOD",
+   "rows": [
+    [
+     "seafood",
+     "/ˈsiːfuːd/",
+     "n",
+     "hải sản",
+     "We had seafood by the beach, and the cat stared at us the whole time.",
+     "Tụi mình ăn hải sản ngoài biển, con mèo ngó trân trân suốt buổi."
+    ],
+    [
+     "steamed",
+     "/stiːmd/",
+     "adj",
+     "hấp",
+     "I'd like the steamed fish with ginger, please.",
+     "Cho mình phần cá hấp gừng nha."
+    ],
+    [
+     "homemade",
+     "/ˌhəʊmˈmeɪd/",
+     "adj",
+     "nhà làm, tự làm",
+     "Mom's homemade spring rolls are the best in town.",
+     "Chả giò má làm là số một luôn."
+    ],
+    [
+     "greasy",
+     "/ˈɡriːsi/",
+     "adj",
+     "nhiều dầu mỡ, ngấy",
+     "This fried chicken is a bit too greasy for me.",
+     "Gà rán này hơi ngấy dầu với mình."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "FOOD",
+   "rows": [
+    [
+     "海鲜",
+     "hǎixiān",
+     "danh từ",
+     "hải sản",
+     "我们去海边吃海鲜吧。",
+     "Wǒmen qù hǎibiān chī hǎixiān ba.",
+     "Mình ra biển ăn hải sản đi."
+    ],
+    [
+     "蒸",
+     "zhēng",
+     "động từ",
+     "hấp",
+     "妈妈蒸了一条鱼，猫一直守在厨房。",
+     "Māma zhēng le yì tiáo yú, māo yìzhí shǒu zài chúfáng.",
+     "Má hấp con cá, con mèo canh trong bếp miết."
+    ],
+    [
+     "家常菜",
+     "jiāchángcài",
+     "danh từ",
+     "món nhà nấu, cơm nhà",
+     "我最想吃妈妈做的家常菜。",
+     "Wǒ zuì xiǎng chī māma zuò de jiāchángcài.",
+     "Mình thèm nhất là cơm nhà má nấu."
+    ],
+    [
+     "咸",
+     "xián",
+     "tính từ",
+     "mặn",
+     "这个汤太咸了，再加点水吧。",
+     "Zhège tāng tài xián le, zài jiā diǎn shuǐ ba.",
+     "Canh này mặn quá, thêm chút nước đi."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "FOOD",
+   "rows": [
+    [
+     "蒸す",
+     "むす · musu",
+     "động từ",
+     "hấp",
+     "野菜を蒸すと甘くなる。",
+     "Yasai o musu to amaku naru.",
+     "Rau hấp lên ăn ngọt hơn hẳn."
+    ],
+    [
+     "手作り",
+     "てづくり · tezukuri",
+     "danh từ",
+     "đồ tự làm, nhà làm",
+     "母の手作りのお弁当が一番好き。",
+     "Haha no tezukuri no obentō ga ichiban suki.",
+     "Mình thích nhất hộp cơm má tự làm."
+    ],
+    [
+     "油っこい",
+     "あぶらっこい · aburakkoi",
+     "tính từ",
+     "nhiều dầu mỡ, ngấy",
+     "夜に油っこいものを食べると胃がもたれる。",
+     "Yoru ni aburakkoi mono o taberu to i ga motareru.",
+     "Tối ăn đồ nhiều dầu mỡ là đầy bụng khó chịu."
+    ],
+    [
+     "しょっぱい",
+     "しょっぱい · shoppai",
+     "tính từ",
+     "mặn",
+     "このスープ、ちょっとしょっぱいね。",
+     "Kono sūpu, chotto shoppai ne.",
+     "Súp này hơi mặn ha."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "FEEL",
+   "rows": [
+    [
+     "fed up",
+     "/ˌfed ˈʌp/",
+     "adj",
+     "chán ngấy, ngán tận cổ",
+     "I'm fed up with waiting for the bus every morning.",
+     "Mình ngán tận cổ cái vụ sáng nào cũng đứng chờ xe buýt."
+    ],
+    [
+     "nostalgic",
+     "/nɒˈstældʒɪk/",
+     "adj",
+     "hoài niệm, nhớ chuyện xưa",
+     "Old cartoons always make me feel nostalgic.",
+     "Coi lại phim hoạt hình hồi xưa là mình thấy nhớ nhớ."
+    ],
+    [
+     "touched",
+     "/tʌtʃt/",
+     "adj",
+     "cảm động",
+     "I was really touched when my friends remembered my birthday.",
+     "Tụi bạn nhớ sinh nhật mình, mình cảm động ghê."
+    ],
+    [
+     "stressed out",
+     "/ˌstrest ˈaʊt/",
+     "adj",
+     "căng thẳng, stress",
+     "She's stressed out because of the exams next week.",
+     "Tuần sau thi nên nhỏ đang stress muốn xỉu."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "FEEL",
+   "rows": [
+    [
+     "自豪",
+     "zìháo",
+     "tính từ",
+     "tự hào",
+     "儿子考上大学，爸爸很自豪。",
+     "Érzi kǎo shàng dàxué, bàba hěn zìháo.",
+     "Con trai đậu đại học, ba tự hào lắm."
+    ],
+    [
+     "愉快",
+     "yúkuài",
+     "tính từ",
+     "vui vẻ, dễ chịu",
+     "祝你周末愉快！",
+     "Zhù nǐ zhōumò yúkuài!",
+     "Chúc bạn cuối tuần vui vẻ nha!"
+    ],
+    [
+     "心疼",
+     "xīnténg",
+     "động từ",
+     "xót, thương",
+     "看到猫淋湿了，我很心疼。",
+     "Kàn dào māo lín shī le, wǒ hěn xīnténg.",
+     "Thấy con mèo dầm mưa ướt nhẹp, mình xót ghê."
+    ],
+    [
+     "无奈",
+     "wúnài",
+     "tính từ",
+     "bất lực, đành chịu",
+     "下大雨走不了，我们只好无奈地等着。",
+     "Xià dàyǔ zǒu bù liǎo, wǒmen zhǐhǎo wúnài de děngzhe.",
+     "Mưa lớn đi không được, tụi mình đành ngồi chờ."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "FEEL",
+   "rows": [
+    [
+     "心細い",
+     "こころぼそい · kokorobosoi",
+     "tính từ",
+     "bất an, chơi vơi (vì một mình)",
+     "初めての一人暮らしは少し心細い。",
+     "Hajimete no hitorigurashi wa sukoshi kokorobosoi.",
+     "Lần đầu ở một mình, thấy hơi chơi vơi."
+    ],
+    [
+     "気まずい",
+     "きまずい · kimazui",
+     "tính từ",
+     "ngượng, khó xử",
+     "喧嘩のあと、ちょっと気まずい。",
+     "Kenka no ato, chotto kimazui.",
+     "Cãi nhau xong, giờ hơi khó xử."
+    ],
+    [
+     "気が重い",
+     "きがおもい · ki ga omoi",
+     "cụm từ",
+     "nặng lòng, ngại (phải làm gì)",
+     "月曜日の会議を考えると気が重い。",
+     "Getsuyōbi no kaigi o kangaeru to ki ga omoi.",
+     "Nghĩ tới cuộc họp thứ Hai là thấy nặng nề."
+    ],
+    [
+     "うんざり",
+     "うんざり · unzari",
+     "phó từ",
+     "chán ngán, ngán ngẩm",
+     "毎日同じ料理でうんざりする。",
+     "Mainichi onaji ryōri de unzari suru.",
+     "Ngày nào cũng một món, ngán tận cổ."
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "nag_due": [
+   "{n} từ tới hạn. {sen} tính để dành tới Tết hả?"
+  ],
+  "done": [
+   "Xong. Tui ngủ tiếp, đừng gọi."
+  ],
+  "life_towel": [
+   "Khăn vứt trên ghế, chữ vứt trong app. {sen} vứt đều tay ghê."
+  ],
+  "idle_tap": [
+   "Chọc tui hoài. Chữ nằm chờ nãy giờ kìa."
+  ]
+ }
+}
