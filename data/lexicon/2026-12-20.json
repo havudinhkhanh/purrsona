@@ -1,0 +1,382 @@
+{
+ "d": "2026-12-20",
+ "note": "Bơm A2, B2 (44 chữ, mỏng nhất lộ trình tiếng Anh) và HSK4, HSK5, HSK6 (44 chữ, mỏng nhất tiếng Trung), xoay sang chủ đề Giao thông (27 chữ, mỏng nhất cả 3 thứ tiếng) và IELTS (28/80, xa mục tiêu nhất); API số liệu học không đọc được nên chọn theo số chữ.",
+ "add": [
+  {
+   "pack": "en-core",
+   "level": "A2",
+   "rows": [
+    [
+     "cupboard",
+     "/ˈkʌbəd/",
+     "n",
+     "tủ (chén, đồ)",
+     "The cat hid in the kitchen cupboard all morning.",
+     "Con mèo trốn trong tủ bếp nguyên buổi sáng."
+    ],
+    [
+     "noise",
+     "/nɔɪz/",
+     "n",
+     "tiếng ồn",
+     "Please stop making that noise, I'm trying to study.",
+     "Làm ơn bớt ồn giùm, tui đang học."
+    ],
+    [
+     "suddenly",
+     "/ˈsʌdənli/",
+     "adv",
+     "bỗng nhiên, đột nhiên",
+     "Suddenly the cat jumped onto the table.",
+     "Tự nhiên con mèo nhảy phốc lên bàn."
+    ],
+    [
+     "repair",
+     "/rɪˈpeə(r)/",
+     "v",
+     "sửa, sửa chữa",
+     "My dad can repair almost anything.",
+     "Ba tui sửa được gần như mọi thứ."
+    ]
+   ]
+  },
+  {
+   "pack": "en-core",
+   "level": "B2",
+   "rows": [
+    [
+     "tempting",
+     "/ˈtemptɪŋ/",
+     "adj",
+     "hấp dẫn, dễ dụ người ta làm",
+     "It's tempting to skip the lesson and watch videos instead.",
+     "Bỏ học đi coi video thì dụ dữ lắm."
+    ],
+    [
+     "dedicated",
+     "/ˈdedɪkeɪtɪd/",
+     "adj",
+     "tận tâm, chuyên tâm",
+     "He is a dedicated teacher who answers every message.",
+     "Ổng là thầy giáo tận tâm, tin nhắn nào cũng trả lời."
+    ],
+    [
+     "acknowledge",
+     "/əkˈnɒlɪdʒ/",
+     "v",
+     "thừa nhận",
+     "She finally acknowledged that she had forgotten the meeting.",
+     "Cuối cùng bả cũng chịu nhận là quên cuộc họp."
+    ],
+    [
+     "straightforward",
+     "/ˌstreɪtˈfɔːwəd/",
+     "adj",
+     "đơn giản, dễ hiểu; thẳng thắn",
+     "The instructions are straightforward, so just follow them.",
+     "Hướng dẫn dễ hiểu mà, cứ làm theo thôi."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-hsk",
+   "level": "HSK4",
+   "rows": [
+    [
+     "互相",
+     "hùxiāng",
+     "phó từ",
+     "lẫn nhau",
+     "我们互相帮助，一起复习。",
+     "Wǒmen hùxiāng bāngzhù, yìqǐ fùxí.",
+     "Tụi mình giúp nhau, cùng ôn bài."
+    ],
+    [
+     "准确",
+     "zhǔnquè",
+     "tính từ",
+     "chính xác",
+     "你的发音越来越准确了。",
+     "Nǐ de fāyīn yuè lái yuè zhǔnquè le.",
+     "Phát âm của bạn càng ngày càng chuẩn rồi đó."
+    ],
+    [
+     "积极",
+     "jījí",
+     "tính từ",
+     "tích cực, hăng hái",
+     "他上课很积极，常常回答问题。",
+     "Tā shàngkè hěn jījí, chángcháng huídá wèntí.",
+     "Ảnh học hăng lắm, hay giơ tay trả lời."
+    ],
+    [
+     "适合",
+     "shìhé",
+     "động từ",
+     "hợp, phù hợp",
+     "这件衣服很适合你。",
+     "Zhè jiàn yīfu hěn shìhé nǐ.",
+     "Cái áo này hợp với bạn lắm."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-hsk",
+   "level": "HSK5",
+   "rows": [
+    [
+     "借口",
+     "jièkǒu",
+     "danh từ",
+     "cái cớ",
+     "别再找借口了，快去学习吧。",
+     "Bié zài zhǎo jièkǒu le, kuài qù xuéxí ba.",
+     "Đừng kiếm cớ nữa, đi học lẹ đi."
+    ],
+    [
+     "惭愧",
+     "cánkuì",
+     "tính từ",
+     "xấu hổ, hổ thẹn",
+     "我一个星期没练习，真惭愧。",
+     "Wǒ yí ge xīngqī méi liànxí, zhēn cánkuì.",
+     "Cả tuần không luyện, thấy xấu hổ thiệt."
+    ],
+    [
+     "自觉",
+     "zìjué",
+     "tính từ",
+     "tự giác",
+     "他很自觉，每天自己复习。",
+     "Tā hěn zìjué, měitiān zìjǐ fùxí.",
+     "Ảnh tự giác lắm, ngày nào cũng tự ôn bài."
+    ],
+    [
+     "慌张",
+     "huāngzhāng",
+     "tính từ",
+     "hoảng hốt, cuống",
+     "考试前别慌张，慢慢来。",
+     "Kǎoshì qián bié huāngzhāng, mànmàn lái.",
+     "Trước giờ thi đừng cuống, từ từ thôi."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-hsk",
+   "level": "HSK6",
+   "rows": [
+    [
+     "刻不容缓",
+     "kèbùrónghuǎn",
+     "thành ngữ",
+     "cấp bách, không thể chậm trễ",
+     "复习已经刻不容缓了。",
+     "Fùxí yǐjīng kèbùrónghuǎn le.",
+     "Ôn bài giờ gấp lắm rồi, hết chần chừ được."
+    ],
+    [
+     "理所当然",
+     "lǐsuǒdāngrán",
+     "thành ngữ",
+     "lẽ đương nhiên",
+     "猫认为睡在你的床上是理所当然的。",
+     "Māo rènwéi shuì zài nǐ de chuáng shang shì lǐsuǒdāngrán de.",
+     "Con mèo coi chuyện ngủ trên giường bạn là lẽ đương nhiên."
+    ],
+    [
+     "精益求精",
+     "jīngyìqiújīng",
+     "thành ngữ",
+     "đã tốt còn muốn tốt hơn",
+     "他做事总是精益求精。",
+     "Tā zuòshì zǒngshì jīngyìqiújīng.",
+     "Ảnh làm gì cũng muốn tốt hơn nữa."
+    ],
+    [
+     "一目了然",
+     "yīmùliǎorán",
+     "thành ngữ",
+     "nhìn qua là hiểu ngay",
+     "这张表格一目了然。",
+     "Zhè zhāng biǎogé yīmùliǎorán.",
+     "Cái bảng này nhìn qua là hiểu liền."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "TRANSPORT",
+   "rows": [
+    [
+     "petrol station",
+     "/ˈpetrəl ˌsteɪʃn/",
+     "n",
+     "cây xăng",
+     "Let's stop at the next petrol station before the tank is empty.",
+     "Ghé cây xăng kế tiếp đi, kẻo hết xăng."
+    ],
+    [
+     "number plate",
+     "/ˈnʌmbə pleɪt/",
+     "n",
+     "biển số xe",
+     "The camera took a photo of his number plate.",
+     "Camera chụp được biển số xe của ảnh."
+    ],
+    [
+     "speeding ticket",
+     "/ˈspiːdɪŋ ˌtɪkɪt/",
+     "n",
+     "giấy phạt chạy quá tốc độ",
+     "She got a speeding ticket on the way to work.",
+     "Bả bị phạt quá tốc độ trên đường đi làm."
+    ],
+    [
+     "pothole",
+     "/ˈpɒthəʊl/",
+     "n",
+     "ổ gà (trên đường)",
+     "Watch out for the pothole after the rain.",
+     "Mưa xong coi chừng ổ gà nha."
+    ]
+   ]
+  },
+  {
+   "pack": "zh-topic",
+   "level": "TRANSPORT",
+   "rows": [
+    [
+     "车牌",
+     "chēpái",
+     "danh từ",
+     "biển số xe",
+     "你记得自己的车牌号吗？",
+     "Nǐ jìde zìjǐ de chēpái hào ma?",
+     "Bạn có nhớ biển số xe của mình không?"
+    ],
+    [
+     "罚单",
+     "fádān",
+     "danh từ",
+     "giấy phạt",
+     "他乱停车，收到了一张罚单。",
+     "Tā luàn tíngchē, shōudào le yì zhāng fádān.",
+     "Ảnh đậu xe bậy nên lãnh một tờ giấy phạt."
+    ],
+    [
+     "共享单车",
+     "gòngxiǎng dānchē",
+     "danh từ",
+     "xe đạp thuê qua app",
+     "我每天骑共享单车去地铁站。",
+     "Wǒ měitiān qí gòngxiǎng dānchē qù dìtiě zhàn.",
+     "Ngày nào tui cũng đạp xe thuê ra ga tàu điện."
+    ],
+    [
+     "违章",
+     "wéizhāng",
+     "động từ",
+     "vi phạm luật (giao thông)",
+     "闯红灯是违章行为。",
+     "Chuǎng hóngdēng shì wéizhāng xíngwéi.",
+     "Vượt đèn đỏ là vi phạm luật giao thông."
+    ]
+   ]
+  },
+  {
+   "pack": "ja-topic",
+   "level": "TRANSPORT",
+   "rows": [
+    [
+     "ガソリンスタンド",
+     "gasorin sutando",
+     "danh từ",
+     "cây xăng",
+     "次のガソリンスタンドで止まろう。",
+     "Tsugi no gasorin sutando de tomarou.",
+     "Tới cây xăng kế tiếp thì dừng nha."
+    ],
+    [
+     "踏切",
+     "ふみきり · fumikiri",
+     "danh từ",
+     "chỗ chắn tàu (đường sắt cắt ngang đường)",
+     "踏切の前で電車を待った。",
+     "Fumikiri no mae de densha o matta.",
+     "Đứng chờ tàu chạy qua trước chỗ chắn tàu."
+    ],
+    [
+     "各駅停車",
+     "かくえきていしゃ · kakueki teisha",
+     "danh từ",
+     "tàu dừng mọi ga",
+     "各駅停車は遅いけど、座れる。",
+     "Kakueki teisha wa osoi kedo, suwareru.",
+     "Tàu dừng mọi ga thì chậm, mà được ngồi."
+    ],
+    [
+     "速度違反",
+     "そくどいはん · sokudo ihan",
+     "danh từ",
+     "chạy quá tốc độ",
+     "速度違反で罰金を払った。",
+     "Sokudo ihan de bakkin o haratta.",
+     "Bị phạt tiền vì chạy quá tốc độ."
+    ]
+   ]
+  },
+  {
+   "pack": "en-topic",
+   "level": "IELTS",
+   "rows": [
+    [
+     "considerable",
+     "/kənˈsɪdərəbl/",
+     "adj",
+     "đáng kể",
+     "There was a considerable increase in online shopping after 2020.",
+     "Sau năm 2020, mua sắm online tăng đáng kể."
+    ],
+    [
+     "subsequently",
+     "/ˈsʌbsɪkwəntli/",
+     "adv",
+     "sau đó",
+     "Sales rose in May and subsequently fell in June.",
+     "Doanh số tăng hồi tháng Năm rồi sau đó giảm vào tháng Sáu."
+    ],
+    [
+     "substantial",
+     "/səbˈstænʃl/",
+     "adj",
+     "đáng kể, lớn",
+     "A substantial number of students now study online.",
+     "Giờ có khá đông sinh viên học online."
+    ],
+    [
+     "consensus",
+     "/kənˈsensəs/",
+     "n",
+     "sự đồng thuận",
+     "There is no consensus on whether homework helps young children.",
+     "Chưa ai thống nhất được bài tập về nhà có giúp ích con nít hay không."
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "nag_new": [
+   "Chữ mới nằm đó từ sáng. {sen} tính để nó mốc meo hả?"
+  ],
+  "forgot": [
+   "Hôm qua học, hôm nay quên. Ôn lại đi, tui ngồi canh."
+  ],
+  "jab_idle": [
+   "Lướt điện thoại nãy giờ đủ học ba chữ rồi đó {sen}."
+  ],
+  "read_none": [
+   "Hôm nay chưa đọc chữ nào. Tui ghi sổ rồi nha."
+  ]
+ }
+}
